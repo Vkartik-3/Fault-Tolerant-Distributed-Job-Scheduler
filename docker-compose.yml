@@ -1,0 +1,79 @@
+# Only the scheduler's HTTP port is published to other machines. PostgreSQL and
+# the coordinator are reachable from this host alone.
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "3" }
+
+x-db-env: &db-env
+  POSTGRES_DB: ${POSTGRES_DB:?set it in .env}
+  POSTGRES_USER: ${POSTGRES_USER:?set it in .env}
+  POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set it in .env}
+
+services:
+  postgres:
+    image: job-scheduler/postgres:latest
+    build: { context: ., dockerfile: postgres-dockerfile }
+    environment: *db-env
+    volumes:
+      - ${POSTGRES_DATA:-./data}:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    healthcheck:
+      # -h forces TCP, which the image's temporary init server does not accept.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 2s
+      timeout: 3s
+      retries: 60
+    restart: unless-stopped
+    logging: *logging
+
+  scheduler:
+    image: job-scheduler/scheduler:latest
+    build: { context: ., dockerfile: scheduler-dockerfile }
+    environment:
+      <<: *db-env
+      POSTGRES_HOST: postgres
+    ports:
+      - "${SCHEDULER_PORT:-8081}:8081"
+    depends_on:
+      postgres: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8081/healthz"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    restart: unless-stopped
+    logging: *logging
+
+  coordinator:
+    image: job-scheduler/coordinator:latest
+    build: { context: ., dockerfile: coordinator-dockerfile }
+    environment:
+      <<: *db-env
+      POSTGRES_HOST: postgres
+    ports:
+      - "127.0.0.1:${COORDINATOR_PORT:-8080}:8080"
+    depends_on:
+      postgres: { condition: service_healthy }
+    restart: unless-stopped
+    logging: *logging
+
+  worker:
+    image: job-scheduler/worker:latest
+    build: { context: ., dockerfile: worker-dockerfile }
+    environment:
+      # Advertise the container's own hostname: several workers share the
+      # service name "worker", so that name cannot identify one of them.
+      WORKER_ADDRESS: hostname
+    deploy:
+      replicas: ${WORKER_REPLICAS:-3}
+    depends_on:
+      - coordinator
+    restart: unless-stopped
+    logging: *logging
+
+  # Load generator for scripts/bench.sh. Not started by "docker compose up".
+  loadgen:
+    image: job-scheduler/loadgen:latest
+    build: { context: ., dockerfile: loadgen-dockerfile }
+    profiles: ["bench"]

@@ -1,0 +1,25 @@
+# scenario:  failover
+# command:   scripts/bench.sh results/local failover
+# date:      2026-12-22T19:35:10Z
+# commit:    65e9bf0
+# host:      Darwin 27.3.0 arm64
+# cpu:       Apple M3, 8 cores
+# memory:    16384 MiB
+# docker:    28.3.2, 8 CPUs, 8218316800 bytes available to containers
+# load avg:  10.67 10.78 7.88
+# workers:   3 containers x 5 goroutines, 5 s simulated work per task
+
+trial 1: killed=2026-12-22T19:35:14.806852722Z evicted=2026-12-22T19:35:29.299244631Z failover_s=14.492
+trial 2: killed=2026-12-22T19:35:43.501575304Z evicted=2026-12-22T19:35:54.291036753Z failover_s=10.789
+trial 3: killed=2026-12-22T19:36:09.803909761Z evicted=2026-12-22T19:36:24.291311753Z failover_s=14.487
+trial 4: killed=2026-12-22T19:36:34.702205508Z evicted=2026-12-22T19:36:44.293035555Z failover_s=9.591
+trial 5: killed=2026-12-22T19:36:57.835685213Z evicted=2026-12-22T19:37:09.298833386Z failover_s=11.463
+trial 6: killed=2026-12-22T19:37:21.502319585Z evicted=2026-12-22T19:37:34.292753300Z failover_s=12.790
+trial 7: killed=2026-12-22T19:37:47.92805325Z evicted=2026-12-22T19:37:59.295475089Z failover_s=11.367
+trial 8: killed=2026-12-22T19:38:12.544693304Z evicted=2026-12-22T19:38:24.299764045Z failover_s=11.755
+trial 9: killed=2026-12-22T19:38:39.312248802Z evicted=2026-12-22T19:38:49.296070918Z failover_s=9.984
+trial 10: killed=2026-12-22T19:39:01.842271799Z evicted=2026-12-22T19:39:14.295255471Z failover_s=12.453
+trials|10
+failover_min_s|9.591
+failover_median_s|11.609
+failover_max_s|14.492

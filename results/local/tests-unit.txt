@@ -1,0 +1,2102 @@
+# command:   go test -race -count=1 -v ./cmd/... ./internal/... ./pkg/...
+# date:      2026-12-22T19:36:28Z
+# commit:    65e9bf0
+# host:      Darwin 27.3.0 arm64
+# cpu:       Apple M3, 8 cores
+# memory:    16384 MiB
+# toolchain: go version go1.27.5 darwin/arm64
+
+?   	github.com/Vkartik-3/Fault-Tolerant-Distributed-Job-Scheduler/cmd/coordinator	[no test files]
+?   	github.com/Vkartik-3/Fault-Tolerant-Distributed-Job-Scheduler/cmd/loadgen	[no test files]
+?   	github.com/Vkartik-3/Fault-Tolerant-Distributed-Job-Scheduler/cmd/scheduler	[no test files]
+?   	github.com/Vkartik-3/Fault-Tolerant-Distributed-Job-Scheduler/cmd/worker	[no test files]
+?   	github.com/Vkartik-3/Fault-Tolerant-Distributed-Job-Scheduler/internal/testdb	[no test files]
+=== RUN   TestConnectionStringEscapesCredentials
+--- PASS: TestConnectionStringEscapesCredentials (0.00s)
+PASS
+ok  	github.com/Vkartik-3/Fault-Tolerant-Distributed-Job-Scheduler/pkg/common	1.312s
+=== RUN   TestOnlyOneAttemptCanClaim
+2026/12/22 14:36:31 github.com/testcontainers/testcontainers-go - Connected to docker: 
+  Server Version: 28.3.2
+  API Version: 1.43
+  Operating System: Docker Desktop
+  Total Memory: 7837 MB
+  Resolved Docker Host: unix:///var/run/docker.sock
+  Resolved Docker Socket Path: /var/run/docker.sock
+  Test SessionID: 0f125477dca11f1d3af19e1d8de694a5c2c5b67d4bf6408fe75519a2a4e7db06
+  Test ProcessID: 19fe3674-10aa-434a-a759-7306ff11ccf5
+2026/12/22 14:36:31 🐳 Creating container for image testcontainers/ryuk:0.6.0
+2026/12/22 14:36:31 🔥 Reaper obtained from Docker for this test session 34354154f823945bb9517773e6c5bf6f1d2229bc76ed7e83883899f66274b331
+2026/12/22 14:36:31 🐳 Creating container for image postgres:16.1
+2026/12/22 14:36:32 ✅ Container created: 129e534577cf
+2026/12/22 14:36:32 🐳 Starting container: 129e534577cf
+2026/12/22 14:36:32 ✅ Container started: 129e534577cf
+2026/12/22 14:36:32 🚧 Waiting for container id 129e534577cf image: postgres:16.1. Waiting for: &{timeout:<nil> Log:database system is ready to accept connections IsRegexp:false Occurrence:2 PollInterval:100ms}
+2026/12/22 14:36:34 STARTED task=0fe9014e-2650-446d-b8dc-57989e2c1196 worker=w attempt=a
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+2026/12/22 14:36:34 STARTED rejected for task 0fe9014e-2650-446d-b8dc-57989e2c1196 (already claimed by a live attempt)
+--- PASS: TestOnlyOneAttemptCanClaim (3.14s)
+=== RUN   TestClaimRetryBySameAttemptSucceeds
+2026/12/22 14:36:34 STARTED task=6119488e-d533-46bc-b8d1-9322f2c91100 worker=w1 attempt=a1
+2026/12/22 14:36:34 STARTED task=6119488e-d533-46bc-b8d1-9322f2c91100 worker=w1 attempt=a1
+2026/12/22 14:36:34 STARTED rejected for task 6119488e-d533-46bc-b8d1-9322f2c91100 (already claimed by a live attempt)
+--- PASS: TestClaimRetryBySameAttemptSucceeds (0.58s)
+=== RUN   TestStaleAttemptCannotWrite
+2026/12/22 14:36:35 STARTED task=5734e6ee-279b-439c-b981-d874cbaedfe5 worker=w1 attempt=a1
+2026/12/22 14:36:35 Reaper: reset 1 stuck task(s) for re-dispatch
+2026/12/22 14:36:35 STARTED task=5734e6ee-279b-439c-b981-d874cbaedfe5 worker=w2 attempt=a2
+2026/12/22 14:36:35 COMPLETE rejected for task 5734e6ee-279b-439c-b981-d874cbaedfe5 attempt=a1 (stale or already terminal)
+2026/12/22 14:36:35 FAILED rejected for task 5734e6ee-279b-439c-b981-d874cbaedfe5 attempt=a1 (stale or already terminal)
+2026/12/22 14:36:35 COMPLETE task=5734e6ee-279b-439c-b981-d874cbaedfe5 worker=w2 attempt=a2
+--- PASS: TestStaleAttemptCannotWrite (0.29s)
+=== RUN   TestTimestampsUseDatabaseClock
+2026/12/22 14:36:35 STARTED task=4b89cfc7-1f78-4c0b-a445-a47fd995429e worker=w attempt=a
+2026/12/22 14:36:35 STARTED task=8f068e94-2fcd-43cc-a2e4-e0acb4e67bdc worker=w attempt=a
+2026/12/22 14:36:35 COMPLETE task=4b89cfc7-1f78-4c0b-a445-a47fd995429e worker=w attempt=a
+2026/12/22 14:36:35 FAILED task=8f068e94-2fcd-43cc-a2e4-e0acb4e67bdc worker=w attempt=a error="boom"
+--- PASS: TestTimestampsUseDatabaseClock (0.12s)
+=== RUN   TestReaperRecoversOnlyStuckTasks
+2026/12/22 14:36:35 STARTED task=30f6e9b2-76db-485f-969d-c9259213d4b4 worker=w attempt=a
+2026/12/22 14:36:35 STARTED task=e9eb631f-1977-4e34-afa2-41f1c906d424 worker=w attempt=a
+2026/12/22 14:36:35 Reaper: reset 2 stuck task(s) for re-dispatch
+--- PASS: TestReaperRecoversOnlyStuckTasks (0.10s)
+=== RUN   TestLeaseRenewalKeepsTaskFromReaper
+2026/12/22 14:36:35 STARTED task=4a5e27cb-44d5-46aa-b680-ead84bdfe754 worker=w attempt=a
+--- PASS: TestLeaseRenewalKeepsTaskFromReaper (1.32s)
+=== RUN   TestConcurrentScansDispatchEachTaskOnce
+2026/12/22 14:36:36 Registering worker: 1
+2026/12/22 14:36:36 Registered worker 1 (total workers: 1)
+2026/12/22 14:36:36 Registering worker: 1
+2026/12/22 14:36:36 Registered worker 1 (total workers: 1)
+2026/12/22 14:36:36 Scan cycle start: worker_count=1
+2026/12/22 14:36:36 Scan cycle start: worker_count=1
+2026/12/22 14:36:36 Scan cycle start: worker_count=1
+2026/12/22 14:36:36 Scan cycle start: worker_count=1
+2026/12/22 14:36:36 Scan: claimed 100 task(s) for dispatch
+2026/12/22 14:36:36 Scan: dispatched task=5674dd30-b22a-41e0-aa3b-218821e26b0c latency=1.338542ms
+2026/12/22 14:36:36 Scan: dispatched task=2e5bc3c1-e44f-4057-ada2-a03ef8a96a46 latency=260.208µs
+2026/12/22 14:36:36 Scan: dispatched task=4e53e6c3-1d2d-428c-8717-88ec17784f69 latency=258.541µs
+2026/12/22 14:36:36 Scan: dispatched task=8bd87f7b-3b90-407d-8e7c-9884eac7d9a6 latency=238.75µs
+2026/12/22 14:36:36 Scan: dispatched task=249ee27a-5f0d-4f4c-9404-51a41c18a3a5 latency=240.583µs
+2026/12/22 14:36:36 Scan: dispatched task=0cf6d597-9bd6-4a1a-8053-269bbbb29cac latency=198.917µs
+2026/12/22 14:36:36 Scan: dispatched task=22fc6aba-7b57-4393-b510-0576466ffb06 latency=320.5µs
+2026/12/22 14:36:36 Scan: dispatched task=135a78cb-fada-4650-b84a-4161b0b6facb latency=275.667µs
+2026/12/22 14:36:36 Scan: dispatched task=f52c2768-a121-4c08-99fa-c2c0df9d524e latency=256.916µs
+2026/12/22 14:36:36 Scan: dispatched task=d4ac3b97-8592-471d-8e5d-ebda2e63ea3f latency=230.5µs
+2026/12/22 14:36:36 Scan: dispatched task=e00ae1c7-1616-47c8-8168-3c5063154a91 latency=216.541µs
+2026/12/22 14:36:36 Scan: dispatched task=866e4b8e-241d-4621-a56c-35d0c6c63d8c latency=233.334µs
+2026/12/22 14:36:36 Scan: dispatched task=18ff57b6-58b5-4274-ac72-2eef4918a99a latency=194.75µs
+2026/12/22 14:36:36 Scan: dispatched task=46921ee8-db65-488b-abd8-5671abbeb430 latency=198.292µs
+2026/12/22 14:36:36 Scan: dispatched task=380461de-4934-4741-970b-6b160193165c latency=209.709µs
+2026/12/22 14:36:36 Scan: dispatched task=4a35d446-4aaa-4534-9f20-42451eaa30fd latency=234.584µs
+2026/12/22 14:36:36 Scan: dispatched task=08a16720-4f4f-4d0c-b8f0-a5294f6477e6 latency=192.292µs
+2026/12/22 14:36:36 Scan: dispatched task=f3078326-ff65-44e9-b0de-996d218fe460 latency=284.209µs
+2026/12/22 14:36:36 Scan: dispatched task=f6990a67-f7eb-43b9-8b99-ddf579a280de latency=234.459µs
+2026/12/22 14:36:36 Scan: dispatched task=35b792c0-6d36-45e2-95cf-8a07383ded94 latency=203.083µs
+2026/12/22 14:36:36 Scan: dispatched task=fe920afb-ad55-495f-807e-cf2c2a4624be latency=529.917µs
+2026/12/22 14:36:36 Scan: dispatched task=76b85046-6a51-410a-a0db-596fb4149e3b latency=709.625µs
+2026/12/22 14:36:36 Scan: dispatched task=3554ec4b-f3fe-4a69-b9c5-9bbd2a6a3367 latency=196.958µs
+2026/12/22 14:36:36 Scan: dispatched task=0190a57d-4e15-410e-a10e-2fc192632684 latency=206.541µs
+2026/12/22 14:36:36 Scan: dispatched task=1160d212-d1b4-4c2c-9088-47788d29a817 latency=209.041µs
+2026/12/22 14:36:36 Scan: dispatched task=a3341e5a-bbc6-4613-b2a0-b218e9bfc1f8 latency=249.666µs
+2026/12/22 14:36:36 Scan: dispatched task=2ce9cca9-b388-4513-ae1a-d245ad1a2987 latency=222.709µs
+2026/12/22 14:36:36 Scan: dispatched task=7f617459-691c-4de0-a98f-91ce47af7797 latency=248.166µs
+2026/12/22 14:36:36 Scan: dispatched task=f944ea4a-b1aa-4033-a73e-e9ed465ee1ea latency=229µs
+2026/12/22 14:36:36 Scan: dispatched task=4c6509c3-6468-4f6c-aa07-7922992a1995 latency=169.792µs
+2026/12/22 14:36:36 Scan: dispatched task=2c98b9b0-68cc-42ec-b9d8-fac93892ea30 latency=188.917µs
+2026/12/22 14:36:36 Scan: dispatched task=3570e62b-ce0f-43cd-aabb-d124abdde7ca latency=246.125µs
+2026/12/22 14:36:36 Scan: dispatched task=e628e966-2405-4edf-9d18-299295b04d00 latency=190.083µs
+2026/12/22 14:36:36 Scan: dispatched task=5b83a71b-9281-4685-bf76-0bb281e4af96 latency=190.584µs
+2026/12/22 14:36:36 Scan: dispatched task=76ee2217-f2b6-479e-9ce7-fb23892381b4 latency=288µs
+2026/12/22 14:36:36 Scan: dispatched task=5362da5d-07b6-431c-8108-da7c99a81e80 latency=291.209µs
+2026/12/22 14:36:36 Scan: dispatched task=5f6ffb6f-799a-4e88-b14f-b930849c226d latency=233.583µs
+2026/12/22 14:36:36 Scan: dispatched task=6198c935-b906-48a9-96e8-99b87513453d latency=209.125µs
+2026/12/22 14:36:36 Scan: dispatched task=919e56c7-55c9-4d1e-aab9-17487d6adadd latency=175.917µs
+2026/12/22 14:36:36 Scan: dispatched task=3d11a9ac-5c89-4ba0-8905-16a4bff7d2fa latency=210.667µs
+2026/12/22 14:36:36 Scan: dispatched task=34adc7ed-04b4-48f2-890b-bbf618ff30b0 latency=210.417µs
+2026/12/22 14:36:36 Scan: dispatched task=8ce0f5c6-c6ad-4322-9b64-b411d99a6a82 latency=408µs
+2026/12/22 14:36:36 Scan: dispatched task=cb1c3d14-aaab-49b8-a59b-7d8d05091c44 latency=295.583µs
+2026/12/22 14:36:36 Scan: dispatched task=cd1b630a-c505-4f40-a31c-0ccd2d41f21d latency=312.209µs
+2026/12/22 14:36:36 Scan: dispatched task=d9769dbe-8cd7-4518-adb1-b0c38dd797f1 latency=225.875µs
+2026/12/22 14:36:36 Scan: dispatched task=ef31d736-0131-40a7-9a14-79fca7fb59c2 latency=302µs
+2026/12/22 14:36:36 Scan: dispatched task=36fb9ffa-d9f7-4de9-a1aa-5c6a0a7d4b7c latency=282.583µs
+2026/12/22 14:36:36 Scan: dispatched task=ef43210a-5f34-4669-9051-d120f8d60176 latency=319µs
+2026/12/22 14:36:36 Scan: dispatched task=2bffb589-ebca-4080-9865-f6f9ef27edf5 latency=376.875µs
+2026/12/22 14:36:36 Scan: dispatched task=8a281612-b9ad-4662-9f67-3eb128d0fc94 latency=344.792µs
+2026/12/22 14:36:36 Scan: dispatched task=b5b6330b-1155-4aec-8db1-409be7ad66cd latency=284.667µs
+2026/12/22 14:36:36 Scan: dispatched task=ee78b775-b9de-4b81-92ed-4fd0aa69f4cd latency=258.542µs
+2026/12/22 14:36:36 Scan: dispatched task=aa9841af-c71b-4a55-a1d8-e4a6acb89284 latency=285.583µs
+2026/12/22 14:36:36 Scan: dispatched task=f52225e5-88f8-4cd6-a7f5-6db9dbd67e08 latency=250.625µs
+2026/12/22 14:36:36 Scan: dispatched task=1acfd663-efae-4bd0-a58f-3b22ddfc6026 latency=282.75µs
+2026/12/22 14:36:36 Scan: dispatched task=06ede0ba-4387-4199-8cdd-f0be56400888 latency=341.291µs
+2026/12/22 14:36:36 Scan: dispatched task=a8b6bdae-458f-4790-b53d-0e07632448f4 latency=235.792µs
+2026/12/22 14:36:36 Scan: dispatched task=2f1d6157-d22b-42f1-9b98-c156f55dbe5a latency=269.667µs
+2026/12/22 14:36:36 Scan: dispatched task=fe0b3e08-e8a4-4d7f-aaa3-e0bbaea2d5ec latency=223.834µs
+2026/12/22 14:36:36 Scan: dispatched task=7e6ad57b-e97a-4e8c-84d9-4ecfd2aa92af latency=173.125µs
+2026/12/22 14:36:36 Scan: dispatched task=ef15beae-eb58-4b0f-b4a8-eadff616e2ac latency=253.375µs
+2026/12/22 14:36:36 Scan: dispatched task=617a60b5-8c9c-48cc-98a3-31529e36cfdc latency=223µs
+2026/12/22 14:36:36 Scan: dispatched task=56fe30a3-4aae-4a9a-97e2-68bb1d7fa7d1 latency=150.916µs
+2026/12/22 14:36:36 Scan: dispatched task=aa15b99f-7166-4336-b239-acd728745e4e latency=175.167µs
+2026/12/22 14:36:37 Scan: dispatched task=e38f5a3e-9786-41dc-a2a7-40b3c86268d1 latency=191.625µs
+2026/12/22 14:36:37 Scan: dispatched task=f8eb2de7-69e2-4b6c-9bdc-bbaf0458d5f1 latency=169.375µs
+2026/12/22 14:36:37 Scan: dispatched task=92b79d6c-111e-4fe7-a769-c577277ca4b6 latency=213.625µs
+2026/12/22 14:36:37 Scan: dispatched task=687994f2-fe71-4abd-af39-d42fa388b708 latency=189.75µs
+2026/12/22 14:36:37 Scan: dispatched task=14820c98-7f2c-4887-9694-c5a5a4947539 latency=196.208µs
+2026/12/22 14:36:37 Scan: dispatched task=11246841-2d39-432c-b011-4ccfacc1fb87 latency=188.375µs
+2026/12/22 14:36:37 Scan: dispatched task=35bfb820-d889-4eb2-93b7-e287c149de74 latency=176.042µs
+2026/12/22 14:36:37 Scan: dispatched task=b7754b85-4f77-4cc3-aa6e-7a606cdf8642 latency=189µs
+2026/12/22 14:36:37 Scan: dispatched task=bf2f9359-013e-40d6-8d94-f182e038f9ef latency=165.25µs
+2026/12/22 14:36:37 Scan: dispatched task=08806b24-debc-41cc-9e11-9f3a51788b9a latency=204.375µs
+2026/12/22 14:36:37 Scan: dispatched task=830b79fb-5abc-4e42-92a2-e291a2194a76 latency=298.625µs
+2026/12/22 14:36:37 Scan: dispatched task=841d117f-00d5-4ef7-b1d9-bf84a09595df latency=222.875µs
+2026/12/22 14:36:37 Scan: dispatched task=870b2514-0517-4af0-b2c0-014f16ed62ed latency=259.625µs
+2026/12/22 14:36:37 Scan: dispatched task=da53a99d-af30-4513-979b-4cab84a1ace8 latency=172.292µs
+2026/12/22 14:36:37 Scan: dispatched task=681e4996-4a77-4af3-81f9-2ac46c7e9b63 latency=243.125µs
+2026/12/22 14:36:37 Scan: dispatched task=696536c2-bd1b-4eae-a4d7-9fbbfa864573 latency=191.583µs
+2026/12/22 14:36:37 Scan: dispatched task=81d986c0-f40f-4479-8c1d-12b0934486a5 latency=159.458µs
+2026/12/22 14:36:37 Scan: dispatched task=6b8212ab-f5bf-49c0-9212-4d774598322f latency=196.666µs
+2026/12/22 14:36:37 Scan: dispatched task=7249a22a-0179-47a0-b465-5928d633d73c latency=198.5µs
+2026/12/22 14:36:37 Scan: dispatched task=3ab1b629-af5f-4ade-824d-23b1187bfde1 latency=175.125µs
+2026/12/22 14:36:37 Scan: dispatched task=a67a3898-3fda-4765-bbd4-41ee071d0265 latency=170.208µs
+2026/12/22 14:36:37 Scan: dispatched task=b746d899-861b-4a80-bc73-7250d1bb1936 latency=198µs
+2026/12/22 14:36:37 Scan: dispatched task=9e8a26f9-a2f9-4e99-9ba6-be5cc186d3d0 latency=172.875µs
+2026/12/22 14:36:37 Scan: dispatched task=35d60398-3d0b-435e-afd8-22bc7a0e2792 latency=200µs
+2026/12/22 14:36:37 Scan: dispatched task=751975e1-23c0-4cc0-b6ae-b6324ca15d34 latency=187.458µs
+2026/12/22 14:36:37 Scan: dispatched task=c0c84c89-c503-4eea-90c3-7d1d69e612d7 latency=155.25µs
+2026/12/22 14:36:37 Scan: dispatched task=ba17ac11-58eb-4969-9443-464abe8e5cfe latency=170.125µs
+2026/12/22 14:36:37 Scan: dispatched task=ba16d611-0cbc-4301-abe1-3bb52493e65b latency=150.166µs
+2026/12/22 14:36:37 Scan: dispatched task=acdc11eb-7421-4cb6-aaa7-a0b216fc68cd latency=155.834µs
+2026/12/22 14:36:37 Scan: dispatched task=2a9a3103-088f-42b3-bbcc-106ce77c434d latency=156.167µs
+2026/12/22 14:36:37 Scan: dispatched task=8baf28fe-8ec3-4076-ae29-cc851b398ef4 latency=173.875µs
+2026/12/22 14:36:37 Scan: dispatched task=e1f59acc-c424-4faf-a538-9ad91a451f5b latency=145.959µs
+2026/12/22 14:36:37 Scan: dispatched task=a0d29186-4f73-4f7f-97d9-f3c6d3ca7391 latency=149.416µs
+2026/12/22 14:36:37 Scan: dispatched task=91e9db95-8e74-4421-8911-f31505c0053c latency=317.125µs
+2026/12/22 14:36:37 Scan: dispatched task=2359551d-5f35-4765-b642-5bac68e837b9 latency=241.083µs
+2026/12/22 14:36:37 Scan: dispatched task=28bde871-1a5d-4c18-bbf7-e7ca258ffe44 latency=591.625µs
+2026/12/22 14:36:37 Scan cycle done: claimed=100 dispatched=100 failed=0 duration=29.282041ms
+2026/12/22 14:36:37 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:36:37 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=31.341917ms
+2026/12/22 14:36:37 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:36:37 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=31.388917ms
+2026/12/22 14:36:37 Scan: claimed 50 task(s) for dispatch
+2026/12/22 14:36:37 Scan: dispatched task=88062700-2f7a-4a93-b34a-d3e0cb553d72 latency=526.958µs
+2026/12/22 14:36:37 Scan: dispatched task=caed5a28-f1b7-47c5-a1ec-a108e9f50855 latency=229.292µs
+2026/12/22 14:36:37 Scan: dispatched task=5917d257-c565-4e11-8f63-a219ee49c4dd latency=245.5µs
+2026/12/22 14:36:37 Scan: dispatched task=1ff9f622-e119-4b7a-9953-98fe10c57b88 latency=210.209µs
+2026/12/22 14:36:37 Scan: dispatched task=ab437e00-058e-4b7b-b45d-373df2dc4148 latency=192.834µs
+2026/12/22 14:36:37 Scan: dispatched task=3f7f8d5c-3b06-4dc9-b5ce-c7e3235c9fe8 latency=192.916µs
+2026/12/22 14:36:37 Scan: dispatched task=f5132011-c38a-4aab-aa9c-40f8bd9da31d latency=218.166µs
+2026/12/22 14:36:37 Scan: dispatched task=2281ddd2-3871-40c1-9f28-e9e553b41933 latency=187.75µs
+2026/12/22 14:36:37 Scan: dispatched task=f725116d-c5c7-4536-827f-43bbc5779f69 latency=197.583µs
+2026/12/22 14:36:37 Scan: dispatched task=35114dd0-6716-49fe-a947-b24204c4e239 latency=220.167µs
+2026/12/22 14:36:37 Scan: dispatched task=b2ef6527-9ea2-4ad7-aaa4-8eb6bd657a29 latency=190.292µs
+2026/12/22 14:36:37 Scan: dispatched task=b6798c77-b2a1-4543-b7e3-789316d710b9 latency=189.167µs
+2026/12/22 14:36:37 Scan: dispatched task=1882b8ea-4da9-4c7d-b1fc-402e9f1bdb6d latency=173.334µs
+2026/12/22 14:36:37 Scan: dispatched task=50d3156e-63f3-4d7a-92ff-0537a9e4a8be latency=221.042µs
+2026/12/22 14:36:37 Scan: dispatched task=b1b67757-4b39-41e1-bab5-3852853ab90d latency=308.75µs
+2026/12/22 14:36:37 Scan: dispatched task=0c04c60f-e649-4270-b2c3-6b1e0de846d0 latency=354.958µs
+2026/12/22 14:36:37 Scan: dispatched task=1dbcc43f-4fbc-40e0-9fdc-af480b9bc943 latency=303.083µs
+2026/12/22 14:36:37 Scan: dispatched task=dba9b6db-23d8-4dc1-bc76-e390179c62cd latency=303.334µs
+2026/12/22 14:36:37 Scan: dispatched task=0645d45e-5766-4940-b9f5-ce467d9141a4 latency=336.584µs
+2026/12/22 14:36:37 Scan: dispatched task=1d47de74-3841-497d-9541-27a29993bf0e latency=274.75µs
+2026/12/22 14:36:37 Scan: dispatched task=b5dbcfda-afbd-4fed-82dd-e131aa9c6b9d latency=371.875µs
+2026/12/22 14:36:37 Scan: dispatched task=9e77aa01-e73a-4a0f-be80-eb02b225312b latency=212.292µs
+2026/12/22 14:36:37 Scan: dispatched task=19bfa941-cae0-466d-9c57-b39158628556 latency=187.708µs
+2026/12/22 14:36:37 Scan: dispatched task=a94ef1dd-5a86-4974-b9d0-2f2ec7d8d9c3 latency=412.458µs
+2026/12/22 14:36:37 Scan: dispatched task=d6916bfb-a6b2-4f5b-a9ec-98579f8f949b latency=184.709µs
+2026/12/22 14:36:37 Scan: dispatched task=34ba26e2-95b3-4783-ab98-b19ad7c4a1a3 latency=197.25µs
+2026/12/22 14:36:37 Scan: dispatched task=d4049824-d62e-4c35-a2d6-2b070c368112 latency=186.75µs
+2026/12/22 14:36:37 Scan: dispatched task=4011c4a8-397f-498b-b660-fbbe9f8601c8 latency=189.458µs
+2026/12/22 14:36:37 Scan: dispatched task=72e7e8de-7e41-4d66-bc8f-85b9d7e63af1 latency=206.041µs
+2026/12/22 14:36:37 Scan: dispatched task=aff4fe87-641a-4dae-9664-1e9c28d789fa latency=193.458µs
+2026/12/22 14:36:37 Scan: dispatched task=b5dd29d0-68b9-42de-ac76-dd3729be98b1 latency=188.208µs
+2026/12/22 14:36:37 Scan: dispatched task=8a4f9401-7cdb-4d8b-8093-4a83294a1516 latency=169.583µs
+2026/12/22 14:36:37 Scan: dispatched task=5777fb0c-fd54-4322-87a3-0c6d9f9a3dab latency=149.375µs
+2026/12/22 14:36:37 Scan: dispatched task=e7a243c9-3a3d-484b-8655-e990f58b2775 latency=170.167µs
+2026/12/22 14:36:37 Scan: dispatched task=fea0ea74-35be-4f9f-b0d7-11024f30474d latency=160.875µs
+2026/12/22 14:36:37 Scan: dispatched task=7d06606b-df15-42a8-b5b7-8a976b5794ec latency=174.292µs
+2026/12/22 14:36:37 Scan: dispatched task=6f94a4b6-2c7c-4955-97d2-2c68af39ae92 latency=160.041µs
+2026/12/22 14:36:37 Scan: dispatched task=04cbdfc3-1aa3-4014-b60c-c93e50a140d1 latency=174.542µs
+2026/12/22 14:36:37 Scan: dispatched task=8622bb5a-5985-451b-960d-5124e48ee1a7 latency=217.583µs
+2026/12/22 14:36:37 Scan: dispatched task=4cdef3fd-1574-45d0-8d30-0f1781352d0c latency=185.5µs
+2026/12/22 14:36:37 Scan: dispatched task=0a4db815-12f1-460b-8010-a56ba86aa3c0 latency=175.958µs
+2026/12/22 14:36:37 Scan: dispatched task=e766f342-ed1f-4ccf-b1b1-38ada904319f latency=174.833µs
+2026/12/22 14:36:37 Scan: dispatched task=b622f6e9-e968-4d03-9d6b-ff8cbe4f8f64 latency=175.833µs
+2026/12/22 14:36:37 Scan: dispatched task=eb998462-e294-4c8f-8eac-0dbe2d235dc1 latency=341.75µs
+2026/12/22 14:36:37 Scan: dispatched task=78f618c7-c8c4-40f7-a062-6a39f89159ac latency=389µs
+2026/12/22 14:36:37 Scan: dispatched task=a4a41d0b-0601-4449-8864-a45571e694a2 latency=283.666µs
+2026/12/22 14:36:37 Scan: dispatched task=8c76b7d0-280f-42eb-8899-4ea27a2a214b latency=275.75µs
+2026/12/22 14:36:37 Scan: dispatched task=80e23911-f146-42d5-97a4-7a5ea11c7532 latency=214.458µs
+2026/12/22 14:36:37 Scan: dispatched task=3213ad90-64b7-4995-bef0-88790cfb4fff latency=259.042µs
+2026/12/22 14:36:37 Scan: dispatched task=06848d90-d3e5-4fd3-a662-84f077605e33 latency=166.667µs
+2026/12/22 14:36:37 Scan cycle done: claimed=50 dispatched=50 failed=0 duration=44.231625ms
+--- PASS: TestConcurrentScansDispatchEachTaskOnce (0.25s)
+=== RUN   TestScanSkipsStartedAndFinishedTasks
+2026/12/22 14:36:37 Registering worker: 1
+2026/12/22 14:36:37 Registered worker 1 (total workers: 1)
+2026/12/22 14:36:37 STARTED task=f74ccf30-d458-4abb-9522-2400fe604a44 worker=w attempt=a
+2026/12/22 14:36:37 STARTED task=1a464907-834e-411a-85f5-f5c91439431f worker=w attempt=a
+2026/12/22 14:36:37 COMPLETE task=1a464907-834e-411a-85f5-f5c91439431f worker=w attempt=a
+2026/12/22 14:36:37 Scan cycle start: worker_count=1
+2026/12/22 14:36:37 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:36:37 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=643.292µs
+--- PASS: TestScanSkipsStartedAndFinishedTasks (0.09s)
+=== RUN   TestFailedDispatchReturnsTaskToQueue
+2026/12/22 14:36:37 Scan cycle start: worker_count=0
+2026/12/22 14:36:37 Scan: claimed 1 task(s) for dispatch
+2026/12/22 14:36:37 Scan: dispatch failed for task efc82b04-8474-4cbd-bc76-1182134ef0e9: no workers available
+2026/12/22 14:36:37 Scan cycle done: claimed=1 dispatched=0 failed=1 duration=1.292833ms
+--- PASS: TestFailedDispatchReturnsTaskToQueue (0.08s)
+=== RUN   TestWorkerPoolConcurrentAccess
+2026/12/22 14:36:37 Registering worker: 1000
+2026/12/22 14:36:37 Registered worker 1000 (total workers: 1)
+2026/12/22 14:36:37 Registering worker: 1001
+2026/12/22 14:36:37 Registered worker 1001 (total workers: 2)
+2026/12/22 14:36:37 Registering worker: 1002
+2026/12/22 14:36:37 Registered worker 1002 (total workers: 3)
+2026/12/22 14:36:37 Registering worker: 1003
+2026/12/22 14:36:37 Registered worker 1003 (total workers: 4)
+2026/12/22 14:36:37 Registering worker: 1004
+2026/12/22 14:36:37 Registered worker 1004 (total workers: 5)
+2026/12/22 14:36:37 Registering worker: 0
+2026/12/22 14:36:37 Registered worker 0 (total workers: 6)
+2026/12/22 14:36:37 Worker pool size after eviction check: 6
+2026/12/22 14:36:37 Registering worker: 1005
+2026/12/22 14:36:37 Registered worker 1005 (total workers: 7)
+2026/12/22 14:36:37 Registering worker: 1
+2026/12/22 14:36:37 Registered worker 1 (total workers: 8)
+2026/12/22 14:36:37 Registering worker: 2
+2026/12/22 14:36:37 Registered worker 2 (total workers: 9)
+2026/12/22 14:36:37 Registering worker: 3
+2026/12/22 14:36:37 Registered worker 3 (total workers: 10)
+2026/12/22 14:36:37 Registering worker: 4
+2026/12/22 14:36:37 Registered worker 4 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 5
+2026/12/22 14:36:37 Registered worker 5 (total workers: 12)
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1006
+2026/12/22 14:36:37 Registered worker 1006 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1007
+2026/12/22 14:36:37 Registered worker 1007 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1008
+2026/12/22 14:36:37 Registered worker 1008 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1009
+2026/12/22 14:36:37 Registered worker 1009 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 1010
+2026/12/22 14:36:37 Registered worker 1010 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 6
+2026/12/22 14:36:37 Registered worker 6 (total workers: 18)
+2026/12/22 14:36:37 Removing inactive worker: 1001
+2026/12/22 14:36:37 Removing inactive worker: 1002
+2026/12/22 14:36:37 Removing inactive worker: 0
+2026/12/22 14:36:37 Removing inactive worker: 1003
+2026/12/22 14:36:37 Removing inactive worker: 1004
+2026/12/22 14:36:37 Removing inactive worker: 1000
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1011
+2026/12/22 14:36:37 Registered worker 1011 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1012
+2026/12/22 14:36:37 Registered worker 1012 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1013
+2026/12/22 14:36:37 Registered worker 1013 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1014
+2026/12/22 14:36:37 Registered worker 1014 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 1015
+2026/12/22 14:36:37 Registered worker 1015 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 7
+2026/12/22 14:36:37 Registered worker 7 (total workers: 18)
+2026/12/22 14:36:37 Removing inactive worker: 3
+2026/12/22 14:36:37 Removing inactive worker: 1
+2026/12/22 14:36:37 Removing inactive worker: 4
+2026/12/22 14:36:37 Removing inactive worker: 1005
+2026/12/22 14:36:37 Removing inactive worker: 2
+2026/12/22 14:36:37 Removing inactive worker: 5
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1016
+2026/12/22 14:36:37 Registered worker 1016 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1017
+2026/12/22 14:36:37 Registered worker 1017 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1018
+2026/12/22 14:36:37 Registered worker 1018 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1019
+2026/12/22 14:36:37 Registered worker 1019 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 1020
+2026/12/22 14:36:37 Registered worker 1020 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 8
+2026/12/22 14:36:37 Registered worker 8 (total workers: 18)
+2026/12/22 14:36:37 Removing inactive worker: 1009
+2026/12/22 14:36:37 Removing inactive worker: 6
+2026/12/22 14:36:37 Removing inactive worker: 1006
+2026/12/22 14:36:37 Removing inactive worker: 1010
+2026/12/22 14:36:37 Removing inactive worker: 1007
+2026/12/22 14:36:37 Removing inactive worker: 1008
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1021
+2026/12/22 14:36:37 Registered worker 1021 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1022
+2026/12/22 14:36:37 Registered worker 1022 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1023
+2026/12/22 14:36:37 Registered worker 1023 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1024
+2026/12/22 14:36:37 Registered worker 1024 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 1025
+2026/12/22 14:36:37 Registered worker 1025 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 9
+2026/12/22 14:36:37 Registered worker 9 (total workers: 18)
+2026/12/22 14:36:37 Removing inactive worker: 1015
+2026/12/22 14:36:37 Removing inactive worker: 7
+2026/12/22 14:36:37 Removing inactive worker: 1011
+2026/12/22 14:36:37 Removing inactive worker: 1013
+2026/12/22 14:36:37 Removing inactive worker: 1012
+2026/12/22 14:36:37 Removing inactive worker: 1014
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1026
+2026/12/22 14:36:37 Registered worker 1026 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1027
+2026/12/22 14:36:37 Registered worker 1027 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1028
+2026/12/22 14:36:37 Registered worker 1028 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1029
+2026/12/22 14:36:37 Registered worker 1029 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 10
+2026/12/22 14:36:37 Registered worker 10 (total workers: 17)
+2026/12/22 14:36:37 Removing inactive worker: 1016
+2026/12/22 14:36:37 Removing inactive worker: 1018
+2026/12/22 14:36:37 Removing inactive worker: 1020
+2026/12/22 14:36:37 Removing inactive worker: 1017
+2026/12/22 14:36:37 Removing inactive worker: 1019
+2026/12/22 14:36:37 Removing inactive worker: 8
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1030
+2026/12/22 14:36:37 Registered worker 1030 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1031
+2026/12/22 14:36:37 Registered worker 1031 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1032
+2026/12/22 14:36:37 Registered worker 1032 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1033
+2026/12/22 14:36:37 Registered worker 1033 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 11
+2026/12/22 14:36:37 Registered worker 11 (total workers: 16)
+2026/12/22 14:36:37 Removing inactive worker: 1024
+2026/12/22 14:36:37 Removing inactive worker: 1025
+2026/12/22 14:36:37 Removing inactive worker: 9
+2026/12/22 14:36:37 Removing inactive worker: 1021
+2026/12/22 14:36:37 Removing inactive worker: 1022
+2026/12/22 14:36:37 Removing inactive worker: 1023
+2026/12/22 14:36:37 Worker pool size after eviction check: 10
+2026/12/22 14:36:37 Registering worker: 1034
+2026/12/22 14:36:37 Registered worker 1034 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 1035
+2026/12/22 14:36:37 Registered worker 1035 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1036
+2026/12/22 14:36:37 Registered worker 1036 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1037
+2026/12/22 14:36:37 Registered worker 1037 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 12
+2026/12/22 14:36:37 Registered worker 12 (total workers: 15)
+2026/12/22 14:36:37 Removing inactive worker: 1027
+2026/12/22 14:36:37 Removing inactive worker: 1029
+2026/12/22 14:36:37 Removing inactive worker: 1028
+2026/12/22 14:36:37 Removing inactive worker: 10
+2026/12/22 14:36:37 Removing inactive worker: 1026
+2026/12/22 14:36:37 Worker pool size after eviction check: 10
+2026/12/22 14:36:37 Registering worker: 1038
+2026/12/22 14:36:37 Registered worker 1038 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 1039
+2026/12/22 14:36:37 Registered worker 1039 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1040
+2026/12/22 14:36:37 Registered worker 1040 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1041
+2026/12/22 14:36:37 Registered worker 1041 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1042
+2026/12/22 14:36:37 Registered worker 1042 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 13
+2026/12/22 14:36:37 Registered worker 13 (total workers: 16)
+2026/12/22 14:36:37 Removing inactive worker: 11
+2026/12/22 14:36:37 Removing inactive worker: 1030
+2026/12/22 14:36:37 Removing inactive worker: 1031
+2026/12/22 14:36:37 Removing inactive worker: 1032
+2026/12/22 14:36:37 Removing inactive worker: 1033
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1043
+2026/12/22 14:36:37 Registered worker 1043 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1044
+2026/12/22 14:36:37 Registered worker 1044 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1045
+2026/12/22 14:36:37 Registered worker 1045 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1046
+2026/12/22 14:36:37 Registered worker 1046 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1047
+2026/12/22 14:36:37 Registered worker 1047 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 14
+2026/12/22 14:36:37 Registered worker 14 (total workers: 17)
+2026/12/22 14:36:37 Removing inactive worker: 1035
+2026/12/22 14:36:37 Removing inactive worker: 1034
+2026/12/22 14:36:37 Removing inactive worker: 1036
+2026/12/22 14:36:37 Removing inactive worker: 1037
+2026/12/22 14:36:37 Removing inactive worker: 12
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1048
+2026/12/22 14:36:37 Registered worker 1048 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1049
+2026/12/22 14:36:37 Registered worker 1049 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1050
+2026/12/22 14:36:37 Registered worker 1050 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1051
+2026/12/22 14:36:37 Registered worker 1051 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 1052
+2026/12/22 14:36:37 Registered worker 1052 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 15
+2026/12/22 14:36:37 Registered worker 15 (total workers: 18)
+2026/12/22 14:36:37 Removing inactive worker: 1039
+2026/12/22 14:36:37 Removing inactive worker: 1041
+2026/12/22 14:36:37 Removing inactive worker: 13
+2026/12/22 14:36:37 Removing inactive worker: 1040
+2026/12/22 14:36:37 Removing inactive worker: 1038
+2026/12/22 14:36:37 Removing inactive worker: 1042
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1053
+2026/12/22 14:36:37 Registered worker 1053 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1054
+2026/12/22 14:36:37 Registered worker 1054 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1055
+2026/12/22 14:36:37 Registered worker 1055 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1056
+2026/12/22 14:36:37 Registered worker 1056 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 1057
+2026/12/22 14:36:37 Registered worker 1057 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 16
+2026/12/22 14:36:37 Registered worker 16 (total workers: 18)
+2026/12/22 14:36:37 Removing inactive worker: 1045
+2026/12/22 14:36:37 Removing inactive worker: 1046
+2026/12/22 14:36:37 Removing inactive worker: 1047
+2026/12/22 14:36:37 Removing inactive worker: 14
+2026/12/22 14:36:37 Removing inactive worker: 1043
+2026/12/22 14:36:37 Removing inactive worker: 1044
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1058
+2026/12/22 14:36:37 Registered worker 1058 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1059
+2026/12/22 14:36:37 Registered worker 1059 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1060
+2026/12/22 14:36:37 Registered worker 1060 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1061
+2026/12/22 14:36:37 Registered worker 1061 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 17
+2026/12/22 14:36:37 Registered worker 17 (total workers: 17)
+2026/12/22 14:36:37 Removing inactive worker: 1051
+2026/12/22 14:36:37 Removing inactive worker: 1052
+2026/12/22 14:36:37 Removing inactive worker: 15
+2026/12/22 14:36:37 Removing inactive worker: 1048
+2026/12/22 14:36:37 Removing inactive worker: 1049
+2026/12/22 14:36:37 Removing inactive worker: 1050
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1062
+2026/12/22 14:36:37 Registered worker 1062 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1063
+2026/12/22 14:36:37 Registered worker 1063 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1064
+2026/12/22 14:36:37 Registered worker 1064 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1065
+2026/12/22 14:36:37 Registered worker 1065 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1066
+2026/12/22 14:36:37 Registered worker 1066 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 18
+2026/12/22 14:36:37 Registered worker 18 (total workers: 17)
+2026/12/22 14:36:37 Removing inactive worker: 1054
+2026/12/22 14:36:37 Removing inactive worker: 1057
+2026/12/22 14:36:37 Removing inactive worker: 16
+2026/12/22 14:36:37 Removing inactive worker: 1053
+2026/12/22 14:36:37 Removing inactive worker: 1056
+2026/12/22 14:36:37 Removing inactive worker: 1055
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1067
+2026/12/22 14:36:37 Registered worker 1067 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1068
+2026/12/22 14:36:37 Registered worker 1068 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1069
+2026/12/22 14:36:37 Registered worker 1069 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1070
+2026/12/22 14:36:37 Registered worker 1070 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 19
+2026/12/22 14:36:37 Registered worker 19 (total workers: 16)
+2026/12/22 14:36:37 Removing inactive worker: 17
+2026/12/22 14:36:37 Removing inactive worker: 1060
+2026/12/22 14:36:37 Removing inactive worker: 1059
+2026/12/22 14:36:37 Removing inactive worker: 1061
+2026/12/22 14:36:37 Removing inactive worker: 1058
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1071
+2026/12/22 14:36:37 Registered worker 1071 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1072
+2026/12/22 14:36:37 Registered worker 1072 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1073
+2026/12/22 14:36:37 Registered worker 1073 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1074
+2026/12/22 14:36:37 Registered worker 1074 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1075
+2026/12/22 14:36:37 Registered worker 1075 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 20
+2026/12/22 14:36:37 Registered worker 20 (total workers: 17)
+2026/12/22 14:36:37 Removing inactive worker: 1062
+2026/12/22 14:36:37 Removing inactive worker: 1063
+2026/12/22 14:36:37 Removing inactive worker: 18
+2026/12/22 14:36:37 Removing inactive worker: 1064
+2026/12/22 14:36:37 Removing inactive worker: 1065
+2026/12/22 14:36:37 Removing inactive worker: 1066
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1076
+2026/12/22 14:36:37 Registered worker 1076 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1077
+2026/12/22 14:36:37 Registered worker 1077 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1078
+2026/12/22 14:36:37 Registered worker 1078 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1079
+2026/12/22 14:36:37 Registered worker 1079 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1080
+2026/12/22 14:36:37 Registered worker 1080 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 21
+2026/12/22 14:36:37 Registered worker 21 (total workers: 17)
+2026/12/22 14:36:37 Removing inactive worker: 1068
+2026/12/22 14:36:37 Removing inactive worker: 1069
+2026/12/22 14:36:37 Removing inactive worker: 1067
+2026/12/22 14:36:37 Removing inactive worker: 1070
+2026/12/22 14:36:37 Removing inactive worker: 19
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1081
+2026/12/22 14:36:37 Registered worker 1081 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1082
+2026/12/22 14:36:37 Registered worker 1082 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1083
+2026/12/22 14:36:37 Registered worker 1083 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1084
+2026/12/22 14:36:37 Registered worker 1084 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 1085
+2026/12/22 14:36:37 Registered worker 1085 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 22
+2026/12/22 14:36:37 Registered worker 22 (total workers: 18)
+2026/12/22 14:36:37 Removing inactive worker: 1071
+2026/12/22 14:36:37 Removing inactive worker: 1074
+2026/12/22 14:36:37 Removing inactive worker: 1073
+2026/12/22 14:36:37 Removing inactive worker: 1075
+2026/12/22 14:36:37 Removing inactive worker: 20
+2026/12/22 14:36:37 Removing inactive worker: 1072
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1086
+2026/12/22 14:36:37 Registered worker 1086 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1087
+2026/12/22 14:36:37 Registered worker 1087 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1088
+2026/12/22 14:36:37 Registered worker 1088 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1089
+2026/12/22 14:36:37 Registered worker 1089 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 1090
+2026/12/22 14:36:37 Registered worker 1090 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 23
+2026/12/22 14:36:37 Registered worker 23 (total workers: 18)
+2026/12/22 14:36:37 Removing inactive worker: 1079
+2026/12/22 14:36:37 Removing inactive worker: 1080
+2026/12/22 14:36:37 Removing inactive worker: 21
+2026/12/22 14:36:37 Removing inactive worker: 1078
+2026/12/22 14:36:37 Removing inactive worker: 1076
+2026/12/22 14:36:37 Removing inactive worker: 1077
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1091
+2026/12/22 14:36:37 Registered worker 1091 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1092
+2026/12/22 14:36:37 Registered worker 1092 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1093
+2026/12/22 14:36:37 Registered worker 1093 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1094
+2026/12/22 14:36:37 Registered worker 1094 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 24
+2026/12/22 14:36:37 Registered worker 24 (total workers: 17)
+2026/12/22 14:36:37 Removing inactive worker: 1082
+2026/12/22 14:36:37 Removing inactive worker: 1081
+2026/12/22 14:36:37 Removing inactive worker: 1084
+2026/12/22 14:36:37 Removing inactive worker: 1085
+2026/12/22 14:36:37 Removing inactive worker: 1083
+2026/12/22 14:36:37 Removing inactive worker: 22
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1095
+2026/12/22 14:36:37 Registered worker 1095 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1096
+2026/12/22 14:36:37 Registered worker 1096 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1097
+2026/12/22 14:36:37 Registered worker 1097 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1098
+2026/12/22 14:36:37 Registered worker 1098 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 25
+2026/12/22 14:36:37 Registered worker 25 (total workers: 16)
+2026/12/22 14:36:37 Removing inactive worker: 1086
+2026/12/22 14:36:37 Removing inactive worker: 1087
+2026/12/22 14:36:37 Removing inactive worker: 1088
+2026/12/22 14:36:37 Removing inactive worker: 1090
+2026/12/22 14:36:37 Removing inactive worker: 23
+2026/12/22 14:36:37 Removing inactive worker: 1089
+2026/12/22 14:36:37 Worker pool size after eviction check: 10
+2026/12/22 14:36:37 Registering worker: 1099
+2026/12/22 14:36:37 Registered worker 1099 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 1100
+2026/12/22 14:36:37 Registered worker 1100 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1101
+2026/12/22 14:36:37 Registered worker 1101 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1102
+2026/12/22 14:36:37 Registered worker 1102 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 26
+2026/12/22 14:36:37 Registered worker 26 (total workers: 15)
+2026/12/22 14:36:37 Removing inactive worker: 1091
+2026/12/22 14:36:37 Removing inactive worker: 1092
+2026/12/22 14:36:37 Removing inactive worker: 1093
+2026/12/22 14:36:37 Removing inactive worker: 24
+2026/12/22 14:36:37 Removing inactive worker: 1094
+2026/12/22 14:36:37 Worker pool size after eviction check: 10
+2026/12/22 14:36:37 Registering worker: 1103
+2026/12/22 14:36:37 Registered worker 1103 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 1104
+2026/12/22 14:36:37 Registered worker 1104 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1105
+2026/12/22 14:36:37 Registered worker 1105 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1106
+2026/12/22 14:36:37 Registered worker 1106 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1107
+2026/12/22 14:36:37 Registered worker 1107 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 27
+2026/12/22 14:36:37 Registered worker 27 (total workers: 16)
+2026/12/22 14:36:37 Removing inactive worker: 1098
+2026/12/22 14:36:37 Removing inactive worker: 25
+2026/12/22 14:36:37 Removing inactive worker: 1096
+2026/12/22 14:36:37 Removing inactive worker: 1097
+2026/12/22 14:36:37 Removing inactive worker: 1095
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1108
+2026/12/22 14:36:37 Registered worker 1108 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1109
+2026/12/22 14:36:37 Registered worker 1109 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1110
+2026/12/22 14:36:37 Registered worker 1110 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1111
+2026/12/22 14:36:37 Registered worker 1111 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1112
+2026/12/22 14:36:37 Registered worker 1112 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 28
+2026/12/22 14:36:37 Registered worker 28 (total workers: 17)
+2026/12/22 14:36:37 Removing inactive worker: 1100
+2026/12/22 14:36:37 Removing inactive worker: 1102
+2026/12/22 14:36:37 Removing inactive worker: 26
+2026/12/22 14:36:37 Removing inactive worker: 1099
+2026/12/22 14:36:37 Removing inactive worker: 1101
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1113
+2026/12/22 14:36:37 Registered worker 1113 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1114
+2026/12/22 14:36:37 Registered worker 1114 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1115
+2026/12/22 14:36:37 Registered worker 1115 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1116
+2026/12/22 14:36:37 Registered worker 1116 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 1117
+2026/12/22 14:36:37 Registered worker 1117 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 29
+2026/12/22 14:36:37 Registered worker 29 (total workers: 18)
+2026/12/22 14:36:37 Removing inactive worker: 27
+2026/12/22 14:36:37 Removing inactive worker: 1106
+2026/12/22 14:36:37 Removing inactive worker: 1103
+2026/12/22 14:36:37 Removing inactive worker: 1104
+2026/12/22 14:36:37 Removing inactive worker: 1105
+2026/12/22 14:36:37 Removing inactive worker: 1107
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1118
+2026/12/22 14:36:37 Registered worker 1118 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1119
+2026/12/22 14:36:37 Registered worker 1119 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1120
+2026/12/22 14:36:37 Registered worker 1120 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1121
+2026/12/22 14:36:37 Registered worker 1121 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 30
+2026/12/22 14:36:37 Registered worker 30 (total workers: 17)
+2026/12/22 14:36:37 Removing inactive worker: 1109
+2026/12/22 14:36:37 Removing inactive worker: 1110
+2026/12/22 14:36:37 Removing inactive worker: 1111
+2026/12/22 14:36:37 Removing inactive worker: 1112
+2026/12/22 14:36:37 Removing inactive worker: 28
+2026/12/22 14:36:37 Removing inactive worker: 1108
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1122
+2026/12/22 14:36:37 Registered worker 1122 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1123
+2026/12/22 14:36:37 Registered worker 1123 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1124
+2026/12/22 14:36:37 Registered worker 1124 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1125
+2026/12/22 14:36:37 Registered worker 1125 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 31
+2026/12/22 14:36:37 Registered worker 31 (total workers: 16)
+2026/12/22 14:36:37 Removing inactive worker: 1115
+2026/12/22 14:36:37 Removing inactive worker: 1113
+2026/12/22 14:36:37 Removing inactive worker: 1116
+2026/12/22 14:36:37 Removing inactive worker: 1117
+2026/12/22 14:36:37 Removing inactive worker: 29
+2026/12/22 14:36:37 Removing inactive worker: 1114
+2026/12/22 14:36:37 Worker pool size after eviction check: 10
+2026/12/22 14:36:37 Registering worker: 1126
+2026/12/22 14:36:37 Registered worker 1126 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 1127
+2026/12/22 14:36:37 Registered worker 1127 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1128
+2026/12/22 14:36:37 Registered worker 1128 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1129
+2026/12/22 14:36:37 Registered worker 1129 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 32
+2026/12/22 14:36:37 Registered worker 32 (total workers: 15)
+2026/12/22 14:36:37 Removing inactive worker: 1118
+2026/12/22 14:36:37 Removing inactive worker: 1121
+2026/12/22 14:36:37 Removing inactive worker: 1120
+2026/12/22 14:36:37 Removing inactive worker: 30
+2026/12/22 14:36:37 Removing inactive worker: 1119
+2026/12/22 14:36:37 Worker pool size after eviction check: 10
+2026/12/22 14:36:37 Registering worker: 1130
+2026/12/22 14:36:37 Registered worker 1130 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 1131
+2026/12/22 14:36:37 Registered worker 1131 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1132
+2026/12/22 14:36:37 Registered worker 1132 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1133
+2026/12/22 14:36:37 Registered worker 1133 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1134
+2026/12/22 14:36:37 Registered worker 1134 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 33
+2026/12/22 14:36:37 Registered worker 33 (total workers: 16)
+2026/12/22 14:36:37 Removing inactive worker: 1124
+2026/12/22 14:36:37 Removing inactive worker: 1123
+2026/12/22 14:36:37 Removing inactive worker: 1125
+2026/12/22 14:36:37 Removing inactive worker: 31
+2026/12/22 14:36:37 Removing inactive worker: 1122
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1135
+2026/12/22 14:36:37 Registered worker 1135 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1136
+2026/12/22 14:36:37 Registered worker 1136 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1137
+2026/12/22 14:36:37 Registered worker 1137 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 34
+2026/12/22 14:36:37 Registered worker 34 (total workers: 15)
+2026/12/22 14:36:37 Removing inactive worker: 1126
+2026/12/22 14:36:37 Removing inactive worker: 1128
+2026/12/22 14:36:37 Removing inactive worker: 1129
+2026/12/22 14:36:37 Removing inactive worker: 32
+2026/12/22 14:36:37 Removing inactive worker: 1127
+2026/12/22 14:36:37 Worker pool size after eviction check: 10
+2026/12/22 14:36:37 Registering worker: 1138
+2026/12/22 14:36:37 Registered worker 1138 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 1139
+2026/12/22 14:36:37 Registered worker 1139 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1140
+2026/12/22 14:36:37 Registered worker 1140 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1141
+2026/12/22 14:36:37 Registered worker 1141 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1142
+2026/12/22 14:36:37 Registered worker 1142 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 35
+2026/12/22 14:36:37 Registered worker 35 (total workers: 16)
+2026/12/22 14:36:37 Removing inactive worker: 1130
+2026/12/22 14:36:37 Removing inactive worker: 1131
+2026/12/22 14:36:37 Removing inactive worker: 1133
+2026/12/22 14:36:37 Removing inactive worker: 1134
+2026/12/22 14:36:37 Removing inactive worker: 1132
+2026/12/22 14:36:37 Removing inactive worker: 33
+2026/12/22 14:36:37 Worker pool size after eviction check: 10
+2026/12/22 14:36:37 Registering worker: 1143
+2026/12/22 14:36:37 Registered worker 1143 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 1144
+2026/12/22 14:36:37 Registered worker 1144 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1145
+2026/12/22 14:36:37 Registered worker 1145 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1146
+2026/12/22 14:36:37 Registered worker 1146 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 36
+2026/12/22 14:36:37 Registered worker 36 (total workers: 15)
+2026/12/22 14:36:37 Removing inactive worker: 1137
+2026/12/22 14:36:37 Removing inactive worker: 34
+2026/12/22 14:36:37 Removing inactive worker: 1135
+2026/12/22 14:36:37 Removing inactive worker: 1136
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1147
+2026/12/22 14:36:37 Registered worker 1147 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1148
+2026/12/22 14:36:37 Registered worker 1148 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1149
+2026/12/22 14:36:37 Registered worker 1149 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1150
+2026/12/22 14:36:37 Registered worker 1150 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 37
+2026/12/22 14:36:37 Registered worker 37 (total workers: 16)
+2026/12/22 14:36:37 Removing inactive worker: 1139
+2026/12/22 14:36:37 Removing inactive worker: 1140
+2026/12/22 14:36:37 Removing inactive worker: 1142
+2026/12/22 14:36:37 Removing inactive worker: 35
+2026/12/22 14:36:37 Removing inactive worker: 1141
+2026/12/22 14:36:37 Removing inactive worker: 1138
+2026/12/22 14:36:37 Worker pool size after eviction check: 10
+2026/12/22 14:36:37 Registering worker: 1151
+2026/12/22 14:36:37 Registered worker 1151 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 1152
+2026/12/22 14:36:37 Registered worker 1152 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1153
+2026/12/22 14:36:37 Registered worker 1153 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1154
+2026/12/22 14:36:37 Registered worker 1154 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 38
+2026/12/22 14:36:37 Registered worker 38 (total workers: 15)
+2026/12/22 14:36:37 Removing inactive worker: 1143
+2026/12/22 14:36:37 Removing inactive worker: 1145
+2026/12/22 14:36:37 Removing inactive worker: 36
+2026/12/22 14:36:37 Removing inactive worker: 1144
+2026/12/22 14:36:37 Removing inactive worker: 1146
+2026/12/22 14:36:37 Worker pool size after eviction check: 10
+2026/12/22 14:36:37 Registering worker: 1155
+2026/12/22 14:36:37 Registered worker 1155 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 1156
+2026/12/22 14:36:37 Registered worker 1156 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1157
+2026/12/22 14:36:37 Registered worker 1157 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1158
+2026/12/22 14:36:37 Registered worker 1158 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 39
+2026/12/22 14:36:37 Registered worker 39 (total workers: 15)
+2026/12/22 14:36:37 Removing inactive worker: 1150
+2026/12/22 14:36:37 Removing inactive worker: 1147
+2026/12/22 14:36:37 Removing inactive worker: 1148
+2026/12/22 14:36:37 Removing inactive worker: 1149
+2026/12/22 14:36:37 Removing inactive worker: 37
+2026/12/22 14:36:37 Worker pool size after eviction check: 10
+2026/12/22 14:36:37 Registering worker: 1159
+2026/12/22 14:36:37 Registered worker 1159 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 1160
+2026/12/22 14:36:37 Registered worker 1160 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1161
+2026/12/22 14:36:37 Registered worker 1161 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1162
+2026/12/22 14:36:37 Registered worker 1162 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1163
+2026/12/22 14:36:37 Registered worker 1163 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 40
+2026/12/22 14:36:37 Registered worker 40 (total workers: 16)
+2026/12/22 14:36:37 Removing inactive worker: 1151
+2026/12/22 14:36:37 Removing inactive worker: 1152
+2026/12/22 14:36:37 Removing inactive worker: 1154
+2026/12/22 14:36:37 Removing inactive worker: 1153
+2026/12/22 14:36:37 Removing inactive worker: 38
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1164
+2026/12/22 14:36:37 Registered worker 1164 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1165
+2026/12/22 14:36:37 Registered worker 1165 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1166
+2026/12/22 14:36:37 Registered worker 1166 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1167
+2026/12/22 14:36:37 Registered worker 1167 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1168
+2026/12/22 14:36:37 Registered worker 1168 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 41
+2026/12/22 14:36:37 Registered worker 41 (total workers: 17)
+2026/12/22 14:36:37 Removing inactive worker: 1158
+2026/12/22 14:36:37 Removing inactive worker: 39
+2026/12/22 14:36:37 Removing inactive worker: 1157
+2026/12/22 14:36:37 Removing inactive worker: 1155
+2026/12/22 14:36:37 Removing inactive worker: 1156
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1169
+2026/12/22 14:36:37 Registered worker 1169 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1170
+2026/12/22 14:36:37 Registered worker 1170 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1171
+2026/12/22 14:36:37 Registered worker 1171 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1172
+2026/12/22 14:36:37 Registered worker 1172 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 1173
+2026/12/22 14:36:37 Registered worker 1173 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 42
+2026/12/22 14:36:37 Registered worker 42 (total workers: 18)
+2026/12/22 14:36:37 Removing inactive worker: 1159
+2026/12/22 14:36:37 Removing inactive worker: 1161
+2026/12/22 14:36:37 Removing inactive worker: 1162
+2026/12/22 14:36:37 Removing inactive worker: 1160
+2026/12/22 14:36:37 Removing inactive worker: 1163
+2026/12/22 14:36:37 Removing inactive worker: 40
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1174
+2026/12/22 14:36:37 Registered worker 1174 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1175
+2026/12/22 14:36:37 Registered worker 1175 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1176
+2026/12/22 14:36:37 Registered worker 1176 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 1177
+2026/12/22 14:36:37 Registered worker 1177 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 43
+2026/12/22 14:36:37 Registered worker 43 (total workers: 17)
+2026/12/22 14:36:37 Removing inactive worker: 1167
+2026/12/22 14:36:37 Removing inactive worker: 1164
+2026/12/22 14:36:37 Removing inactive worker: 1165
+2026/12/22 14:36:37 Removing inactive worker: 1166
+2026/12/22 14:36:37 Removing inactive worker: 41
+2026/12/22 14:36:37 Removing inactive worker: 1168
+2026/12/22 14:36:37 Worker pool size after eviction check: 11
+2026/12/22 14:36:37 Registering worker: 1178
+2026/12/22 14:36:37 Registered worker 1178 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1179
+2026/12/22 14:36:37 Registered worker 1179 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1180
+2026/12/22 14:36:37 Registered worker 1180 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 1181
+2026/12/22 14:36:37 Registered worker 1181 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 44
+2026/12/22 14:36:37 Registered worker 44 (total workers: 16)
+2026/12/22 14:36:37 Removing inactive worker: 1172
+2026/12/22 14:36:37 Removing inactive worker: 1169
+2026/12/22 14:36:37 Removing inactive worker: 1171
+2026/12/22 14:36:37 Removing inactive worker: 1173
+2026/12/22 14:36:37 Removing inactive worker: 42
+2026/12/22 14:36:37 Removing inactive worker: 1170
+2026/12/22 14:36:37 Worker pool size after eviction check: 10
+2026/12/22 14:36:37 Registering worker: 1182
+2026/12/22 14:36:37 Registered worker 1182 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 1183
+2026/12/22 14:36:37 Registered worker 1183 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 45
+2026/12/22 14:36:37 Registered worker 45 (total workers: 13)
+2026/12/22 14:36:37 Removing inactive worker: 1176
+2026/12/22 14:36:37 Removing inactive worker: 43
+2026/12/22 14:36:37 Removing inactive worker: 1174
+2026/12/22 14:36:37 Removing inactive worker: 1177
+2026/12/22 14:36:37 Removing inactive worker: 1175
+2026/12/22 14:36:37 Worker pool size after eviction check: 8
+2026/12/22 14:36:37 Removing inactive worker: 1179
+2026/12/22 14:36:37 Removing inactive worker: 1180
+2026/12/22 14:36:37 Removing inactive worker: 44
+2026/12/22 14:36:37 Removing inactive worker: 1178
+2026/12/22 14:36:37 Removing inactive worker: 1181
+2026/12/22 14:36:37 Worker pool size after eviction check: 3
+2026/12/22 14:36:37 Removing inactive worker: 1183
+2026/12/22 14:36:37 Removing inactive worker: 1182
+2026/12/22 14:36:37 Removing inactive worker: 45
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Registering worker: 1184
+2026/12/22 14:36:37 Registered worker 1184 (total workers: 1)
+2026/12/22 14:36:37 Registering worker: 46
+2026/12/22 14:36:37 Registered worker 46 (total workers: 2)
+2026/12/22 14:36:37 Worker pool size after eviction check: 2
+2026/12/22 14:36:37 Worker pool size after eviction check: 2
+2026/12/22 14:36:37 Removing inactive worker: 1184
+2026/12/22 14:36:37 Removing inactive worker: 46
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Registering worker: 1185
+2026/12/22 14:36:37 Registered worker 1185 (total workers: 1)
+2026/12/22 14:36:37 Registering worker: 47
+2026/12/22 14:36:37 Registered worker 47 (total workers: 2)
+2026/12/22 14:36:37 Worker pool size after eviction check: 2
+2026/12/22 14:36:37 Worker pool size after eviction check: 2
+2026/12/22 14:36:37 Removing inactive worker: 1185
+2026/12/22 14:36:37 Removing inactive worker: 47
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Registering worker: 1186
+2026/12/22 14:36:37 Registered worker 1186 (total workers: 1)
+2026/12/22 14:36:37 Registering worker: 48
+2026/12/22 14:36:37 Registered worker 48 (total workers: 2)
+2026/12/22 14:36:37 Worker pool size after eviction check: 2
+2026/12/22 14:36:37 Worker pool size after eviction check: 2
+2026/12/22 14:36:37 Removing inactive worker: 1186
+2026/12/22 14:36:37 Removing inactive worker: 48
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Registering worker: 1187
+2026/12/22 14:36:37 Registered worker 1187 (total workers: 1)
+2026/12/22 14:36:37 Registering worker: 49
+2026/12/22 14:36:37 Registered worker 49 (total workers: 2)
+2026/12/22 14:36:37 Registering worker: 50
+2026/12/22 14:36:37 Registered worker 50 (total workers: 3)
+2026/12/22 14:36:37 Registering worker: 51
+2026/12/22 14:36:37 Registered worker 51 (total workers: 4)
+2026/12/22 14:36:37 Registering worker: 52
+2026/12/22 14:36:37 Registered worker 52 (total workers: 5)
+2026/12/22 14:36:37 Registering worker: 53
+2026/12/22 14:36:37 Registered worker 53 (total workers: 6)
+2026/12/22 14:36:37 Worker pool size after eviction check: 6
+2026/12/22 14:36:37 Registering worker: 1188
+2026/12/22 14:36:37 Registered worker 1188 (total workers: 7)
+2026/12/22 14:36:37 Registering worker: 54
+2026/12/22 14:36:37 Registered worker 54 (total workers: 8)
+2026/12/22 14:36:37 Registering worker: 55
+2026/12/22 14:36:37 Registered worker 55 (total workers: 9)
+2026/12/22 14:36:37 Registering worker: 56
+2026/12/22 14:36:37 Registered worker 56 (total workers: 10)
+2026/12/22 14:36:37 Registering worker: 57
+2026/12/22 14:36:37 Registered worker 57 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 58
+2026/12/22 14:36:37 Registered worker 58 (total workers: 12)
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1189
+2026/12/22 14:36:37 Registered worker 1189 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 59
+2026/12/22 14:36:37 Registered worker 59 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 60
+2026/12/22 14:36:37 Registered worker 60 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 61
+2026/12/22 14:36:37 Registered worker 61 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 62
+2026/12/22 14:36:37 Registered worker 62 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 63
+2026/12/22 14:36:37 Registered worker 63 (total workers: 18)
+2026/12/22 14:36:37 Removing inactive worker: 52
+2026/12/22 14:36:37 Removing inactive worker: 49
+2026/12/22 14:36:37 Removing inactive worker: 53
+2026/12/22 14:36:37 Removing inactive worker: 1187
+2026/12/22 14:36:37 Removing inactive worker: 50
+2026/12/22 14:36:37 Removing inactive worker: 51
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1190
+2026/12/22 14:36:37 Registered worker 1190 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 64
+2026/12/22 14:36:37 Registered worker 64 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 65
+2026/12/22 14:36:37 Registered worker 65 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 66
+2026/12/22 14:36:37 Registered worker 66 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 67
+2026/12/22 14:36:37 Registered worker 67 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 68
+2026/12/22 14:36:37 Registered worker 68 (total workers: 18)
+2026/12/22 14:36:37 Removing inactive worker: 56
+2026/12/22 14:36:37 Removing inactive worker: 58
+2026/12/22 14:36:37 Removing inactive worker: 54
+2026/12/22 14:36:37 Removing inactive worker: 55
+2026/12/22 14:36:37 Removing inactive worker: 57
+2026/12/22 14:36:37 Removing inactive worker: 1188
+2026/12/22 14:36:37 Worker pool size after eviction check: 12
+2026/12/22 14:36:37 Registering worker: 1191
+2026/12/22 14:36:37 Registered worker 1191 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 69
+2026/12/22 14:36:37 Registered worker 69 (total workers: 14)
+2026/12/22 14:36:37 Removing inactive worker: 59
+2026/12/22 14:36:37 Removing inactive worker: 62
+2026/12/22 14:36:37 Removing inactive worker: 63
+2026/12/22 14:36:37 Removing inactive worker: 61
+2026/12/22 14:36:37 Removing inactive worker: 1189
+2026/12/22 14:36:37 Removing inactive worker: 60
+2026/12/22 14:36:37 Worker pool size after eviction check: 8
+2026/12/22 14:36:37 Removing inactive worker: 66
+2026/12/22 14:36:37 Removing inactive worker: 67
+2026/12/22 14:36:37 Removing inactive worker: 1190
+2026/12/22 14:36:37 Removing inactive worker: 64
+2026/12/22 14:36:37 Removing inactive worker: 65
+2026/12/22 14:36:37 Removing inactive worker: 68
+2026/12/22 14:36:37 Worker pool size after eviction check: 2
+2026/12/22 14:36:37 Removing inactive worker: 1191
+2026/12/22 14:36:37 Removing inactive worker: 69
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Registering worker: 1192
+2026/12/22 14:36:37 Registered worker 1192 (total workers: 1)
+2026/12/22 14:36:37 Registering worker: 70
+2026/12/22 14:36:37 Registered worker 70 (total workers: 2)
+2026/12/22 14:36:37 Worker pool size after eviction check: 2
+2026/12/22 14:36:37 Worker pool size after eviction check: 2
+2026/12/22 14:36:37 Removing inactive worker: 1192
+2026/12/22 14:36:37 Removing inactive worker: 70
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Worker pool size after eviction check: 0
+2026/12/22 14:36:37 Registering worker: 1193
+2026/12/22 14:36:37 Registered worker 1193 (total workers: 1)
+2026/12/22 14:36:37 Registering worker: 1194
+2026/12/22 14:36:37 Registered worker 1194 (total workers: 2)
+2026/12/22 14:36:37 Registering worker: 71
+2026/12/22 14:36:37 Registered worker 71 (total workers: 3)
+2026/12/22 14:36:37 Registering worker: 72
+2026/12/22 14:36:37 Registered worker 72 (total workers: 4)
+2026/12/22 14:36:37 Registering worker: 73
+2026/12/22 14:36:37 Registered worker 73 (total workers: 5)
+2026/12/22 14:36:37 Registering worker: 74
+2026/12/22 14:36:37 Registered worker 74 (total workers: 6)
+2026/12/22 14:36:37 Registering worker: 1195
+2026/12/22 14:36:37 Registered worker 1195 (total workers: 7)
+2026/12/22 14:36:37 Registering worker: 1196
+2026/12/22 14:36:37 Registered worker 1196 (total workers: 8)
+2026/12/22 14:36:37 Registering worker: 75
+2026/12/22 14:36:37 Registered worker 75 (total workers: 9)
+2026/12/22 14:36:37 Registering worker: 76
+2026/12/22 14:36:37 Registered worker 76 (total workers: 10)
+2026/12/22 14:36:37 Registering worker: 77
+2026/12/22 14:36:37 Registered worker 77 (total workers: 11)
+2026/12/22 14:36:37 Registering worker: 78
+2026/12/22 14:36:37 Registered worker 78 (total workers: 12)
+2026/12/22 14:36:37 Registering worker: 1197
+2026/12/22 14:36:37 Registered worker 1197 (total workers: 13)
+2026/12/22 14:36:37 Registering worker: 1198
+2026/12/22 14:36:37 Registered worker 1198 (total workers: 14)
+2026/12/22 14:36:37 Registering worker: 79
+2026/12/22 14:36:37 Registered worker 79 (total workers: 15)
+2026/12/22 14:36:37 Registering worker: 80
+2026/12/22 14:36:37 Registered worker 80 (total workers: 16)
+2026/12/22 14:36:37 Registering worker: 81
+2026/12/22 14:36:37 Registered worker 81 (total workers: 17)
+2026/12/22 14:36:37 Registering worker: 1199
+2026/12/22 14:36:37 Registered worker 1199 (total workers: 18)
+2026/12/22 14:36:37 Registering worker: 1200
+2026/12/22 14:36:37 Registered worker 1200 (total workers: 19)
+2026/12/22 14:36:37 Registering worker: 82
+2026/12/22 14:36:37 Registered worker 82 (total workers: 20)
+2026/12/22 14:36:37 Registering worker: 83
+2026/12/22 14:36:37 Registered worker 83 (total workers: 21)
+2026/12/22 14:36:37 Registering worker: 84
+2026/12/22 14:36:37 Registered worker 84 (total workers: 22)
+2026/12/22 14:36:37 Registering worker: 85
+2026/12/22 14:36:37 Registered worker 85 (total workers: 23)
+2026/12/22 14:36:37 Registering worker: 1201
+2026/12/22 14:36:37 Registered worker 1201 (total workers: 24)
+2026/12/22 14:36:37 Registering worker: 1202
+2026/12/22 14:36:37 Registered worker 1202 (total workers: 25)
+2026/12/22 14:36:37 Registering worker: 1203
+2026/12/22 14:36:37 Registered worker 1203 (total workers: 26)
+2026/12/22 14:36:37 Registering worker: 1204
+2026/12/22 14:36:37 Registered worker 1204 (total workers: 27)
+2026/12/22 14:36:37 Registering worker: 86
+2026/12/22 14:36:37 Registered worker 86 (total workers: 28)
+2026/12/22 14:36:37 Registering worker: 87
+2026/12/22 14:36:37 Registered worker 87 (total workers: 29)
+2026/12/22 14:36:37 Registering worker: 88
+2026/12/22 14:36:37 Registered worker 88 (total workers: 30)
+2026/12/22 14:36:37 Registering worker: 1205
+2026/12/22 14:36:37 Registered worker 1205 (total workers: 31)
+2026/12/22 14:36:37 Registering worker: 1206
+2026/12/22 14:36:37 Registered worker 1206 (total workers: 32)
+2026/12/22 14:36:37 Registering worker: 1207
+2026/12/22 14:36:37 Registered worker 1207 (total workers: 33)
+2026/12/22 14:36:37 Registering worker: 89
+2026/12/22 14:36:37 Registered worker 89 (total workers: 34)
+2026/12/22 14:36:37 Registering worker: 90
+2026/12/22 14:36:37 Registered worker 90 (total workers: 35)
+2026/12/22 14:36:37 Registering worker: 91
+2026/12/22 14:36:37 Registered worker 91 (total workers: 36)
+2026/12/22 14:36:37 Registering worker: 92
+2026/12/22 14:36:37 Registered worker 92 (total workers: 37)
+2026/12/22 14:36:37 Registering worker: 1208
+2026/12/22 14:36:37 Registered worker 1208 (total workers: 38)
+2026/12/22 14:36:37 Registering worker: 1209
+2026/12/22 14:36:37 Registered worker 1209 (total workers: 39)
+2026/12/22 14:36:37 Registering worker: 93
+2026/12/22 14:36:37 Registered worker 93 (total workers: 40)
+2026/12/22 14:36:37 Registering worker: 94
+2026/12/22 14:36:37 Registered worker 94 (total workers: 41)
+2026/12/22 14:36:37 Registering worker: 95
+2026/12/22 14:36:37 Registered worker 95 (total workers: 42)
+2026/12/22 14:36:37 Registering worker: 1210
+2026/12/22 14:36:37 Registered worker 1210 (total workers: 43)
+2026/12/22 14:36:37 Registering worker: 1211
+2026/12/22 14:36:37 Registered worker 1211 (total workers: 44)
+2026/12/22 14:36:37 Registering worker: 1212
+2026/12/22 14:36:37 Registered worker 1212 (total workers: 45)
+2026/12/22 14:36:37 Registering worker: 1213
+2026/12/22 14:36:37 Registered worker 1213 (total workers: 46)
+2026/12/22 14:36:37 Registering worker: 1214
+2026/12/22 14:36:37 Registered worker 1214 (total workers: 47)
+2026/12/22 14:36:37 Registering worker: 96
+2026/12/22 14:36:37 Registered worker 96 (total workers: 48)
+2026/12/22 14:36:37 Registering worker: 97
+2026/12/22 14:36:37 Registered worker 97 (total workers: 49)
+2026/12/22 14:36:37 Registering worker: 98
+2026/12/22 14:36:37 Registered worker 98 (total workers: 50)
+2026/12/22 14:36:37 Registering worker: 99
+2026/12/22 14:36:37 Registered worker 99 (total workers: 51)
+2026/12/22 14:36:37 Registering worker: 1215
+2026/12/22 14:36:37 Registered worker 1215 (total workers: 52)
+2026/12/22 14:36:37 Registering worker: 1216
+2026/12/22 14:36:37 Registered worker 1216 (total workers: 53)
+2026/12/22 14:36:37 Registering worker: 1217
+2026/12/22 14:36:37 Registered worker 1217 (total workers: 54)
+2026/12/22 14:36:37 Registering worker: 100
+2026/12/22 14:36:37 Registered worker 100 (total workers: 55)
+2026/12/22 14:36:37 Registering worker: 101
+2026/12/22 14:36:37 Registered worker 101 (total workers: 56)
+2026/12/22 14:36:37 Registering worker: 102
+2026/12/22 14:36:37 Registered worker 102 (total workers: 57)
+2026/12/22 14:36:37 Registering worker: 1218
+2026/12/22 14:36:37 Registered worker 1218 (total workers: 58)
+2026/12/22 14:36:37 Registering worker: 1219
+2026/12/22 14:36:37 Registered worker 1219 (total workers: 59)
+2026/12/22 14:36:37 Registering worker: 1220
+2026/12/22 14:36:37 Registered worker 1220 (total workers: 60)
+2026/12/22 14:36:37 Registering worker: 1221
+2026/12/22 14:36:37 Registered worker 1221 (total workers: 61)
+2026/12/22 14:36:37 Registering worker: 1222
+2026/12/22 14:36:37 Registered worker 1222 (total workers: 62)
+2026/12/22 14:36:37 Registering worker: 103
+2026/12/22 14:36:37 Registered worker 103 (total workers: 63)
+2026/12/22 14:36:37 Registering worker: 104
+2026/12/22 14:36:37 Registered worker 104 (total workers: 64)
+2026/12/22 14:36:37 Registering worker: 105
+2026/12/22 14:36:37 Registered worker 105 (total workers: 65)
+2026/12/22 14:36:37 Registering worker: 106
+2026/12/22 14:36:37 Registered worker 106 (total workers: 66)
+2026/12/22 14:36:37 Registering worker: 1223
+2026/12/22 14:36:37 Registered worker 1223 (total workers: 67)
+2026/12/22 14:36:37 Registering worker: 1224
+2026/12/22 14:36:37 Registered worker 1224 (total workers: 68)
+2026/12/22 14:36:37 Registering worker: 1225
+2026/12/22 14:36:37 Registered worker 1225 (total workers: 69)
+2026/12/22 14:36:37 Registering worker: 1226
+2026/12/22 14:36:37 Registered worker 1226 (total workers: 70)
+2026/12/22 14:36:37 Registering worker: 107
+2026/12/22 14:36:37 Registered worker 107 (total workers: 71)
+2026/12/22 14:36:37 Registering worker: 108
+2026/12/22 14:36:37 Registered worker 108 (total workers: 72)
+2026/12/22 14:36:37 Registering worker: 109
+2026/12/22 14:36:37 Registered worker 109 (total workers: 73)
+2026/12/22 14:36:37 Registering worker: 110
+2026/12/22 14:36:37 Registered worker 110 (total workers: 74)
+2026/12/22 14:36:37 Registering worker: 1227
+2026/12/22 14:36:37 Registered worker 1227 (total workers: 75)
+2026/12/22 14:36:37 Registering worker: 1228
+2026/12/22 14:36:37 Registered worker 1228 (total workers: 76)
+2026/12/22 14:36:37 Registering worker: 1229
+2026/12/22 14:36:37 Registered worker 1229 (total workers: 77)
+2026/12/22 14:36:37 Registering worker: 1230
+2026/12/22 14:36:37 Registered worker 1230 (total workers: 78)
+2026/12/22 14:36:37 Registering worker: 1231
+2026/12/22 14:36:37 Registered worker 1231 (total workers: 79)
+2026/12/22 14:36:37 Registering worker: 1232
+2026/12/22 14:36:37 Registered worker 1232 (total workers: 80)
+2026/12/22 14:36:37 Registering worker: 111
+2026/12/22 14:36:37 Registered worker 111 (total workers: 81)
+2026/12/22 14:36:37 Registering worker: 112
+2026/12/22 14:36:37 Registered worker 112 (total workers: 82)
+2026/12/22 14:36:37 Registering worker: 113
+2026/12/22 14:36:37 Registered worker 113 (total workers: 83)
+2026/12/22 14:36:37 Registering worker: 114
+2026/12/22 14:36:37 Registered worker 114 (total workers: 84)
+2026/12/22 14:36:37 Registering worker: 115
+2026/12/22 14:36:37 Registered worker 115 (total workers: 85)
+2026/12/22 14:36:37 Registering worker: 116
+2026/12/22 14:36:37 Registered worker 116 (total workers: 86)
+2026/12/22 14:36:37 Registering worker: 1233
+2026/12/22 14:36:37 Registered worker 1233 (total workers: 87)
+2026/12/22 14:36:37 Registering worker: 1234
+2026/12/22 14:36:37 Registered worker 1234 (total workers: 88)
+2026/12/22 14:36:37 Registering worker: 1235
+2026/12/22 14:36:37 Registered worker 1235 (total workers: 89)
+2026/12/22 14:36:37 Registering worker: 1236
+2026/12/22 14:36:37 Registered worker 1236 (total workers: 90)
+2026/12/22 14:36:37 Registering worker: 1237
+2026/12/22 14:36:37 Registered worker 1237 (total workers: 91)
+2026/12/22 14:36:37 Registering worker: 117
+2026/12/22 14:36:37 Registered worker 117 (total workers: 92)
+2026/12/22 14:36:37 Registering worker: 118
+2026/12/22 14:36:37 Registered worker 118 (total workers: 93)
+2026/12/22 14:36:37 Registering worker: 119
+2026/12/22 14:36:37 Registered worker 119 (total workers: 94)
+2026/12/22 14:36:37 Registering worker: 120
+2026/12/22 14:36:37 Registered worker 120 (total workers: 95)
+2026/12/22 14:36:37 Registering worker: 121
+2026/12/22 14:36:37 Registered worker 121 (total workers: 96)
+2026/12/22 14:36:37 Registering worker: 1238
+2026/12/22 14:36:37 Registered worker 1238 (total workers: 97)
+2026/12/22 14:36:37 Registering worker: 1239
+2026/12/22 14:36:37 Registered worker 1239 (total workers: 98)
+2026/12/22 14:36:37 Registering worker: 1240
+2026/12/22 14:36:37 Registered worker 1240 (total workers: 99)
+2026/12/22 14:36:37 Registering worker: 122
+2026/12/22 14:36:37 Registered worker 122 (total workers: 100)
+2026/12/22 14:36:37 Registering worker: 123
+2026/12/22 14:36:37 Registered worker 123 (total workers: 101)
+2026/12/22 14:36:37 Registering worker: 124
+2026/12/22 14:36:37 Registered worker 124 (total workers: 102)
+2026/12/22 14:36:37 Registering worker: 125
+2026/12/22 14:36:37 Registered worker 125 (total workers: 103)
+2026/12/22 14:36:37 Registering worker: 126
+2026/12/22 14:36:37 Registered worker 126 (total workers: 104)
+2026/12/22 14:36:37 Registering worker: 1241
+2026/12/22 14:36:37 Registered worker 1241 (total workers: 105)
+2026/12/22 14:36:37 Registering worker: 1242
+2026/12/22 14:36:37 Registered worker 1242 (total workers: 106)
+2026/12/22 14:36:37 Registering worker: 1243
+2026/12/22 14:36:37 Registered worker 1243 (total workers: 107)
+2026/12/22 14:36:37 Registering worker: 1244
+2026/12/22 14:36:37 Registered worker 1244 (total workers: 108)
+2026/12/22 14:36:37 Registering worker: 127
+2026/12/22 14:36:37 Registered worker 127 (total workers: 109)
+2026/12/22 14:36:37 Registering worker: 128
+2026/12/22 14:36:37 Registered worker 128 (total workers: 110)
+2026/12/22 14:36:37 Registering worker: 129
+2026/12/22 14:36:37 Registered worker 129 (total workers: 111)
+2026/12/22 14:36:37 Registering worker: 130
+2026/12/22 14:36:37 Registered worker 130 (total workers: 112)
+2026/12/22 14:36:37 Registering worker: 131
+2026/12/22 14:36:37 Registered worker 131 (total workers: 113)
+2026/12/22 14:36:37 Registering worker: 1245
+2026/12/22 14:36:37 Registered worker 1245 (total workers: 114)
+2026/12/22 14:36:37 Registering worker: 1246
+2026/12/22 14:36:37 Registered worker 1246 (total workers: 115)
+2026/12/22 14:36:37 Registering worker: 1247
+2026/12/22 14:36:37 Registered worker 1247 (total workers: 116)
+2026/12/22 14:36:37 Registering worker: 1248
+2026/12/22 14:36:37 Registered worker 1248 (total workers: 117)
+2026/12/22 14:36:37 Registering worker: 1249
+2026/12/22 14:36:37 Registered worker 1249 (total workers: 118)
+2026/12/22 14:36:37 Registering worker: 132
+2026/12/22 14:36:37 Registered worker 132 (total workers: 119)
+2026/12/22 14:36:37 Registering worker: 133
+2026/12/22 14:36:37 Registered worker 133 (total workers: 120)
+2026/12/22 14:36:37 Registering worker: 1250
+2026/12/22 14:36:37 Registered worker 1250 (total workers: 121)
+2026/12/22 14:36:37 Registering worker: 1251
+2026/12/22 14:36:37 Registered worker 1251 (total workers: 122)
+2026/12/22 14:36:37 Registering worker: 1252
+2026/12/22 14:36:37 Registered worker 1252 (total workers: 123)
+2026/12/22 14:36:37 Registering worker: 1253
+2026/12/22 14:36:37 Registered worker 1253 (total workers: 124)
+2026/12/22 14:36:37 Registering worker: 1254
+2026/12/22 14:36:37 Registered worker 1254 (total workers: 125)
+2026/12/22 14:36:37 Registering worker: 134
+2026/12/22 14:36:37 Registered worker 134 (total workers: 126)
+2026/12/22 14:36:37 Registering worker: 135
+2026/12/22 14:36:37 Registered worker 135 (total workers: 127)
+2026/12/22 14:36:37 Registering worker: 136
+2026/12/22 14:36:37 Registered worker 136 (total workers: 128)
+2026/12/22 14:36:37 Registering worker: 137
+2026/12/22 14:36:37 Registered worker 137 (total workers: 129)
+2026/12/22 14:36:37 Registering worker: 138
+2026/12/22 14:36:37 Registered worker 138 (total workers: 130)
+2026/12/22 14:36:37 Registering worker: 1255
+2026/12/22 14:36:37 Registered worker 1255 (total workers: 131)
+2026/12/22 14:36:37 Registering worker: 1256
+2026/12/22 14:36:37 Registered worker 1256 (total workers: 132)
+2026/12/22 14:36:37 Registering worker: 1257
+2026/12/22 14:36:37 Registered worker 1257 (total workers: 133)
+2026/12/22 14:36:37 Registering worker: 1258
+2026/12/22 14:36:37 Registered worker 1258 (total workers: 134)
+2026/12/22 14:36:37 Registering worker: 1259
+2026/12/22 14:36:37 Registered worker 1259 (total workers: 135)
+2026/12/22 14:36:37 Registering worker: 139
+2026/12/22 14:36:37 Registered worker 139 (total workers: 136)
+2026/12/22 14:36:37 Registering worker: 140
+2026/12/22 14:36:37 Registered worker 140 (total workers: 137)
+2026/12/22 14:36:37 Registering worker: 141
+2026/12/22 14:36:37 Registered worker 141 (total workers: 138)
+2026/12/22 14:36:37 Registering worker: 1260
+2026/12/22 14:36:37 Registered worker 1260 (total workers: 139)
+2026/12/22 14:36:37 Registering worker: 1261
+2026/12/22 14:36:37 Registered worker 1261 (total workers: 140)
+2026/12/22 14:36:37 Registering worker: 1262
+2026/12/22 14:36:37 Registered worker 1262 (total workers: 141)
+2026/12/22 14:36:37 Registering worker: 1263
+2026/12/22 14:36:37 Registered worker 1263 (total workers: 142)
+2026/12/22 14:36:37 Registering worker: 1264
+2026/12/22 14:36:37 Registered worker 1264 (total workers: 143)
+2026/12/22 14:36:37 Registering worker: 142
+2026/12/22 14:36:37 Registered worker 142 (total workers: 144)
+2026/12/22 14:36:37 Registering worker: 143
+2026/12/22 14:36:37 Registered worker 143 (total workers: 145)
+2026/12/22 14:36:37 Registering worker: 144
+2026/12/22 14:36:37 Registered worker 144 (total workers: 146)
+2026/12/22 14:36:37 Registering worker: 145
+2026/12/22 14:36:37 Registered worker 145 (total workers: 147)
+2026/12/22 14:36:37 Registering worker: 146
+2026/12/22 14:36:37 Registered worker 146 (total workers: 148)
+2026/12/22 14:36:37 Registering worker: 147
+2026/12/22 14:36:37 Registered worker 147 (total workers: 149)
+2026/12/22 14:36:37 Registering worker: 1265
+2026/12/22 14:36:37 Registered worker 1265 (total workers: 150)
+2026/12/22 14:36:37 Registering worker: 1266
+2026/12/22 14:36:37 Registered worker 1266 (total workers: 151)
+2026/12/22 14:36:37 Registering worker: 1267
+2026/12/22 14:36:37 Registered worker 1267 (total workers: 152)
+2026/12/22 14:36:37 Registering worker: 1268
+2026/12/22 14:36:37 Registered worker 1268 (total workers: 153)
+2026/12/22 14:36:37 Registering worker: 1269
+2026/12/22 14:36:37 Registered worker 1269 (total workers: 154)
+2026/12/22 14:36:37 Registering worker: 148
+2026/12/22 14:36:37 Registered worker 148 (total workers: 155)
+2026/12/22 14:36:37 Registering worker: 149
+2026/12/22 14:36:37 Registered worker 149 (total workers: 156)
+2026/12/22 14:36:37 Registering worker: 150
+2026/12/22 14:36:37 Registered worker 150 (total workers: 157)
+2026/12/22 14:36:37 Registering worker: 151
+2026/12/22 14:36:37 Registered worker 151 (total workers: 158)
+2026/12/22 14:36:37 Registering worker: 152
+2026/12/22 14:36:37 Registered worker 152 (total workers: 159)
+2026/12/22 14:36:37 Registering worker: 153
+2026/12/22 14:36:37 Registered worker 153 (total workers: 160)
+2026/12/22 14:36:37 Registering worker: 1270
+2026/12/22 14:36:37 Registered worker 1270 (total workers: 161)
+2026/12/22 14:36:37 Registering worker: 1271
+2026/12/22 14:36:37 Registered worker 1271 (total workers: 162)
+2026/12/22 14:36:37 Registering worker: 1272
+2026/12/22 14:36:37 Registered worker 1272 (total workers: 163)
+2026/12/22 14:36:37 Registering worker: 1273
+2026/12/22 14:36:37 Registered worker 1273 (total workers: 164)
+2026/12/22 14:36:37 Registering worker: 1274
+2026/12/22 14:36:37 Registered worker 1274 (total workers: 165)
+2026/12/22 14:36:37 Registering worker: 1275
+2026/12/22 14:36:37 Registered worker 1275 (total workers: 166)
+2026/12/22 14:36:37 Registering worker: 154
+2026/12/22 14:36:37 Registered worker 154 (total workers: 167)
+2026/12/22 14:36:37 Registering worker: 155
+2026/12/22 14:36:37 Registered worker 155 (total workers: 168)
+2026/12/22 14:36:37 Registering worker: 156
+2026/12/22 14:36:37 Registered worker 156 (total workers: 169)
+2026/12/22 14:36:37 Registering worker: 157
+2026/12/22 14:36:37 Registered worker 157 (total workers: 170)
+2026/12/22 14:36:37 Registering worker: 158
+2026/12/22 14:36:37 Registered worker 158 (total workers: 171)
+2026/12/22 14:36:37 Registering worker: 159
+2026/12/22 14:36:37 Registered worker 159 (total workers: 172)
+2026/12/22 14:36:37 Registering worker: 1276
+2026/12/22 14:36:37 Registered worker 1276 (total workers: 173)
+2026/12/22 14:36:37 Registering worker: 1277
+2026/12/22 14:36:37 Registered worker 1277 (total workers: 174)
+2026/12/22 14:36:37 Registering worker: 1278
+2026/12/22 14:36:37 Registered worker 1278 (total workers: 175)
+2026/12/22 14:36:37 Registering worker: 1279
+2026/12/22 14:36:37 Registered worker 1279 (total workers: 176)
+2026/12/22 14:36:37 Registering worker: 1280
+2026/12/22 14:36:37 Registered worker 1280 (total workers: 177)
+2026/12/22 14:36:37 Registering worker: 1281
+2026/12/22 14:36:37 Registered worker 1281 (total workers: 178)
+2026/12/22 14:36:37 Registering worker: 160
+2026/12/22 14:36:37 Registered worker 160 (total workers: 179)
+2026/12/22 14:36:37 Registering worker: 161
+2026/12/22 14:36:37 Registered worker 161 (total workers: 180)
+2026/12/22 14:36:37 Registering worker: 162
+2026/12/22 14:36:37 Registered worker 162 (total workers: 181)
+2026/12/22 14:36:37 Registering worker: 163
+2026/12/22 14:36:37 Registered worker 163 (total workers: 182)
+2026/12/22 14:36:37 Registering worker: 164
+2026/12/22 14:36:37 Registered worker 164 (total workers: 183)
+2026/12/22 14:36:37 Registering worker: 165
+2026/12/22 14:36:37 Registered worker 165 (total workers: 184)
+2026/12/22 14:36:37 Registering worker: 1282
+2026/12/22 14:36:37 Registered worker 1282 (total workers: 185)
+2026/12/22 14:36:37 Registering worker: 1283
+2026/12/22 14:36:37 Registered worker 1283 (total workers: 186)
+2026/12/22 14:36:37 Registering worker: 1284
+2026/12/22 14:36:37 Registered worker 1284 (total workers: 187)
+2026/12/22 14:36:37 Registering worker: 1285
+2026/12/22 14:36:37 Registered worker 1285 (total workers: 188)
+2026/12/22 14:36:37 Registering worker: 1286
+2026/12/22 14:36:37 Registered worker 1286 (total workers: 189)
+2026/12/22 14:36:37 Registering worker: 1287
+2026/12/22 14:36:37 Registered worker 1287 (total workers: 190)
+2026/12/22 14:36:37 Registering worker: 166
+2026/12/22 14:36:37 Registered worker 166 (total workers: 191)
+2026/12/22 14:36:37 Registering worker: 167
+2026/12/22 14:36:37 Registered worker 167 (total workers: 192)
+2026/12/22 14:36:37 Registering worker: 168
+2026/12/22 14:36:37 Registered worker 168 (total workers: 193)
+2026/12/22 14:36:37 Registering worker: 169
+2026/12/22 14:36:37 Registered worker 169 (total workers: 194)
+2026/12/22 14:36:37 Registering worker: 170
+2026/12/22 14:36:37 Registered worker 170 (total workers: 195)
+2026/12/22 14:36:37 Registering worker: 1288
+2026/12/22 14:36:37 Registered worker 1288 (total workers: 196)
+2026/12/22 14:36:37 Registering worker: 1289
+2026/12/22 14:36:37 Registered worker 1289 (total workers: 197)
+2026/12/22 14:36:37 Registering worker: 1290
+2026/12/22 14:36:37 Registered worker 1290 (total workers: 198)
+2026/12/22 14:36:37 Registering worker: 1291
+2026/12/22 14:36:37 Registered worker 1291 (total workers: 199)
+2026/12/22 14:36:37 Registering worker: 1292
+2026/12/22 14:36:37 Registered worker 1292 (total workers: 200)
+2026/12/22 14:36:37 Registering worker: 171
+2026/12/22 14:36:37 Registered worker 171 (total workers: 201)
+2026/12/22 14:36:37 Registering worker: 172
+2026/12/22 14:36:37 Registered worker 172 (total workers: 202)
+2026/12/22 14:36:37 Registering worker: 173
+2026/12/22 14:36:37 Registered worker 173 (total workers: 203)
+2026/12/22 14:36:37 Registering worker: 174
+2026/12/22 14:36:37 Registered worker 174 (total workers: 204)
+2026/12/22 14:36:37 Registering worker: 1293
+2026/12/22 14:36:37 Registered worker 1293 (total workers: 205)
+2026/12/22 14:36:37 Registering worker: 1294
+2026/12/22 14:36:37 Registered worker 1294 (total workers: 206)
+2026/12/22 14:36:37 Registering worker: 1295
+2026/12/22 14:36:37 Registered worker 1295 (total workers: 207)
+2026/12/22 14:36:37 Registering worker: 1296
+2026/12/22 14:36:37 Registered worker 1296 (total workers: 208)
+2026/12/22 14:36:37 Registering worker: 1297
+2026/12/22 14:36:37 Registered worker 1297 (total workers: 209)
+2026/12/22 14:36:37 Registering worker: 1298
+2026/12/22 14:36:37 Registered worker 1298 (total workers: 210)
+2026/12/22 14:36:37 Registering worker: 175
+2026/12/22 14:36:37 Registered worker 175 (total workers: 211)
+2026/12/22 14:36:37 Registering worker: 176
+2026/12/22 14:36:37 Registered worker 176 (total workers: 212)
+2026/12/22 14:36:37 Registering worker: 177
+2026/12/22 14:36:37 Registered worker 177 (total workers: 213)
+2026/12/22 14:36:37 Registering worker: 178
+2026/12/22 14:36:37 Registered worker 178 (total workers: 214)
+2026/12/22 14:36:37 Registering worker: 179
+2026/12/22 14:36:37 Registered worker 179 (total workers: 215)
+2026/12/22 14:36:37 Registering worker: 180
+2026/12/22 14:36:37 Registered worker 180 (total workers: 216)
+2026/12/22 14:36:37 Registering worker: 1299
+2026/12/22 14:36:37 Registered worker 1299 (total workers: 217)
+2026/12/22 14:36:37 Registering worker: 181
+2026/12/22 14:36:37 Registered worker 181 (total workers: 218)
+2026/12/22 14:36:37 Registering worker: 182
+2026/12/22 14:36:37 Registered worker 182 (total workers: 219)
+2026/12/22 14:36:37 Registering worker: 183
+2026/12/22 14:36:37 Registered worker 183 (total workers: 220)
+2026/12/22 14:36:37 Registering worker: 184
+2026/12/22 14:36:37 Registered worker 184 (total workers: 221)
+2026/12/22 14:36:37 Registering worker: 185
+2026/12/22 14:36:37 Registered worker 185 (total workers: 222)
+2026/12/22 14:36:37 Registering worker: 186
+2026/12/22 14:36:37 Registered worker 186 (total workers: 223)
+2026/12/22 14:36:37 Registering worker: 187
+2026/12/22 14:36:37 Registered worker 187 (total workers: 224)
+2026/12/22 14:36:37 Registering worker: 188
+2026/12/22 14:36:37 Registered worker 188 (total workers: 225)
+2026/12/22 14:36:37 Registering worker: 189
+2026/12/22 14:36:37 Registered worker 189 (total workers: 226)
+2026/12/22 14:36:37 Registering worker: 190
+2026/12/22 14:36:37 Registered worker 190 (total workers: 227)
+2026/12/22 14:36:37 Registering worker: 191
+2026/12/22 14:36:37 Registered worker 191 (total workers: 228)
+2026/12/22 14:36:37 Registering worker: 192
+2026/12/22 14:36:37 Registered worker 192 (total workers: 229)
+2026/12/22 14:36:37 Registering worker: 193
+2026/12/22 14:36:37 Registered worker 193 (total workers: 230)
+2026/12/22 14:36:37 Registering worker: 194
+2026/12/22 14:36:37 Registered worker 194 (total workers: 231)
+2026/12/22 14:36:37 Registering worker: 195
+2026/12/22 14:36:37 Registered worker 195 (total workers: 232)
+2026/12/22 14:36:37 Registering worker: 196
+2026/12/22 14:36:37 Registered worker 196 (total workers: 233)
+2026/12/22 14:36:37 Registering worker: 197
+2026/12/22 14:36:37 Registered worker 197 (total workers: 234)
+2026/12/22 14:36:37 Registering worker: 198
+2026/12/22 14:36:37 Registered worker 198 (total workers: 235)
+2026/12/22 14:36:37 Registering worker: 199
+2026/12/22 14:36:37 Registered worker 199 (total workers: 236)
+2026/12/22 14:36:37 Registering worker: 200
+2026/12/22 14:36:37 Registered worker 200 (total workers: 237)
+2026/12/22 14:36:37 Registering worker: 201
+2026/12/22 14:36:37 Registered worker 201 (total workers: 238)
+2026/12/22 14:36:37 Registering worker: 202
+2026/12/22 14:36:37 Registered worker 202 (total workers: 239)
+2026/12/22 14:36:37 Registering worker: 203
+2026/12/22 14:36:37 Registered worker 203 (total workers: 240)
+2026/12/22 14:36:37 Registering worker: 204
+2026/12/22 14:36:37 Registered worker 204 (total workers: 241)
+2026/12/22 14:36:37 Registering worker: 205
+2026/12/22 14:36:37 Registered worker 205 (total workers: 242)
+2026/12/22 14:36:37 Registering worker: 206
+2026/12/22 14:36:37 Registered worker 206 (total workers: 243)
+2026/12/22 14:36:37 Registering worker: 207
+2026/12/22 14:36:37 Registered worker 207 (total workers: 244)
+2026/12/22 14:36:37 Registering worker: 208
+2026/12/22 14:36:37 Registered worker 208 (total workers: 245)
+2026/12/22 14:36:37 Registering worker: 209
+2026/12/22 14:36:37 Registered worker 209 (total workers: 246)
+2026/12/22 14:36:37 Registering worker: 210
+2026/12/22 14:36:37 Registered worker 210 (total workers: 247)
+2026/12/22 14:36:37 Registering worker: 211
+2026/12/22 14:36:37 Registered worker 211 (total workers: 248)
+2026/12/22 14:36:37 Registering worker: 212
+2026/12/22 14:36:37 Registered worker 212 (total workers: 249)
+2026/12/22 14:36:37 Registering worker: 213
+2026/12/22 14:36:37 Registered worker 213 (total workers: 250)
+2026/12/22 14:36:37 Registering worker: 214
+2026/12/22 14:36:37 Registered worker 214 (total workers: 251)
+2026/12/22 14:36:37 Registering worker: 215
+2026/12/22 14:36:37 Registered worker 215 (total workers: 252)
+2026/12/22 14:36:37 Registering worker: 216
+2026/12/22 14:36:37 Registered worker 216 (total workers: 253)
+2026/12/22 14:36:37 Registering worker: 217
+2026/12/22 14:36:37 Registered worker 217 (total workers: 254)
+2026/12/22 14:36:37 Registering worker: 218
+2026/12/22 14:36:37 Registered worker 218 (total workers: 255)
+2026/12/22 14:36:37 Registering worker: 219
+2026/12/22 14:36:37 Registered worker 219 (total workers: 256)
+2026/12/22 14:36:37 Registering worker: 220
+2026/12/22 14:36:37 Registered worker 220 (total workers: 257)
+2026/12/22 14:36:37 Registering worker: 221
+2026/12/22 14:36:37 Registered worker 221 (total workers: 258)
+2026/12/22 14:36:37 Registering worker: 222
+2026/12/22 14:36:37 Registered worker 222 (total workers: 259)
+2026/12/22 14:36:37 Registering worker: 223
+2026/12/22 14:36:37 Registered worker 223 (total workers: 260)
+2026/12/22 14:36:37 Registering worker: 224
+2026/12/22 14:36:37 Registered worker 224 (total workers: 261)
+2026/12/22 14:36:37 Registering worker: 225
+2026/12/22 14:36:37 Registered worker 225 (total workers: 262)
+2026/12/22 14:36:37 Registering worker: 226
+2026/12/22 14:36:37 Registered worker 226 (total workers: 263)
+2026/12/22 14:36:37 Registering worker: 227
+2026/12/22 14:36:37 Registered worker 227 (total workers: 264)
+2026/12/22 14:36:37 Registering worker: 228
+2026/12/22 14:36:37 Registered worker 228 (total workers: 265)
+2026/12/22 14:36:37 Registering worker: 229
+2026/12/22 14:36:37 Registered worker 229 (total workers: 266)
+2026/12/22 14:36:37 Registering worker: 230
+2026/12/22 14:36:37 Registered worker 230 (total workers: 267)
+2026/12/22 14:36:37 Registering worker: 231
+2026/12/22 14:36:37 Registered worker 231 (total workers: 268)
+2026/12/22 14:36:37 Registering worker: 232
+2026/12/22 14:36:37 Registered worker 232 (total workers: 269)
+2026/12/22 14:36:37 Registering worker: 233
+2026/12/22 14:36:37 Registered worker 233 (total workers: 270)
+2026/12/22 14:36:37 Registering worker: 234
+2026/12/22 14:36:37 Registered worker 234 (total workers: 271)
+2026/12/22 14:36:37 Registering worker: 235
+2026/12/22 14:36:37 Registered worker 235 (total workers: 272)
+2026/12/22 14:36:37 Registering worker: 236
+2026/12/22 14:36:37 Registered worker 236 (total workers: 273)
+2026/12/22 14:36:37 Registering worker: 237
+2026/12/22 14:36:37 Registered worker 237 (total workers: 274)
+2026/12/22 14:36:37 Registering worker: 238
+2026/12/22 14:36:37 Registered worker 238 (total workers: 275)
+2026/12/22 14:36:37 Registering worker: 239
+2026/12/22 14:36:37 Registered worker 239 (total workers: 276)
+2026/12/22 14:36:37 Registering worker: 240
+2026/12/22 14:36:37 Registered worker 240 (total workers: 277)
+2026/12/22 14:36:37 Registering worker: 241
+2026/12/22 14:36:37 Registered worker 241 (total workers: 278)
+2026/12/22 14:36:37 Registering worker: 242
+2026/12/22 14:36:37 Registered worker 242 (total workers: 279)
+2026/12/22 14:36:37 Registering worker: 243
+2026/12/22 14:36:37 Registered worker 243 (total workers: 280)
+2026/12/22 14:36:37 Registering worker: 244
+2026/12/22 14:36:37 Registered worker 244 (total workers: 281)
+2026/12/22 14:36:37 Registering worker: 245
+2026/12/22 14:36:37 Registered worker 245 (total workers: 282)
+2026/12/22 14:36:37 Registering worker: 246
+2026/12/22 14:36:37 Registered worker 246 (total workers: 283)
+2026/12/22 14:36:37 Registering worker: 247
+2026/12/22 14:36:37 Registered worker 247 (total workers: 284)
+2026/12/22 14:36:37 Registering worker: 248
+2026/12/22 14:36:37 Registered worker 248 (total workers: 285)
+2026/12/22 14:36:37 Registering worker: 249
+2026/12/22 14:36:37 Registered worker 249 (total workers: 286)
+2026/12/22 14:36:37 Registering worker: 250
+2026/12/22 14:36:37 Registered worker 250 (total workers: 287)
+2026/12/22 14:36:37 Registering worker: 251
+2026/12/22 14:36:37 Registered worker 251 (total workers: 288)
+2026/12/22 14:36:37 Registering worker: 252
+2026/12/22 14:36:37 Registered worker 252 (total workers: 289)
+2026/12/22 14:36:37 Registering worker: 253
+2026/12/22 14:36:37 Registered worker 253 (total workers: 290)
+2026/12/22 14:36:37 Registering worker: 254
+2026/12/22 14:36:37 Registered worker 254 (total workers: 291)
+2026/12/22 14:36:37 Registering worker: 255
+2026/12/22 14:36:37 Registered worker 255 (total workers: 292)
+2026/12/22 14:36:37 Registering worker: 256
+2026/12/22 14:36:37 Registered worker 256 (total workers: 293)
+2026/12/22 14:36:37 Registering worker: 257
+2026/12/22 14:36:37 Registered worker 257 (total workers: 294)
+2026/12/22 14:36:37 Registering worker: 258
+2026/12/22 14:36:37 Registered worker 258 (total workers: 295)
+2026/12/22 14:36:37 Registering worker: 259
+2026/12/22 14:36:37 Registered worker 259 (total workers: 296)
+2026/12/22 14:36:37 Registering worker: 260
+2026/12/22 14:36:37 Registered worker 260 (total workers: 297)
+2026/12/22 14:36:37 Registering worker: 261
+2026/12/22 14:36:37 Registered worker 261 (total workers: 298)
+2026/12/22 14:36:37 Registering worker: 262
+2026/12/22 14:36:37 Registered worker 262 (total workers: 299)
+2026/12/22 14:36:37 Registering worker: 263
+2026/12/22 14:36:37 Registered worker 263 (total workers: 300)
+2026/12/22 14:36:37 Registering worker: 264
+2026/12/22 14:36:37 Registered worker 264 (total workers: 301)
+2026/12/22 14:36:37 Registering worker: 265
+2026/12/22 14:36:37 Registered worker 265 (total workers: 302)
+2026/12/22 14:36:37 Registering worker: 266
+2026/12/22 14:36:37 Registered worker 266 (total workers: 303)
+2026/12/22 14:36:37 Registering worker: 267
+2026/12/22 14:36:37 Registered worker 267 (total workers: 304)
+2026/12/22 14:36:37 Registering worker: 268
+2026/12/22 14:36:37 Registered worker 268 (total workers: 305)
+2026/12/22 14:36:37 Registering worker: 269
+2026/12/22 14:36:37 Registered worker 269 (total workers: 306)
+2026/12/22 14:36:37 Registering worker: 270
+2026/12/22 14:36:37 Registered worker 270 (total workers: 307)
+2026/12/22 14:36:37 Registering worker: 271
+2026/12/22 14:36:37 Registered worker 271 (total workers: 308)
+2026/12/22 14:36:37 Registering worker: 272
+2026/12/22 14:36:37 Registered worker 272 (total workers: 309)
+2026/12/22 14:36:37 Registering worker: 273
+2026/12/22 14:36:37 Registered worker 273 (total workers: 310)
+2026/12/22 14:36:37 Registering worker: 274
+2026/12/22 14:36:37 Registered worker 274 (total workers: 311)
+2026/12/22 14:36:37 Registering worker: 275
+2026/12/22 14:36:37 Registered worker 275 (total workers: 312)
+2026/12/22 14:36:37 Registering worker: 276
+2026/12/22 14:36:37 Registered worker 276 (total workers: 313)
+2026/12/22 14:36:37 Registering worker: 277
+2026/12/22 14:36:37 Registered worker 277 (total workers: 314)
+2026/12/22 14:36:37 Registering worker: 278
+2026/12/22 14:36:37 Registered worker 278 (total workers: 315)
+2026/12/22 14:36:37 Registering worker: 279
+2026/12/22 14:36:37 Registered worker 279 (total workers: 316)
+2026/12/22 14:36:37 Registering worker: 280
+2026/12/22 14:36:37 Registered worker 280 (total workers: 317)
+2026/12/22 14:36:37 Registering worker: 281
+2026/12/22 14:36:37 Registered worker 281 (total workers: 318)
+2026/12/22 14:36:37 Registering worker: 282
+2026/12/22 14:36:37 Registered worker 282 (total workers: 319)
+2026/12/22 14:36:37 Registering worker: 283
+2026/12/22 14:36:37 Registered worker 283 (total workers: 320)
+2026/12/22 14:36:37 Registering worker: 284
+2026/12/22 14:36:37 Registered worker 284 (total workers: 321)
+2026/12/22 14:36:37 Registering worker: 285
+2026/12/22 14:36:37 Registered worker 285 (total workers: 322)
+2026/12/22 14:36:37 Registering worker: 286
+2026/12/22 14:36:37 Registered worker 286 (total workers: 323)
+2026/12/22 14:36:37 Registering worker: 287
+2026/12/22 14:36:37 Registered worker 287 (total workers: 324)
+2026/12/22 14:36:37 Registering worker: 288
+2026/12/22 14:36:37 Registered worker 288 (total workers: 325)
+2026/12/22 14:36:37 Registering worker: 289
+2026/12/22 14:36:37 Registered worker 289 (total workers: 326)
+2026/12/22 14:36:37 Registering worker: 290
+2026/12/22 14:36:37 Registered worker 290 (total workers: 327)
+2026/12/22 14:36:37 Registering worker: 291
+2026/12/22 14:36:37 Registered worker 291 (total workers: 328)
+2026/12/22 14:36:37 Registering worker: 292
+2026/12/22 14:36:37 Registered worker 292 (total workers: 329)
+2026/12/22 14:36:37 Registering worker: 293
+2026/12/22 14:36:37 Registered worker 293 (total workers: 330)
+2026/12/22 14:36:37 Registering worker: 294
+2026/12/22 14:36:37 Registered worker 294 (total workers: 331)
+2026/12/22 14:36:37 Registering worker: 295
+2026/12/22 14:36:37 Registered worker 295 (total workers: 332)
+2026/12/22 14:36:37 Registering worker: 296
+2026/12/22 14:36:37 Registered worker 296 (total workers: 333)
+2026/12/22 14:36:37 Registering worker: 297
+2026/12/22 14:36:37 Registered worker 297 (total workers: 334)
+2026/12/22 14:36:37 Registering worker: 298
+2026/12/22 14:36:37 Registered worker 298 (total workers: 335)
+2026/12/22 14:36:37 Registering worker: 299
+2026/12/22 14:36:37 Registered worker 299 (total workers: 336)
+--- PASS: TestWorkerPoolConcurrentAccess (0.22s)
+PASS
+ok  	github.com/Vkartik-3/Fault-Tolerant-Distributed-Job-Scheduler/pkg/coordinator	7.465s
+?   	github.com/Vkartik-3/Fault-Tolerant-Distributed-Job-Scheduler/pkg/db	[no test files]
+?   	github.com/Vkartik-3/Fault-Tolerant-Distributed-Job-Scheduler/pkg/grpcapi	[no test files]
+=== RUN   TestDatabaseErrorsAreNotReturnedToClients
+2026/12/22 14:36:31 github.com/testcontainers/testcontainers-go - Connected to docker: 
+  Server Version: 28.3.2
+  API Version: 1.43
+  Operating System: Docker Desktop
+  Total Memory: 7837 MB
+  Resolved Docker Host: unix:///var/run/docker.sock
+  Resolved Docker Socket Path: /var/run/docker.sock
+  Test SessionID: 0f125477dca11f1d3af19e1d8de694a5c2c5b67d4bf6408fe75519a2a4e7db06
+  Test ProcessID: 2b9f9153-7317-4fb9-9e3f-c9834977d587
+2026/12/22 14:36:31 🐳 Creating container for image testcontainers/ryuk:0.6.0
+2026/12/22 14:36:31 ✅ Container created: 34354154f823
+2026/12/22 14:36:31 🐳 Starting container: 34354154f823
+2026/12/22 14:36:31 ✅ Container started: 34354154f823
+2026/12/22 14:36:31 🚧 Waiting for container id 34354154f823 image: testcontainers/ryuk:0.6.0. Waiting for: &{Port:8080/tcp timeout:<nil> PollInterval:100ms}
+2026/12/22 14:36:32 🐳 Creating container for image postgres:16.1
+2026/12/22 14:36:32 ✅ Container created: ad2293bbcf28
+2026/12/22 14:36:32 🐳 Starting container: ad2293bbcf28
+2026/12/22 14:36:32 ✅ Container started: ad2293bbcf28
+2026/12/22 14:36:32 🚧 Waiting for container id ad2293bbcf28 image: postgres:16.1. Waiting for: &{timeout:<nil> Log:database system is ready to accept connections IsRegexp:false Occurrence:2 PollInterval:100ms}
+2026/12/22 14:36:34 request_id=3e76150a-e8b3-4bac-b381-e5ce7d1ba955 schedule: insert task: ERROR: relation "tasks" does not exist (SQLSTATE 42P01)
+2026/12/22 14:36:34 request_id=bd8b799b-cced-46c6-aa45-eeffc826f052 status: query task: ERROR: relation "tasks" does not exist (SQLSTATE 42P01)
+--- PASS: TestDatabaseErrorsAreNotReturnedToClients (3.88s)
+=== RUN   TestClientErrorStatuses
+=== RUN   TestClientErrorStatuses/malformed_task_id
+=== RUN   TestClientErrorStatuses/unknown_task_id
+=== RUN   TestClientErrorStatuses/missing_task_id
+=== RUN   TestClientErrorStatuses/malformed_json
+=== RUN   TestClientErrorStatuses/NUL_in_command
+=== RUN   TestClientErrorStatuses/command_too_long
+=== RUN   TestClientErrorStatuses/body_too_large
+=== RUN   TestClientErrorStatuses/wrong_method
+--- PASS: TestClientErrorStatuses (0.22s)
+    --- PASS: TestClientErrorStatuses/malformed_task_id (0.00s)
+    --- PASS: TestClientErrorStatuses/unknown_task_id (0.02s)
+    --- PASS: TestClientErrorStatuses/missing_task_id (0.00s)
+    --- PASS: TestClientErrorStatuses/malformed_json (0.00s)
+    --- PASS: TestClientErrorStatuses/NUL_in_command (0.00s)
+    --- PASS: TestClientErrorStatuses/command_too_long (0.00s)
+    --- PASS: TestClientErrorStatuses/body_too_large (0.00s)
+    --- PASS: TestClientErrorStatuses/wrong_method (0.00s)
+PASS
+ok  	github.com/Vkartik-3/Fault-Tolerant-Distributed-Job-Scheduler/pkg/scheduler	5.329s
+=== RUN   TestHeartbeatContinuesAfterErrors
+2026/12/22 14:36:31 Connecting to coordinator...
+2026/12/22 14:36:31 Connected to coordinator!
+2026/12/22 14:36:31 Starting worker server on :49668
+2026/12/22 14:36:31 Failed to send heartbeat: rpc error: code = Unknown desc = temporarily down
+2026/12/22 14:36:31 Failed to send heartbeat: rpc error: code = Unknown desc = temporarily down
+2026/12/22 14:36:31 Failed to send heartbeat: rpc error: code = Unknown desc = temporarily down
+2026/12/22 14:36:31 Worker server stopped
+--- PASS: TestHeartbeatContinuesAfterErrors (0.13s)
+=== RUN   TestShutdownLeavesRunningTaskForRetry
+2026/12/22 14:36:31 Connecting to coordinator...
+2026/12/22 14:36:31 Connected to coordinator!
+2026/12/22 14:36:31 Starting worker server on :49671
+2026/12/22 14:36:31 Received task t1 (queue_depth=0/100)
+2026/12/22 14:36:31 Claimed task=t1 worker=3974864267 attempt=5fb5448e-17b8-4157-843a-5a1c88452534
+2026/12/22 14:36:31 Processing task=t1 worker=3974864267 attempt=5fb5448e-17b8-4157-843a-5a1c88452534
+2026/12/22 14:36:31 Task t1 cancelled: context canceled
+2026/12/22 14:36:31 Task t1 abandoned by worker=3974864267 attempt=5fb5448e-17b8-4157-843a-5a1c88452534; its lease will expire and it will be retried
+2026/12/22 14:36:31 Worker server stopped
+--- PASS: TestShutdownLeavesRunningTaskForRetry (0.03s)
+PASS
+ok  	github.com/Vkartik-3/Fault-Tolerant-Distributed-Job-Scheduler/pkg/worker	1.339s
+exit: 0

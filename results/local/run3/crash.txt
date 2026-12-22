@@ -1,0 +1,26 @@
+# scenario:  crash
+# command:   scripts/bench.sh results/local/run3 crash
+# date:      2026-12-22T19:39:11Z
+# commit:    295cc2c
+# host:      Darwin 27.3.0 arm64
+# cpu:       Apple M3, 8 cores
+# memory:    16384 MiB
+# docker:    28.3.2, 8 CPUs, 8218316800 bytes available to containers
+# load avg:  5.34 8.14 7.45
+# workers:   3 containers x 5 goroutines, 5 s simulated work per task
+
+{"accepted":300,"accepted_per_s":797.0090016215732,"duration_s":0.376407292,"failed":0,"http_latency_p50_ms":21.63,"http_latency_p95_ms":63.93}
+worker_killed_at|2026-12-22T19:39:16.669398916Z
+worker_evicted_at|2026-12-22T19:39:24.413601795Z
+eviction_s|7.744
+tasks_submitted|300
+tasks_completed|300
+tasks_failed|0
+tasks_recovered_after_crash|34
+makespan_s|355.842
+throughput_tasks_per_s|0.843
+scheduling_latency_p50_s|73.449
+scheduling_latency_p95_s|345.721
+scheduling_latency_max_s|350.817
+tasks_started_more_than_once|5
+tasks_run_to_completion_more_than_once|0

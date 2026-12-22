@@ -1,0 +1,96 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgres:16.1
+        env:
+          POSTGRES_PASSWORD: postgres # throwaway database, exists only for this job
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -h 127.0.0.1 -U postgres"
+          --health-interval 2s
+          --health-timeout 3s
+          --health-retries 30
+    env:
+      TEST_DATABASE_URL: postgres://postgres:postgres@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+      - name: Build
+        run: go build ./...
+      - name: Vet
+        run: go vet ./...
+      - name: Unit tests with race detector
+        run: go test -race -count=1 -v ./cmd/... ./internal/... ./pkg/...
+      - name: Integration tests with race detector
+        run: go test -race -count=1 -v -timeout 15m ./tests/...
+
+  compose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Start the stack and run one task end to end
+        run: |
+          printf 'POSTGRES_DB=scheduler\nPOSTGRES_USER=scheduler\nPOSTGRES_PASSWORD=%s\n' "$(openssl rand -hex 16)" > .env
+          docker compose up -d --build --wait --wait-timeout 120
+          id=$(curl -fsS localhost:8081/schedule -d '{"command":"smoke","scheduled_at":"2024-01-01T00:00:00Z"}' | jq -r .task_id)
+          for _ in $(seq 60); do
+            curl -fsS "localhost:8081/status?task_id=$id" | jq -e '.completed_at != null' >/dev/null && exit 0
+            sleep 1
+          done
+          echo "task did not complete" >&2; docker compose logs; exit 1
+
+  # Skipped until the repository variable GCP_DEPLOY is set to "true"
+  # (see deploy/gcp/README.md).
+  deploy:
+    needs: [test, compose]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.GCP_DEPLOY == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency: gcp-production
+    permissions:
+      contents: read
+      id-token: write # short-lived Google credentials; no key is stored
+    env:
+      POSTGRES_DB: scheduler
+      POSTGRES_USER: scheduler
+      POSTGRES_PASSWORD: ${{ secrets.POSTGRES_PASSWORD }}
+      VM: ${{ vars.GCP_VM }}
+      ZONE: ${{ vars.GCP_ZONE }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ vars.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
+      - uses: google-github-actions/setup-gcloud@v3
+        with:
+          project_id: ${{ vars.GCP_PROJECT_ID }}
+      - name: Build bundle
+        run: ./deploy/gcp/bundle.sh bundle.tar "$GITHUB_SHA"
+      - name: Deploy over SSH through IAP
+        run: |
+          gcloud compute scp --quiet --tunnel-through-iap --zone "$ZONE" bundle.tar deploy/gcp/remote-deploy.sh "$VM":
+          # Sent on stdin so the password never appears in a process list or log.
+          printf 'POSTGRES_DB=%s\nPOSTGRES_USER=%s\nPOSTGRES_PASSWORD=%s\n' "$POSTGRES_DB" "$POSTGRES_USER" "$POSTGRES_PASSWORD" |
+            gcloud compute ssh --quiet --tunnel-through-iap --zone "$ZONE" "$VM" --command 'sudo bash remote-deploy.sh bundle.tar /opt/job-scheduler'
+      - name: Check the public endpoint
+        run: |
+          ip=$(gcloud compute instances describe "$VM" --zone "$ZONE" --format 'value(networkInterfaces[0].accessConfigs[0].natIP)')
+          curl -fsS --retry 10 --retry-all-errors --retry-delay 3 "http://$ip:8081/healthz"

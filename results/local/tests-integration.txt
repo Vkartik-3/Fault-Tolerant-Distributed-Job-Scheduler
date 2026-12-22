@@ -1,0 +1,1223 @@
+# command:   go test -race -count=1 -v -timeout 15m ./tests/...
+# date:      2026-12-22T19:36:28Z
+# commit:    65e9bf0
+# host:      Darwin 27.3.0 arm64
+# cpu:       Apple M3, 8 cores
+# memory:    16384 MiB
+# toolchain: go version go1.27.5 darwin/arm64
+
+=== RUN   TestLoadScheduleAndComplete
+=== PAUSE TestLoadScheduleAndComplete
+=== RUN   TestWorkerRoundRobinDistribution
+=== PAUSE TestWorkerRoundRobinDistribution
+=== RUN   TestE2ESuccess
+=== PAUSE TestE2ESuccess
+=== RUN   TestSchedulerInputValidation
+=== PAUSE TestSchedulerInputValidation
+=== RUN   TestSchedulerHealthz
+=== PAUSE TestSchedulerHealthz
+=== RUN   TestWorkersNotAvailable
+=== PAUSE TestWorkersNotAvailable
+=== RUN   TestCoordinatorFailoverForInactiveWorkers
+=== PAUSE TestCoordinatorFailoverForInactiveWorkers
+=== RUN   TestTaskLoadBalancingOverWorkers
+=== PAUSE TestTaskLoadBalancingOverWorkers
+=== RUN   TestWorkerFailoverTiming
+=== PAUSE TestWorkerFailoverTiming
+=== RUN   TestThroughputDuringWorkerChurn
+=== PAUSE TestThroughputDuringWorkerChurn
+=== RUN   TestFullLifecycleStatePersisted
+=== PAUSE TestFullLifecycleStatePersisted
+=== CONT  TestWorkerRoundRobinDistribution
+=== CONT  TestCoordinatorFailoverForInactiveWorkers
+=== CONT  TestSchedulerHealthz
+=== CONT  TestWorkersNotAvailable
+=== CONT  TestSchedulerInputValidation
+=== CONT  TestThroughputDuringWorkerChurn
+=== CONT  TestFullLifecycleStatePersisted
+=== CONT  TestE2ESuccess
+2026/12/22 14:36:31 github.com/testcontainers/testcontainers-go - Connected to docker: 
+  Server Version: 28.3.2
+  API Version: 1.43
+  Operating System: Docker Desktop
+  Total Memory: 7837 MB
+  Resolved Docker Host: unix:///var/run/docker.sock
+  Resolved Docker Socket Path: /var/run/docker.sock
+  Test SessionID: 707f90dfe877e933c29bcd7bfc56668d9834ab10ec5a0b1da0edd6db4f03a272
+  Test ProcessID: 6d6ee175-9e6c-4151-b2ca-e241b2e0ea52
+2026/12/22 14:36:31 🐳 Creating container for image testcontainers/ryuk:0.6.0
+2026/12/22 14:36:31 ✅ Container created: eb13d8437428
+2026/12/22 14:36:31 🐳 Starting container: eb13d8437428
+2026/12/22 14:36:31 ✅ Container started: eb13d8437428
+2026/12/22 14:36:31 🚧 Waiting for container id eb13d8437428 image: testcontainers/ryuk:0.6.0. Waiting for: &{Port:8080/tcp timeout:<nil> PollInterval:100ms}
+2026/12/22 14:36:32 🐳 Creating container for image postgres:16.1
+2026/12/22 14:36:32 ✅ Container created: 6d0bf7f30b39
+2026/12/22 14:36:32 🐳 Starting container: 6d0bf7f30b39
+2026/12/22 14:36:32 ✅ Container started: 6d0bf7f30b39
+2026/12/22 14:36:32 🚧 Waiting for container id 6d0bf7f30b39 image: postgres:16.1. Waiting for: &{timeout:<nil> Log:database system is ready to accept connections IsRegexp:false Occurrence:2 PollInterval:100ms}
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Starting scheduler server on 127.0.0.1:49780
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Coordinator health endpoint on http://[::]:49806/healthz
+2026/12/22 14:36:35 Starting gRPC server on 127.0.0.1:49779
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Starting scheduler server on 127.0.0.1:49808
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Coordinator health endpoint on http://[::]:49855/healthz
+2026/12/22 14:36:35 Starting gRPC server on 127.0.0.1:49807
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connecting to coordinator...
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Coordinator health endpoint on http://[::]:49886/healthz
+2026/12/22 14:36:35 Starting gRPC server on 127.0.0.1:49818
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Starting scheduler server on 127.0.0.1:49819
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Starting scheduler server on 127.0.0.1:49821
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Coordinator health endpoint on http://[::]:49887/healthz
+2026/12/22 14:36:35 Starting gRPC server on 127.0.0.1:49816
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Coordinator health endpoint on http://[::]:49888/healthz
+2026/12/22 14:36:35 Starting gRPC server on 127.0.0.1:49817
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Starting scheduler server on 127.0.0.1:49820
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Starting scheduler server on 127.0.0.1:49843
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Starting scheduler server on 127.0.0.1:49869
+2026/12/22 14:36:35 Coordinator health endpoint on http://[::]:49889/healthz
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Starting scheduler server on 127.0.0.1:49858
+2026/12/22 14:36:35 Starting gRPC server on 127.0.0.1:49842
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Coordinator health endpoint on http://[::]:49890/healthz
+2026/12/22 14:36:35 Starting gRPC server on 127.0.0.1:49856
+2026/12/22 14:36:35 Connected to the database.
+2026/12/22 14:36:35 Coordinator health endpoint on http://[::]:49891/healthz
+2026/12/22 14:36:35 Starting gRPC server on 127.0.0.1:49867
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49933
+2026/12/22 14:36:35 Starting worker server on :49934
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49945
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49948
+2026/12/22 14:36:35 Starting worker server on :49949
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49952
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49956
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49958
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49959
+2026/12/22 14:36:35 Starting worker server on :49960
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49961
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49964
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49966
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49968
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49969
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49971
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Connected to coordinator!
+2026/12/22 14:36:35 Starting worker server on :49974
+2026/12/22 14:36:35 Starting worker server on :49975
+2026/12/22 14:36:40 Worker pool size after eviction check: 0
+2026/12/22 14:36:40 Worker pool size after eviction check: 0
+2026/12/22 14:36:40 Worker pool size after eviction check: 0
+2026/12/22 14:36:40 Worker pool size after eviction check: 0
+2026/12/22 14:36:40 Worker pool size after eviction check: 0
+2026/12/22 14:36:40 Worker pool size after eviction check: 0
+2026/12/22 14:36:40 Worker pool size after eviction check: 0
+2026/12/22 14:36:40 Worker pool size after eviction check: 0
+2026/12/22 14:36:40 Registering worker: 181955646
+2026/12/22 14:36:40 Registered worker 181955646 (total workers: 1)
+2026/12/22 14:36:40 Registering worker: 1678149213
+2026/12/22 14:36:40 Registered worker 1678149213 (total workers: 2)
+2026/12/22 14:36:40 Registering worker: 1194167193
+2026/12/22 14:36:40 Registered worker 1194167193 (total workers: 1)
+2026/12/22 14:36:40 Schedule: task_id=e48ce368-0f2b-49d2-b00e-cfb6fbbcac01 command="lifecycle-proof" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Registering worker: 2308097613
+2026/12/22 14:36:40 Registering worker: 2963795528
+2026/12/22 14:36:40 Registered worker 2308097613 (total workers: 1)
+2026/12/22 14:36:40 Registered worker 2963795528 (total workers: 1)
+2026/12/22 14:36:40 Registering worker: 2354793722
+2026/12/22 14:36:40 Registered worker 2354793722 (total workers: 2)
+2026/12/22 14:36:40 Registering worker: 2599295297
+2026/12/22 14:36:40 Registering worker: 63274770
+2026/12/22 14:36:40 Registered worker 2599295297 (total workers: 1)
+2026/12/22 14:36:40 Registering worker: 3147902120
+2026/12/22 14:36:40 Registered worker 63274770 (total workers: 3)
+2026/12/22 14:36:40 Registering worker: 2397418557
+2026/12/22 14:36:40 Registered worker 3147902120 (total workers: 2)
+2026/12/22 14:36:40 Registered worker 2397418557 (total workers: 4)
+2026/12/22 14:36:40 Registering worker: 2437680032
+2026/12/22 14:36:40 Registered worker 2437680032 (total workers: 2)
+2026/12/22 14:36:40 Registering worker: 2704402376
+2026/12/22 14:36:40 Registered worker 2704402376 (total workers: 1)
+2026/12/22 14:36:40 Registering worker: 2363053106
+2026/12/22 14:36:40 Registered worker 2363053106 (total workers: 2)
+2026/12/22 14:36:40 Registering worker: 1590693356
+2026/12/22 14:36:40 Registered worker 1590693356 (total workers: 3)
+2026/12/22 14:36:40 Registering worker: 2573374464
+2026/12/22 14:36:40 Registered worker 2573374464 (total workers: 4)
+2026/12/22 14:36:40 Registering worker: 2184558137
+2026/12/22 14:36:40 Registered worker 2184558137 (total workers: 1)
+2026/12/22 14:36:40 Registering worker: 2199883202
+2026/12/22 14:36:40 Registered worker 2199883202 (total workers: 1)
+2026/12/22 14:36:40 Registering worker: 1967585472
+2026/12/22 14:36:40 Registered worker 1967585472 (total workers: 2)
+=== RUN   TestSchedulerInputValidation/empty_command
+=== RUN   TestSchedulerInputValidation/missing_scheduled_at
+=== RUN   TestSchedulerInputValidation/invalid_date
+=== RUN   TestSchedulerInputValidation/valid_request
+2026/12/22 14:36:40 Schedule: task_id=a1ac64c5-1869-4dec-bd3f-747452eed560 command="echo hi" scheduled_at=2023-01-01T00:00:00Z
+2026/12/22 14:36:40 Worker server stopped
+2026/12/22 14:36:40 Shutting down database scanner.
+2026/12/22 14:36:40 Shutting down reaper.
+2026/12/22 14:36:40 Scheduler server and database pool stopped
+2026/12/22 14:36:40 Worker server stopped
+2026/12/22 14:36:40 Received task fec589a8-a638-4134-b260-c13f1c97e9e8 (queue_depth=0/100)
+2026/12/22 14:36:40 Worker server stopped
+2026/12/22 14:36:40 Received task f6be0062-59e4-4c76-9fd1-fb1741bdf2eb (queue_depth=0/100)
+2026/12/22 14:36:40 Schedule: task_id=a5589e90-b0dc-414d-8480-8b953952b832 command="echo hello" scheduled_at=2023-12-24T22:34:00Z
+2026/12/22 14:36:40 Received task 9f6784f9-e6d7-4146-b65f-920ad3cc0517 (queue_depth=0/100)
+2026/12/22 14:36:40 Received task 857d46ca-1e40-43ef-96de-2738bae5048c (queue_depth=0/100)
+2026/12/22 14:36:40 Received task 43cebc0a-f68c-4312-a57f-8b35f2e87c72 (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task fec589a8-a638-4134-b260-c13f1c97e9e8 (already claimed by a live attempt)
+2026/12/22 14:36:40 Received task 5dafbea9-1f45-4624-a2f2-0b2d0989712a (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task 5dafbea9-1f45-4624-a2f2-0b2d0989712a (already claimed by a live attempt)
+2026/12/22 14:36:40 Task fec589a8-a638-4134-b260-c13f1c97e9e8 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Task 5dafbea9-1f45-4624-a2f2-0b2d0989712a claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task b945a95b-6242-40b7-b580-0f3299564868 (queue_depth=0/100)
+2026/12/22 14:36:40 Schedule: task_id=a1af4021-d03e-460e-b36b-bfcc5eded54e command="churn-0" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 STARTED rejected for task b945a95b-6242-40b7-b580-0f3299564868 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task b945a95b-6242-40b7-b580-0f3299564868 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task 2392f9c2-b70c-4bbe-92dd-b95611ac5368 (queue_depth=0/100)
+2026/12/22 14:36:40 Schedule: task_id=e5b697bc-b242-484f-871e-be01b38dc6e4 command="churn-1" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 STARTED rejected for task 2392f9c2-b70c-4bbe-92dd-b95611ac5368 (already claimed by a live attempt)
+2026/12/22 14:36:40 Received task 024927c1-20eb-4d75-9c0a-7be2a00c92b4 (queue_depth=0/100)
+2026/12/22 14:36:40 Task 2392f9c2-b70c-4bbe-92dd-b95611ac5368 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Schedule: task_id=82c13dde-667a-4f61-b7c8-f9200b030929 command="churn-2" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 STARTED rejected for task 024927c1-20eb-4d75-9c0a-7be2a00c92b4 (already claimed by a live attempt)
+2026/12/22 14:36:40 Received task 5097124f-d969-430a-82c4-4b74443a9cf7 (queue_depth=0/100)
+2026/12/22 14:36:40 Task 024927c1-20eb-4d75-9c0a-7be2a00c92b4 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Schedule: task_id=b1f5a4f4-9ee1-45c4-af05-d93eb7424339 command="churn-3" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 STARTED rejected for task 5097124f-d969-430a-82c4-4b74443a9cf7 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task 5097124f-d969-430a-82c4-4b74443a9cf7 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task 36545a19-97d7-4958-a4d6-182b042981ce (queue_depth=0/100)
+2026/12/22 14:36:40 Schedule: task_id=f2b3889c-8312-4a6e-8b35-f668c54ad284 command="churn-4" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 STARTED rejected for task 36545a19-97d7-4958-a4d6-182b042981ce (already claimed by a live attempt)
+2026/12/22 14:36:40 Task 36545a19-97d7-4958-a4d6-182b042981ce claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task 4e03ddad-7585-400e-905c-dbebde712a22 (queue_depth=0/100)
+2026/12/22 14:36:40 Worker server stopped
+2026/12/22 14:36:40 Shutting down reaper.
+2026/12/22 14:36:40 Shutting down database scanner.
+2026/12/22 14:36:40 STARTED rejected for task 4e03ddad-7585-400e-905c-dbebde712a22 (already claimed by a live attempt)
+2026/12/22 14:36:40 Schedule: task_id=09797055-895f-435a-83f6-40277c527824 command="churn-5" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Task 4e03ddad-7585-400e-905c-dbebde712a22 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Scheduler server and database pool stopped
+2026/12/22 14:36:40 Received task c3f36857-8f40-48cc-a3fe-f5e480755be2 (queue_depth=0/100)
+2026/12/22 14:36:40 Received task e81dcae9-4d6f-4f82-8e1d-58d682ad9501 (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task c3f36857-8f40-48cc-a3fe-f5e480755be2 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task c3f36857-8f40-48cc-a3fe-f5e480755be2 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task b78f8097-e41d-4c0d-a090-0c2bb5080607 (queue_depth=0/100)
+2026/12/22 14:36:40 Received task cd0c8a27-e1e5-4d45-8691-50af9d4761b9 (queue_depth=0/100)
+2026/12/22 14:36:40 Schedule: task_id=4696e56e-08c2-4c80-9fcc-18b61a86dba8 command="churn-6" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 STARTED rejected for task b78f8097-e41d-4c0d-a090-0c2bb5080607 (already claimed by a live attempt)
+2026/12/22 14:36:40 Received task fa1b1735-9c50-4b98-a14d-d1c1baea0d3d (queue_depth=0/100)
+2026/12/22 14:36:40 Task b78f8097-e41d-4c0d-a090-0c2bb5080607 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task cbcb445b-5ba2-4d44-b756-d2dd045ef42a (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task fa1b1735-9c50-4b98-a14d-d1c1baea0d3d (already claimed by a live attempt)
+2026/12/22 14:36:40 Task fa1b1735-9c50-4b98-a14d-d1c1baea0d3d claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task 568c112b-5a84-4d88-a9c0-3b9daaea0b1d (queue_depth=0/100)
+2026/12/22 14:36:40 Worker server stopped
+2026/12/22 14:36:40 STARTED rejected for task cbcb445b-5ba2-4d44-b756-d2dd045ef42a (already claimed by a live attempt)
+2026/12/22 14:36:40 Schedule: task_id=be65ab5f-81be-4777-a244-f2cfdb4c5b0f command="churn-7" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Task cbcb445b-5ba2-4d44-b756-d2dd045ef42a claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 STARTED rejected for task 857d46ca-1e40-43ef-96de-2738bae5048c (already claimed by a live attempt)
+2026/12/22 14:36:40 Received task bbf4a49d-95ec-4584-984d-60e692352e90 (queue_depth=0/100)
+2026/12/22 14:36:40 Task 857d46ca-1e40-43ef-96de-2738bae5048c claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 STARTED rejected for task 9f6784f9-e6d7-4146-b65f-920ad3cc0517 (already claimed by a live attempt)
+2026/12/22 14:36:40 Received task ed86665f-1f36-434b-b287-5a17e7a078df (queue_depth=0/100)
+2026/12/22 14:36:40 Task 9f6784f9-e6d7-4146-b65f-920ad3cc0517 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 STARTED rejected for task 43cebc0a-f68c-4312-a57f-8b35f2e87c72 (already claimed by a live attempt)
+2026/12/22 14:36:40 STARTED rejected for task ed86665f-1f36-434b-b287-5a17e7a078df (already claimed by a live attempt)
+2026/12/22 14:36:40 STARTED rejected for task bbf4a49d-95ec-4584-984d-60e692352e90 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task bbf4a49d-95ec-4584-984d-60e692352e90 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Task 43cebc0a-f68c-4312-a57f-8b35f2e87c72 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Task ed86665f-1f36-434b-b287-5a17e7a078df claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task 77a10582-2e23-4c46-945d-683c6e884170 (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task f6be0062-59e4-4c76-9fd1-fb1741bdf2eb (already claimed by a live attempt)
+2026/12/22 14:36:40 Received task 59e44dfb-e3bf-4de5-b094-69ac0f1ccfe0 (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task 77a10582-2e23-4c46-945d-683c6e884170 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task 77a10582-2e23-4c46-945d-683c6e884170 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Task f6be0062-59e4-4c76-9fd1-fb1741bdf2eb claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task 647f9c4d-ff81-4d18-8ca0-406c6734b259 (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task 59e44dfb-e3bf-4de5-b094-69ac0f1ccfe0 (already claimed by a live attempt)
+2026/12/22 14:36:40 Schedule: task_id=b7ef6979-e8d7-4dda-b9da-218adbeed44f command="churn-8" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 STARTED rejected for task 647f9c4d-ff81-4d18-8ca0-406c6734b259 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task 647f9c4d-ff81-4d18-8ca0-406c6734b259 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Task 59e44dfb-e3bf-4de5-b094-69ac0f1ccfe0 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task 30d01ae7-ed12-407f-973b-21e2acd57a72 (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task 30d01ae7-ed12-407f-973b-21e2acd57a72 (already claimed by a live attempt)
+2026/12/22 14:36:40 Received task 3a6e24db-5afe-460c-993a-6284f67960ce (queue_depth=0/100)
+2026/12/22 14:36:40 Task 30d01ae7-ed12-407f-973b-21e2acd57a72 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 STARTED rejected for task 3a6e24db-5afe-460c-993a-6284f67960ce (already claimed by a live attempt)
+2026/12/22 14:36:40 Schedule: task_id=04e0ee1f-8df0-4aaf-bf95-5bf081c05642 command="churn-9" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Received task a48b6d5c-b86b-43a0-90fc-48ad08077763 (queue_depth=0/100)
+2026/12/22 14:36:40 Task 3a6e24db-5afe-460c-993a-6284f67960ce claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 STARTED rejected for task a48b6d5c-b86b-43a0-90fc-48ad08077763 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task a48b6d5c-b86b-43a0-90fc-48ad08077763 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task cc469c91-4a2a-4dd5-bf6f-ada29dd90a39 (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task cc469c91-4a2a-4dd5-bf6f-ada29dd90a39 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task cc469c91-4a2a-4dd5-bf6f-ada29dd90a39 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task 0ea4c2df-b1f3-496a-94d1-7b1d9015ca76 (queue_depth=0/100)
+2026/12/22 14:36:40 Received task e23b5d61-2aa8-49a2-b1af-3fa9c235dfa7 (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task 0ea4c2df-b1f3-496a-94d1-7b1d9015ca76 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task 0ea4c2df-b1f3-496a-94d1-7b1d9015ca76 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Schedule: task_id=9c4710ab-2167-4473-a7c2-5d7747d74955 command="churn-10" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 STARTED rejected for task e23b5d61-2aa8-49a2-b1af-3fa9c235dfa7 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task e23b5d61-2aa8-49a2-b1af-3fa9c235dfa7 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task c9102ca4-bc09-469f-bb6d-2aed046d91f7 (queue_depth=0/100)
+2026/12/22 14:36:40 Received task 2cd0febc-4d51-4e20-8694-408811e12f90 (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task c9102ca4-bc09-469f-bb6d-2aed046d91f7 (already claimed by a live attempt)
+2026/12/22 14:36:40 Schedule: task_id=8d2ea09b-934c-47e8-9c94-c92bef1848da command="churn-11" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Task c9102ca4-bc09-469f-bb6d-2aed046d91f7 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 STARTED rejected for task 2cd0febc-4d51-4e20-8694-408811e12f90 (already claimed by a live attempt)
+2026/12/22 14:36:40 Received task f95bce31-a447-449e-9820-edb7ae36ea18 (queue_depth=0/100)
+2026/12/22 14:36:40 Schedule: task_id=bb8db2fc-8ba3-4806-9803-48a4e74919af command="churn-12" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Task 2cd0febc-4d51-4e20-8694-408811e12f90 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 STARTED rejected for task f95bce31-a447-449e-9820-edb7ae36ea18 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task f95bce31-a447-449e-9820-edb7ae36ea18 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task 4109a0a1-d073-4c67-855c-17cc8b28d705 (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task 4109a0a1-d073-4c67-855c-17cc8b28d705 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task 4109a0a1-d073-4c67-855c-17cc8b28d705 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Schedule: task_id=139ec3a4-bfa5-4b40-8099-1a3e93ad698f command="churn-13" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Received task e2125405-6477-4046-ad3b-d2f537844fa8 (queue_depth=0/100)
+2026/12/22 14:36:40 Schedule: task_id=8f70c71c-6435-40fb-8948-c5dbd9808f5b command="churn-14" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 STARTED rejected for task e2125405-6477-4046-ad3b-d2f537844fa8 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task e2125405-6477-4046-ad3b-d2f537844fa8 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task 7dc51320-5902-4840-90aa-bc7f66a4a6f0 (queue_depth=0/100)
+2026/12/22 14:36:40 Schedule: task_id=b44b4ca4-a841-4d41-8beb-e5f0c014a7e8 command="churn-15" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 STARTED rejected for task 7dc51320-5902-4840-90aa-bc7f66a4a6f0 (already claimed by a live attempt)
+2026/12/22 14:36:40 Received task 859b27ea-c23f-4f05-b426-59e29e64ce72 (queue_depth=0/100)
+2026/12/22 14:36:40 Task 7dc51320-5902-4840-90aa-bc7f66a4a6f0 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 STARTED rejected for task 859b27ea-c23f-4f05-b426-59e29e64ce72 (already claimed by a live attempt)
+2026/12/22 14:36:40 Schedule: task_id=b95e4f69-b489-4a4a-a971-254755cfb226 command="churn-16" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Task 859b27ea-c23f-4f05-b426-59e29e64ce72 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task 9c512c44-d969-486a-877c-ce4512319119 (queue_depth=0/100)
+2026/12/22 14:36:40 STARTED rejected for task 9c512c44-d969-486a-877c-ce4512319119 (already claimed by a live attempt)
+2026/12/22 14:36:40 Received task fb54448c-6f92-4e1c-b1cc-5ad9bccb649e (queue_depth=0/100)
+2026/12/22 14:36:40 Task 9c512c44-d969-486a-877c-ce4512319119 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 STARTED rejected for task cd0c8a27-e1e5-4d45-8691-50af9d4761b9 (already claimed by a live attempt)
+2026/12/22 14:36:40 Schedule: task_id=8c7b50cd-4797-4e58-8938-191e2513147e command="churn-17" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Task cd0c8a27-e1e5-4d45-8691-50af9d4761b9 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 STARTED rejected for task fb54448c-6f92-4e1c-b1cc-5ad9bccb649e (already claimed by a live attempt)
+2026/12/22 14:36:40 Task fb54448c-6f92-4e1c-b1cc-5ad9bccb649e claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Received task 100962c5-7196-4b17-ad93-dbd5a0e1380f (queue_depth=0/100)
+2026/12/22 14:36:40 Schedule: task_id=a14b2f42-d523-4174-bff3-e0816e04f66a command="churn-18" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 STARTED rejected for task 568c112b-5a84-4d88-a9c0-3b9daaea0b1d (already claimed by a live attempt)
+2026/12/22 14:36:40 STARTED rejected for task 100962c5-7196-4b17-ad93-dbd5a0e1380f (already claimed by a live attempt)
+2026/12/22 14:36:40 Task 568c112b-5a84-4d88-a9c0-3b9daaea0b1d claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Task 100962c5-7196-4b17-ad93-dbd5a0e1380f claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Schedule: task_id=585b7e63-e157-4c92-a498-4b2139adaeb3 command="churn-19" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 STARTED rejected for task e81dcae9-4d6f-4f82-8e1d-58d682ad9501 (already claimed by a live attempt)
+2026/12/22 14:36:40 Task e81dcae9-4d6f-4f82-8e1d-58d682ad9501 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:40 Schedule: task_id=c52bf6eb-87d9-4506-b453-a3730dbf7fba command="churn-20" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=ec1475a1-6ac7-4956-ae7b-a79f235368b7 command="churn-21" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=e75d15b1-b80c-49b2-8018-68a87b0f96b7 command="churn-22" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=476fd040-4ee4-4606-831b-c0942d79f87b command="churn-23" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=b520a864-196e-4811-bcd2-fef70cb25c22 command="churn-24" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=b5a4c791-a09f-4c9d-993a-df8b16c02fb5 command="churn-25" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=ae1f6bd9-24f7-4200-ad47-aa617a77b87b command="churn-26" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=ec9b2f62-94d9-40df-9d4a-48f8a41642bc command="churn-27" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=45a624c6-2f67-4bfb-b769-e80c13e49a5b command="churn-28" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=e3c58d45-7f74-4510-928a-f2384fbe5485 command="churn-29" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=a42f4b93-7337-4155-8930-e42abffe8a9f command="churn-30" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=daa387e1-8244-4c8a-a9c6-d5639cdf7306 command="churn-31" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=a17a1070-189d-475e-a05a-708052d5db3f command="churn-32" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=1b9c9249-dff7-4104-b9e8-ad792d76840e command="churn-33" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=7502d275-1db9-4535-8409-79b3cbe32159 command="churn-34" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=94b4b1e7-2d68-4bf9-8428-0e1954d9d7b3 command="churn-35" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=3920d0ab-95af-4fdc-9add-f10359eb7657 command="churn-36" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=ee685ade-0fdc-4727-86cc-5ef61d0949f4 command="churn-37" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=9db1203a-0757-4238-aa04-76d2a10b06e6 command="churn-38" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:40 Schedule: task_id=7c27b545-2f03-4b5d-9dd6-7ecf5d39ff28 command="churn-39" scheduled_at=2020-01-01T00:00:00Z
+=== NAME  TestThroughputDuringWorkerChurn
+    resume_evidence_test.go:111: tasks_submitted=40 worker_count_initial=4
+=== CONT  TestLoadScheduleAndComplete
+--- PASS: TestSchedulerInputValidation (9.63s)
+    --- PASS: TestSchedulerInputValidation/empty_command (0.00s)
+    --- PASS: TestSchedulerInputValidation/missing_scheduled_at (0.00s)
+    --- PASS: TestSchedulerInputValidation/invalid_date (0.00s)
+    --- PASS: TestSchedulerInputValidation/valid_request (0.01s)
+--- PASS: TestSchedulerHealthz (9.64s)
+=== CONT  TestTaskLoadBalancingOverWorkers
+2026/12/22 14:36:40 Connecting to coordinator...
+2026/12/22 14:36:40 Connecting to coordinator...
+2026/12/22 14:36:40 Connecting to coordinator...
+2026/12/22 14:36:40 Connecting to coordinator...
+=== NAME  TestWorkerRoundRobinDistribution
+    benchmark_test.go:158: Worker 0: received 10 tasks
+    benchmark_test.go:158: Worker 1: received 10 tasks
+    benchmark_test.go:158: Worker 2: received 10 tasks
+    benchmark_test.go:158: Worker 3: received 10 tasks
+2026/12/22 14:36:41 Worker server stopped
+2026/12/22 14:36:41 Connecting to coordinator...
+2026/12/22 14:36:41 Connecting to coordinator...
+2026/12/22 14:36:41 Connecting to coordinator...
+2026/12/22 14:36:41 Connecting to coordinator...
+2026/12/22 14:36:41 Worker server stopped
+2026/12/22 14:36:41 Worker server stopped
+2026/12/22 14:36:41 Connected to the database.
+2026/12/22 14:36:41 Worker server stopped
+2026/12/22 14:36:41 Coordinator health endpoint on http://[::]:51055/healthz
+2026/12/22 14:36:41 Shutting down database scanner.
+2026/12/22 14:36:41 Shutting down reaper.
+2026/12/22 14:36:41 Starting gRPC server on 127.0.0.1:51035
+2026/12/22 14:36:41 Scheduler server and database pool stopped
+2026/12/22 14:36:41 Connected to the database.
+2026/12/22 14:36:41 Starting scheduler server on 127.0.0.1:51036
+2026/12/22 14:36:41 Connected to the database.
+2026/12/22 14:36:41 Starting scheduler server on 127.0.0.1:51048
+2026/12/22 14:36:41 Connected to the database.
+2026/12/22 14:36:41 Coordinator health endpoint on http://[::]:51063/healthz
+2026/12/22 14:36:41 Starting gRPC server on 127.0.0.1:51047
+--- PASS: TestWorkerRoundRobinDistribution (9.77s)
+=== CONT  TestWorkerFailoverTiming
+2026/12/22 14:36:41 Connecting to coordinator...
+2026/12/22 14:36:41 Connecting to coordinator...
+2026/12/22 14:36:41 Connected to the database.
+2026/12/22 14:36:41 Coordinator health endpoint on http://[::]:51080/healthz
+2026/12/22 14:36:41 Starting gRPC server on 127.0.0.1:51070
+2026/12/22 14:36:41 Connected to the database.
+2026/12/22 14:36:41 Starting scheduler server on 127.0.0.1:51071
+2026/12/22 14:36:41 Connected to coordinator!
+2026/12/22 14:36:41 Connected to coordinator!
+2026/12/22 14:36:41 Connected to coordinator!
+2026/12/22 14:36:41 Connected to coordinator!
+2026/12/22 14:36:41 Starting worker server on :51085
+2026/12/22 14:36:41 Starting worker server on :51087
+2026/12/22 14:36:41 Starting worker server on :51086
+2026/12/22 14:36:41 Starting worker server on :51088
+2026/12/22 14:36:41 Connected to coordinator!
+2026/12/22 14:36:41 Connected to coordinator!
+2026/12/22 14:36:41 Starting worker server on :51093
+2026/12/22 14:36:41 Connected to coordinator!
+2026/12/22 14:36:41 Starting worker server on :51094
+2026/12/22 14:36:41 Starting worker server on :51095
+2026/12/22 14:36:41 Connected to coordinator!
+2026/12/22 14:36:41 Starting worker server on :51096
+2026/12/22 14:36:41 Connected to coordinator!
+2026/12/22 14:36:41 Connected to coordinator!
+2026/12/22 14:36:41 Starting worker server on :51099
+2026/12/22 14:36:41 Starting worker server on :51100
+2026/12/22 14:36:45 Worker pool size after eviction check: 2
+2026/12/22 14:36:45 Scan cycle start: worker_count=2
+2026/12/22 14:36:45 Scan: claimed 1 task(s) for dispatch
+2026/12/22 14:36:45 Received task e48ce368-0f2b-49d2-b00e-cfb6fbbcac01 (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=e48ce368-0f2b-49d2-b00e-cfb6fbbcac01 latency=1.478916ms
+2026/12/22 14:36:45 Scan cycle done: claimed=1 dispatched=1 failed=0 duration=9.368083ms
+2026/12/22 14:36:45 STARTED task=e48ce368-0f2b-49d2-b00e-cfb6fbbcac01 worker=181955646 attempt=073d9cdc-2cb4-4df7-8a9b-55a3937cc31a
+2026/12/22 14:36:45 Claimed task=e48ce368-0f2b-49d2-b00e-cfb6fbbcac01 worker=181955646 attempt=073d9cdc-2cb4-4df7-8a9b-55a3937cc31a
+2026/12/22 14:36:45 Processing task=e48ce368-0f2b-49d2-b00e-cfb6fbbcac01 worker=181955646 attempt=073d9cdc-2cb4-4df7-8a9b-55a3937cc31a
+2026/12/22 14:36:45 Worker pool size after eviction check: 2
+2026/12/22 14:36:45 Scan cycle start: worker_count=2
+2026/12/22 14:36:45 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:36:45 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=11.5795ms
+2026/12/22 14:36:45 Worker pool size after eviction check: 2
+2026/12/22 14:36:45 Scan cycle start: worker_count=2
+2026/12/22 14:36:45 Worker pool size after eviction check: 4
+2026/12/22 14:36:45 Scan cycle start: worker_count=4
+2026/12/22 14:36:45 Scan: claimed 1 task(s) for dispatch
+2026/12/22 14:36:45 Worker pool size after eviction check: 2
+2026/12/22 14:36:45 Scan cycle start: worker_count=2
+2026/12/22 14:36:45 Received task a5589e90-b0dc-414d-8480-8b953952b832 (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=a5589e90-b0dc-414d-8480-8b953952b832 latency=1.289667ms
+2026/12/22 14:36:45 Scan cycle done: claimed=1 dispatched=1 failed=0 duration=7.733625ms
+2026/12/22 14:36:45 Scan: claimed 40 task(s) for dispatch
+2026/12/22 14:36:45 Received task 09797055-895f-435a-83f6-40277c527824 (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=09797055-895f-435a-83f6-40277c527824 latency=804.292µs
+2026/12/22 14:36:45 STARTED task=a5589e90-b0dc-414d-8480-8b953952b832 worker=2599295297 attempt=44001fc0-a2ef-4bf5-af34-de4f3c94cec2
+2026/12/22 14:36:45 Claimed task=a5589e90-b0dc-414d-8480-8b953952b832 worker=2599295297 attempt=44001fc0-a2ef-4bf5-af34-de4f3c94cec2
+2026/12/22 14:36:45 Processing task=a5589e90-b0dc-414d-8480-8b953952b832 worker=2599295297 attempt=44001fc0-a2ef-4bf5-af34-de4f3c94cec2
+2026/12/22 14:36:45 Received task a17a1070-189d-475e-a05a-708052d5db3f (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:36:45 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=3.554458ms
+2026/12/22 14:36:45 Scan: dispatched task=a17a1070-189d-475e-a05a-708052d5db3f latency=1.211125ms
+2026/12/22 14:36:45 STARTED task=09797055-895f-435a-83f6-40277c527824 worker=2704402376 attempt=a8a374dd-1c27-4ccd-bead-ac3b61f950c9
+2026/12/22 14:36:45 Received task bb8db2fc-8ba3-4806-9803-48a4e74919af (queue_depth=0/100)
+2026/12/22 14:36:45 Claimed task=09797055-895f-435a-83f6-40277c527824 worker=2704402376 attempt=a8a374dd-1c27-4ccd-bead-ac3b61f950c9
+2026/12/22 14:36:45 Processing task=09797055-895f-435a-83f6-40277c527824 worker=2704402376 attempt=a8a374dd-1c27-4ccd-bead-ac3b61f950c9
+2026/12/22 14:36:45 Scan: dispatched task=bb8db2fc-8ba3-4806-9803-48a4e74919af latency=1.315167ms
+2026/12/22 14:36:45 Received task b520a864-196e-4811-bcd2-fef70cb25c22 (queue_depth=0/100)
+2026/12/22 14:36:45 STARTED task=bb8db2fc-8ba3-4806-9803-48a4e74919af worker=1590693356 attempt=f4d3e31a-9c9a-4f1d-a9bd-a31fa9deeec0
+2026/12/22 14:36:45 Scan: dispatched task=b520a864-196e-4811-bcd2-fef70cb25c22 latency=1.127833ms
+2026/12/22 14:36:45 Claimed task=bb8db2fc-8ba3-4806-9803-48a4e74919af worker=1590693356 attempt=f4d3e31a-9c9a-4f1d-a9bd-a31fa9deeec0
+2026/12/22 14:36:45 Processing task=bb8db2fc-8ba3-4806-9803-48a4e74919af worker=1590693356 attempt=f4d3e31a-9c9a-4f1d-a9bd-a31fa9deeec0
+2026/12/22 14:36:45 Received task ee685ade-0fdc-4727-86cc-5ef61d0949f4 (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=ee685ade-0fdc-4727-86cc-5ef61d0949f4 latency=515.25µs
+2026/12/22 14:36:45 STARTED task=b520a864-196e-4811-bcd2-fef70cb25c22 worker=2573374464 attempt=d217307a-8829-43f8-8be8-1f73a919350a
+2026/12/22 14:36:45 Received task b5a4c791-a09f-4c9d-993a-df8b16c02fb5 (queue_depth=0/100)
+2026/12/22 14:36:45 Claimed task=b520a864-196e-4811-bcd2-fef70cb25c22 worker=2573374464 attempt=d217307a-8829-43f8-8be8-1f73a919350a
+2026/12/22 14:36:45 Processing task=b520a864-196e-4811-bcd2-fef70cb25c22 worker=2573374464 attempt=d217307a-8829-43f8-8be8-1f73a919350a
+2026/12/22 14:36:45 Scan: dispatched task=b5a4c791-a09f-4c9d-993a-df8b16c02fb5 latency=772.667µs
+2026/12/22 14:36:45 Received task 4696e56e-08c2-4c80-9fcc-18b61a86dba8 (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=4696e56e-08c2-4c80-9fcc-18b61a86dba8 latency=1.565333ms
+2026/12/22 14:36:45 STARTED task=b5a4c791-a09f-4c9d-993a-df8b16c02fb5 worker=2363053106 attempt=d398c041-fcfa-444f-9125-43502d2c3573
+2026/12/22 14:36:45 Claimed task=b5a4c791-a09f-4c9d-993a-df8b16c02fb5 worker=2363053106 attempt=d398c041-fcfa-444f-9125-43502d2c3573
+2026/12/22 14:36:45 Processing task=b5a4c791-a09f-4c9d-993a-df8b16c02fb5 worker=2363053106 attempt=d398c041-fcfa-444f-9125-43502d2c3573
+2026/12/22 14:36:45 Received task 8d2ea09b-934c-47e8-9c94-c92bef1848da (queue_depth=0/100)
+2026/12/22 14:36:45 STARTED task=4696e56e-08c2-4c80-9fcc-18b61a86dba8 worker=1590693356 attempt=c57b8a5c-d371-4a2c-a898-44fe62d0516b
+2026/12/22 14:36:45 Scan: dispatched task=8d2ea09b-934c-47e8-9c94-c92bef1848da latency=3.031917ms
+2026/12/22 14:36:45 Claimed task=4696e56e-08c2-4c80-9fcc-18b61a86dba8 worker=1590693356 attempt=c57b8a5c-d371-4a2c-a898-44fe62d0516b
+2026/12/22 14:36:45 Processing task=4696e56e-08c2-4c80-9fcc-18b61a86dba8 worker=1590693356 attempt=c57b8a5c-d371-4a2c-a898-44fe62d0516b
+2026/12/22 14:36:45 Received task daa387e1-8244-4c8a-a9c6-d5639cdf7306 (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=daa387e1-8244-4c8a-a9c6-d5639cdf7306 latency=764.792µs
+2026/12/22 14:36:45 STARTED task=8d2ea09b-934c-47e8-9c94-c92bef1848da worker=2573374464 attempt=5fe9c33b-b331-4528-bebe-7c8e1c44932f
+2026/12/22 14:36:45 Claimed task=8d2ea09b-934c-47e8-9c94-c92bef1848da worker=2573374464 attempt=5fe9c33b-b331-4528-bebe-7c8e1c44932f
+2026/12/22 14:36:45 Processing task=8d2ea09b-934c-47e8-9c94-c92bef1848da worker=2573374464 attempt=5fe9c33b-b331-4528-bebe-7c8e1c44932f
+2026/12/22 14:36:45 Received task 8c7b50cd-4797-4e58-8938-191e2513147e (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=8c7b50cd-4797-4e58-8938-191e2513147e latency=977.083µs
+2026/12/22 14:36:45 Received task 139ec3a4-bfa5-4b40-8099-1a3e93ad698f (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=139ec3a4-bfa5-4b40-8099-1a3e93ad698f latency=699.958µs
+2026/12/22 14:36:45 STARTED task=8c7b50cd-4797-4e58-8938-191e2513147e worker=2363053106 attempt=4216b0d1-920a-450b-9d92-2e7e0f471231
+2026/12/22 14:36:45 Claimed task=8c7b50cd-4797-4e58-8938-191e2513147e worker=2363053106 attempt=4216b0d1-920a-450b-9d92-2e7e0f471231
+2026/12/22 14:36:45 Processing task=8c7b50cd-4797-4e58-8938-191e2513147e worker=2363053106 attempt=4216b0d1-920a-450b-9d92-2e7e0f471231
+2026/12/22 14:36:45 Received task b7ef6979-e8d7-4dda-b9da-218adbeed44f (queue_depth=0/100)
+2026/12/22 14:36:45 STARTED task=139ec3a4-bfa5-4b40-8099-1a3e93ad698f worker=1590693356 attempt=bee2f46e-2401-48d2-ac93-a39c5d4aeabb
+2026/12/22 14:36:45 Scan: dispatched task=b7ef6979-e8d7-4dda-b9da-218adbeed44f latency=1.28775ms
+2026/12/22 14:36:45 Claimed task=139ec3a4-bfa5-4b40-8099-1a3e93ad698f worker=1590693356 attempt=bee2f46e-2401-48d2-ac93-a39c5d4aeabb
+2026/12/22 14:36:45 Processing task=139ec3a4-bfa5-4b40-8099-1a3e93ad698f worker=1590693356 attempt=bee2f46e-2401-48d2-ac93-a39c5d4aeabb
+2026/12/22 14:36:45 Received task f2b3889c-8312-4a6e-8b35-f668c54ad284 (queue_depth=0/100)
+2026/12/22 14:36:45 STARTED task=b7ef6979-e8d7-4dda-b9da-218adbeed44f worker=2573374464 attempt=448e5e33-21fd-4a8f-85d8-ba620ca85676
+2026/12/22 14:36:45 Scan: dispatched task=f2b3889c-8312-4a6e-8b35-f668c54ad284 latency=2.224667ms
+2026/12/22 14:36:45 Claimed task=b7ef6979-e8d7-4dda-b9da-218adbeed44f worker=2573374464 attempt=448e5e33-21fd-4a8f-85d8-ba620ca85676
+2026/12/22 14:36:45 Processing task=b7ef6979-e8d7-4dda-b9da-218adbeed44f worker=2573374464 attempt=448e5e33-21fd-4a8f-85d8-ba620ca85676
+2026/12/22 14:36:45 Received task a14b2f42-d523-4174-bff3-e0816e04f66a (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=a14b2f42-d523-4174-bff3-e0816e04f66a latency=721.25µs
+2026/12/22 14:36:45 Received task 7c27b545-2f03-4b5d-9dd6-7ecf5d39ff28 (queue_depth=0/100)
+2026/12/22 14:36:45 STARTED task=f2b3889c-8312-4a6e-8b35-f668c54ad284 worker=2704402376 attempt=60ce661a-5b25-45f0-8e1d-d0222ecfbff0
+2026/12/22 14:36:45 Scan: dispatched task=7c27b545-2f03-4b5d-9dd6-7ecf5d39ff28 latency=629.958µs
+2026/12/22 14:36:45 Claimed task=f2b3889c-8312-4a6e-8b35-f668c54ad284 worker=2704402376 attempt=60ce661a-5b25-45f0-8e1d-d0222ecfbff0
+2026/12/22 14:36:45 Processing task=f2b3889c-8312-4a6e-8b35-f668c54ad284 worker=2704402376 attempt=60ce661a-5b25-45f0-8e1d-d0222ecfbff0
+2026/12/22 14:36:45 Received task e5b697bc-b242-484f-871e-be01b38dc6e4 (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=e5b697bc-b242-484f-871e-be01b38dc6e4 latency=561.417µs
+2026/12/22 14:36:45 Received task 8f70c71c-6435-40fb-8948-c5dbd9808f5b (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=8f70c71c-6435-40fb-8948-c5dbd9808f5b latency=597.041µs
+2026/12/22 14:36:45 Received task ae1f6bd9-24f7-4200-ad47-aa617a77b87b (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=ae1f6bd9-24f7-4200-ad47-aa617a77b87b latency=557.459µs
+2026/12/22 14:36:45 Received task b44b4ca4-a841-4d41-8beb-e5f0c014a7e8 (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=b44b4ca4-a841-4d41-8beb-e5f0c014a7e8 latency=552.875µs
+2026/12/22 14:36:45 Received task ec1475a1-6ac7-4956-ae7b-a79f235368b7 (queue_depth=0/100)
+2026/12/22 14:36:45 STARTED task=7c27b545-2f03-4b5d-9dd6-7ecf5d39ff28 worker=1590693356 attempt=db89afb4-010e-4ee9-a610-95d000201af0
+2026/12/22 14:36:45 Scan: dispatched task=ec1475a1-6ac7-4956-ae7b-a79f235368b7 latency=903.041µs
+2026/12/22 14:36:45 Claimed task=7c27b545-2f03-4b5d-9dd6-7ecf5d39ff28 worker=1590693356 attempt=db89afb4-010e-4ee9-a610-95d000201af0
+2026/12/22 14:36:45 Processing task=7c27b545-2f03-4b5d-9dd6-7ecf5d39ff28 worker=1590693356 attempt=db89afb4-010e-4ee9-a610-95d000201af0
+2026/12/22 14:36:45 Received task 7502d275-1db9-4535-8409-79b3cbe32159 (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=7502d275-1db9-4535-8409-79b3cbe32159 latency=633.25µs
+2026/12/22 14:36:45 Received task b95e4f69-b489-4a4a-a971-254755cfb226 (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=b95e4f69-b489-4a4a-a971-254755cfb226 latency=851.792µs
+2026/12/22 14:36:45 STARTED task=b44b4ca4-a841-4d41-8beb-e5f0c014a7e8 worker=1590693356 attempt=9f560369-fe88-48ba-b6b6-6609b4695260
+2026/12/22 14:36:45 Received task a42f4b93-7337-4155-8930-e42abffe8a9f (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=a42f4b93-7337-4155-8930-e42abffe8a9f latency=327.459µs
+2026/12/22 14:36:45 Claimed task=b44b4ca4-a841-4d41-8beb-e5f0c014a7e8 worker=1590693356 attempt=9f560369-fe88-48ba-b6b6-6609b4695260
+2026/12/22 14:36:45 Processing task=b44b4ca4-a841-4d41-8beb-e5f0c014a7e8 worker=1590693356 attempt=9f560369-fe88-48ba-b6b6-6609b4695260
+2026/12/22 14:36:45 Received task c52bf6eb-87d9-4506-b453-a3730dbf7fba (queue_depth=0/100)
+2026/12/22 14:36:45 Scan: dispatched task=c52bf6eb-87d9-4506-b453-a3730dbf7fba latency=680.792µs
+2026/12/22 14:36:45 Received task a1af4021-d03e-460e-b36b-bfcc5eded54e (queue_depth=1/100)
+2026/12/22 14:36:45 Scan: dispatched task=a1af4021-d03e-460e-b36b-bfcc5eded54e latency=868µs
+2026/12/22 14:36:45 Received task e75d15b1-b80c-49b2-8018-68a87b0f96b7 (queue_depth=1/100)
+2026/12/22 14:36:45 STARTED task=ec1475a1-6ac7-4956-ae7b-a79f235368b7 worker=2573374464 attempt=02d7d26e-29c7-473d-9121-777fb739b01d
+2026/12/22 14:36:45 Scan: dispatched task=e75d15b1-b80c-49b2-8018-68a87b0f96b7 latency=431.875µs
+2026/12/22 14:36:45 Claimed task=ec1475a1-6ac7-4956-ae7b-a79f235368b7 worker=2573374464 attempt=02d7d26e-29c7-473d-9121-777fb739b01d
+2026/12/22 14:36:45 Processing task=ec1475a1-6ac7-4956-ae7b-a79f235368b7 worker=2573374464 attempt=02d7d26e-29c7-473d-9121-777fb739b01d
+2026/12/22 14:36:45 Received task 476fd040-4ee4-4606-831b-c0942d79f87b (queue_depth=1/100)
+2026/12/22 14:36:45 Scan: dispatched task=476fd040-4ee4-4606-831b-c0942d79f87b latency=1.574542ms
+2026/12/22 14:36:45 Received task 9db1203a-0757-4238-aa04-76d2a10b06e6 (queue_depth=1/100)
+2026/12/22 14:36:45 Scan: dispatched task=9db1203a-0757-4238-aa04-76d2a10b06e6 latency=535.5µs
+2026/12/22 14:36:45 Received task 94b4b1e7-2d68-4bf9-8428-0e1954d9d7b3 (queue_depth=2/100)
+2026/12/22 14:36:45 Scan: dispatched task=94b4b1e7-2d68-4bf9-8428-0e1954d9d7b3 latency=544.667µs
+2026/12/22 14:36:45 Received task 82c13dde-667a-4f61-b7c8-f9200b030929 (queue_depth=2/100)
+2026/12/22 14:36:45 Scan: dispatched task=82c13dde-667a-4f61-b7c8-f9200b030929 latency=2.242417ms
+2026/12/22 14:36:45 Received task be65ab5f-81be-4777-a244-f2cfdb4c5b0f (queue_depth=2/100)
+2026/12/22 14:36:45 Scan: dispatched task=be65ab5f-81be-4777-a244-f2cfdb4c5b0f latency=546.125µs
+2026/12/22 14:36:45 Received task 1b9c9249-dff7-4104-b9e8-ad792d76840e (queue_depth=2/100)
+2026/12/22 14:36:45 Scan: dispatched task=1b9c9249-dff7-4104-b9e8-ad792d76840e latency=425.125µs
+2026/12/22 14:36:45 Received task 9c4710ab-2167-4473-a7c2-5d7747d74955 (queue_depth=3/100)
+2026/12/22 14:36:45 Scan: dispatched task=9c4710ab-2167-4473-a7c2-5d7747d74955 latency=403.458µs
+2026/12/22 14:36:45 Received task 45a624c6-2f67-4bfb-b769-e80c13e49a5b (queue_depth=3/100)
+2026/12/22 14:36:45 Scan: dispatched task=45a624c6-2f67-4bfb-b769-e80c13e49a5b latency=1.708583ms
+2026/12/22 14:36:45 STARTED task=ee685ade-0fdc-4727-86cc-5ef61d0949f4 worker=2704402376 attempt=c8083f47-5d51-43bb-bbc2-ea6b4a8f21d1
+2026/12/22 14:36:45 Received task 3920d0ab-95af-4fdc-9add-f10359eb7657 (queue_depth=3/100)
+2026/12/22 14:36:45 Scan: dispatched task=3920d0ab-95af-4fdc-9add-f10359eb7657 latency=1.105916ms
+2026/12/22 14:36:45 Claimed task=ee685ade-0fdc-4727-86cc-5ef61d0949f4 worker=2704402376 attempt=c8083f47-5d51-43bb-bbc2-ea6b4a8f21d1
+2026/12/22 14:36:45 Processing task=ee685ade-0fdc-4727-86cc-5ef61d0949f4 worker=2704402376 attempt=c8083f47-5d51-43bb-bbc2-ea6b4a8f21d1
+2026/12/22 14:36:45 Received task 585b7e63-e157-4c92-a498-4b2139adaeb3 (queue_depth=3/100)
+2026/12/22 14:36:45 Scan: dispatched task=585b7e63-e157-4c92-a498-4b2139adaeb3 latency=602.459µs
+2026/12/22 14:36:45 Received task b1f5a4f4-9ee1-45c4-af05-d93eb7424339 (queue_depth=4/100)
+2026/12/22 14:36:45 Scan: dispatched task=b1f5a4f4-9ee1-45c4-af05-d93eb7424339 latency=395.709µs
+2026/12/22 14:36:45 Received task e3c58d45-7f74-4510-928a-f2384fbe5485 (queue_depth=4/100)
+2026/12/22 14:36:45 Scan: dispatched task=e3c58d45-7f74-4510-928a-f2384fbe5485 latency=371.208µs
+2026/12/22 14:36:45 Received task ec9b2f62-94d9-40df-9d4a-48f8a41642bc (queue_depth=4/100)
+2026/12/22 14:36:45 STARTED task=a17a1070-189d-475e-a05a-708052d5db3f worker=2363053106 attempt=259235f0-8b09-4dc1-8d26-3fcd0ee983a9
+2026/12/22 14:36:45 STARTED task=daa387e1-8244-4c8a-a9c6-d5639cdf7306 worker=2704402376 attempt=4161cad3-c888-47a7-b1ab-ee12fdc51630
+2026/12/22 14:36:45 Scan: dispatched task=ec9b2f62-94d9-40df-9d4a-48f8a41642bc latency=542.708µs
+2026/12/22 14:36:45 Claimed task=a17a1070-189d-475e-a05a-708052d5db3f worker=2363053106 attempt=259235f0-8b09-4dc1-8d26-3fcd0ee983a9
+2026/12/22 14:36:45 Processing task=a17a1070-189d-475e-a05a-708052d5db3f worker=2363053106 attempt=259235f0-8b09-4dc1-8d26-3fcd0ee983a9
+2026/12/22 14:36:45 Claimed task=daa387e1-8244-4c8a-a9c6-d5639cdf7306 worker=2704402376 attempt=4161cad3-c888-47a7-b1ab-ee12fdc51630
+2026/12/22 14:36:45 Processing task=daa387e1-8244-4c8a-a9c6-d5639cdf7306 worker=2704402376 attempt=4161cad3-c888-47a7-b1ab-ee12fdc51630
+2026/12/22 14:36:45 Received task 04e0ee1f-8df0-4aaf-bf95-5bf081c05642 (queue_depth=4/100)
+2026/12/22 14:36:45 Scan: dispatched task=04e0ee1f-8df0-4aaf-bf95-5bf081c05642 latency=402.5µs
+2026/12/22 14:36:45 Scan cycle done: claimed=40 dispatched=40 failed=0 duration=42.085ms
+2026/12/22 14:36:45 STARTED task=a14b2f42-d523-4174-bff3-e0816e04f66a worker=2363053106 attempt=85624147-c857-4c94-bf93-49357ca3b37e
+2026/12/22 14:36:45 Claimed task=a14b2f42-d523-4174-bff3-e0816e04f66a worker=2363053106 attempt=85624147-c857-4c94-bf93-49357ca3b37e
+2026/12/22 14:36:45 Processing task=a14b2f42-d523-4174-bff3-e0816e04f66a worker=2363053106 attempt=85624147-c857-4c94-bf93-49357ca3b37e
+2026/12/22 14:36:45 STARTED task=e5b697bc-b242-484f-871e-be01b38dc6e4 worker=2573374464 attempt=cf3cd65d-9193-4db1-a5a8-2bfae63c929d
+2026/12/22 14:36:45 Claimed task=e5b697bc-b242-484f-871e-be01b38dc6e4 worker=2573374464 attempt=cf3cd65d-9193-4db1-a5a8-2bfae63c929d
+2026/12/22 14:36:45 Processing task=e5b697bc-b242-484f-871e-be01b38dc6e4 worker=2573374464 attempt=cf3cd65d-9193-4db1-a5a8-2bfae63c929d
+2026/12/22 14:36:45 STARTED task=8f70c71c-6435-40fb-8948-c5dbd9808f5b worker=2704402376 attempt=272d2345-332b-4267-bcf2-5273507866bd
+2026/12/22 14:36:45 Claimed task=8f70c71c-6435-40fb-8948-c5dbd9808f5b worker=2704402376 attempt=272d2345-332b-4267-bcf2-5273507866bd
+2026/12/22 14:36:45 Processing task=8f70c71c-6435-40fb-8948-c5dbd9808f5b worker=2704402376 attempt=272d2345-332b-4267-bcf2-5273507866bd
+2026/12/22 14:36:45 STARTED task=ae1f6bd9-24f7-4200-ad47-aa617a77b87b worker=2363053106 attempt=e46a2a50-c722-4586-9d77-5f044c0efb88
+2026/12/22 14:36:45 Claimed task=ae1f6bd9-24f7-4200-ad47-aa617a77b87b worker=2363053106 attempt=e46a2a50-c722-4586-9d77-5f044c0efb88
+2026/12/22 14:36:45 Processing task=ae1f6bd9-24f7-4200-ad47-aa617a77b87b worker=2363053106 attempt=e46a2a50-c722-4586-9d77-5f044c0efb88
+2026/12/22 14:36:46 Worker pool size after eviction check: 0
+2026/12/22 14:36:46 Worker pool size after eviction check: 0
+2026/12/22 14:36:46 Worker pool size after eviction check: 0
+2026/12/22 14:36:46 Task 09797055-895f-435a-83f6-40277c527824 cancelled: context canceled
+2026/12/22 14:36:46 Task 09797055-895f-435a-83f6-40277c527824 abandoned by worker=2704402376 attempt=a8a374dd-1c27-4ccd-bead-ac3b61f950c9; its lease will expire and it will be retried
+2026/12/22 14:36:46 Task f2b3889c-8312-4a6e-8b35-f668c54ad284 cancelled: context canceled
+2026/12/22 14:36:46 Task 8f70c71c-6435-40fb-8948-c5dbd9808f5b cancelled: context canceled
+2026/12/22 14:36:46 Task f2b3889c-8312-4a6e-8b35-f668c54ad284 abandoned by worker=2704402376 attempt=60ce661a-5b25-45f0-8e1d-d0222ecfbff0; its lease will expire and it will be retried
+2026/12/22 14:36:46 Task ee685ade-0fdc-4727-86cc-5ef61d0949f4 cancelled: context canceled
+2026/12/22 14:36:46 Task daa387e1-8244-4c8a-a9c6-d5639cdf7306 cancelled: context canceled
+2026/12/22 14:36:46 Task daa387e1-8244-4c8a-a9c6-d5639cdf7306 abandoned by worker=2704402376 attempt=4161cad3-c888-47a7-b1ab-ee12fdc51630; its lease will expire and it will be retried
+2026/12/22 14:36:46 Task ee685ade-0fdc-4727-86cc-5ef61d0949f4 abandoned by worker=2704402376 attempt=c8083f47-5d51-43bb-bbc2-ea6b4a8f21d1; its lease will expire and it will be retried
+2026/12/22 14:36:46 Task 8f70c71c-6435-40fb-8948-c5dbd9808f5b abandoned by worker=2704402376 attempt=272d2345-332b-4267-bcf2-5273507866bd; its lease will expire and it will be retried
+2026/12/22 14:36:46 Worker server stopped
+=== NAME  TestThroughputDuringWorkerChurn
+    resume_evidence_test.go:120: stopped worker[0] while it was running tasks
+2026/12/22 14:36:46 Registering worker: 2362805162
+2026/12/22 14:36:46 Registered worker 2362805162 (total workers: 1)
+2026/12/22 14:36:46 Registering worker: 4096342952
+2026/12/22 14:36:46 Registered worker 4096342952 (total workers: 2)
+2026/12/22 14:36:46 Registering worker: 1474337967
+2026/12/22 14:36:46 Registered worker 1474337967 (total workers: 3)
+2026/12/22 14:36:46 Registering worker: 1889067065
+2026/12/22 14:36:46 Registered worker 1889067065 (total workers: 4)
+2026/12/22 14:36:46 Registering worker: 463861336
+2026/12/22 14:36:46 Registered worker 463861336 (total workers: 1)
+2026/12/22 14:36:46 Registering worker: 2636880476
+2026/12/22 14:36:46 Registered worker 2636880476 (total workers: 2)
+2026/12/22 14:36:46 Registering worker: 3688802180
+2026/12/22 14:36:46 Registered worker 3688802180 (total workers: 3)
+2026/12/22 14:36:46 Registering worker: 894295703
+2026/12/22 14:36:46 Registered worker 894295703 (total workers: 4)
+2026/12/22 14:36:46 Schedule: task_id=70b3d18c-d81a-4959-aa41-5d3159813ef6 command="load-0" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Schedule: task_id=6247a97d-23e7-4dcd-8e52-254499cff252 command="load-1" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Schedule: task_id=be46aa37-6c9f-403c-b4e2-63e8ed1bb0cd command="load-2" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Schedule: task_id=1c27dc88-380f-4523-8d9a-19029d7b1d28 command="load-3" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Schedule: task_id=3a059d96-5a8a-4916-ac89-c6bad6defe93 command="load-4" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Received task a6872a84-392f-4aaa-9b37-20530cd9c3ee (queue_depth=0/100)
+2026/12/22 14:36:46 Received task 576dd68c-bd22-425b-ba29-8389a9e45f1b (queue_depth=0/100)
+2026/12/22 14:36:46 Schedule: task_id=c04abcb6-2059-403f-aa46-d1f433e2aab5 command="load-5" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Received task 51676426-2bbb-4568-a32f-477e096ebecb (queue_depth=0/100)
+2026/12/22 14:36:46 Received task b674026c-4310-4bf2-9f98-3fecd9b95155 (queue_depth=0/100)
+2026/12/22 14:36:46 Schedule: task_id=e11926aa-9ac0-45ea-92e0-18af8bcd88b5 command="load-6" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Received task 0d37b498-12f8-46ac-9fa1-53c93edf6573 (queue_depth=0/100)
+2026/12/22 14:36:46 Received task d1ae2081-a701-4f7c-9602-f5c48c2a4f2f (queue_depth=0/100)
+2026/12/22 14:36:46 STARTED rejected for task a6872a84-392f-4aaa-9b37-20530cd9c3ee (already claimed by a live attempt)
+2026/12/22 14:36:46 Task a6872a84-392f-4aaa-9b37-20530cd9c3ee claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:46 Schedule: task_id=5d624048-1a88-41eb-833f-878884ed6c09 command="load-7" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 STARTED rejected for task d1ae2081-a701-4f7c-9602-f5c48c2a4f2f (already claimed by a live attempt)
+2026/12/22 14:36:46 Received task 48dd236c-10cd-44e1-8d52-e5ab0717fccc (queue_depth=0/100)
+2026/12/22 14:36:46 STARTED rejected for task 48dd236c-10cd-44e1-8d52-e5ab0717fccc (already claimed by a live attempt)
+2026/12/22 14:36:46 Task 48dd236c-10cd-44e1-8d52-e5ab0717fccc claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:46 Registering worker: 965982610
+2026/12/22 14:36:46 Registered worker 965982610 (total workers: 1)
+2026/12/22 14:36:46 Registering worker: 2521956990
+2026/12/22 14:36:46 Registered worker 2521956990 (total workers: 2)
+2026/12/22 14:36:46 Schedule: task_id=b9cd8b40-e186-47bc-a1d3-6a5359047697 command="load-8" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Schedule: task_id=bcc87caa-c054-4d2c-bf54-7652de1d18fa command="load-9" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Task d1ae2081-a701-4f7c-9602-f5c48c2a4f2f claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:46 Schedule: task_id=d7ee2f8d-2eb8-4803-a9b7-be540072ce5e command="load-10" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Received task df34578f-59d6-4857-abcb-c77b371d1aed (queue_depth=0/100)
+2026/12/22 14:36:46 STARTED rejected for task df34578f-59d6-4857-abcb-c77b371d1aed (already claimed by a live attempt)
+2026/12/22 14:36:46 Schedule: task_id=ba14de3f-5bca-4646-9eee-6ec078614197 command="load-11" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Task df34578f-59d6-4857-abcb-c77b371d1aed claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:46 Schedule: task_id=c50f4c16-ac45-4478-a3b3-e8097d3e4e9b command="load-12" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 STARTED rejected for task 51676426-2bbb-4568-a32f-477e096ebecb (already claimed by a live attempt)
+2026/12/22 14:36:46 Task 51676426-2bbb-4568-a32f-477e096ebecb claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:46 Schedule: task_id=fbfdcf65-f288-4b5d-9e18-5b4999d92ce8 command="load-13" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 STARTED rejected for task 576dd68c-bd22-425b-ba29-8389a9e45f1b (already claimed by a live attempt)
+2026/12/22 14:36:46 STARTED rejected for task b674026c-4310-4bf2-9f98-3fecd9b95155 (already claimed by a live attempt)
+2026/12/22 14:36:46 Task b674026c-4310-4bf2-9f98-3fecd9b95155 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:46 Task 576dd68c-bd22-425b-ba29-8389a9e45f1b claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:46 Schedule: task_id=f6c8197b-06ca-4148-9117-4335ac2ca0c9 command="load-14" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Schedule: task_id=ca62fc8c-b512-4701-93bc-921c4c3cb28e command="load-15" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Schedule: task_id=bdfc3fcb-fcfc-4898-a9ec-2a3457b7c8f3 command="load-16" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Schedule: task_id=00095101-8613-4f93-bf34-f3eb49ccbcd3 command="load-17" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 STARTED rejected for task 0d37b498-12f8-46ac-9fa1-53c93edf6573 (already claimed by a live attempt)
+2026/12/22 14:36:46 Task 0d37b498-12f8-46ac-9fa1-53c93edf6573 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:46 Schedule: task_id=0ff02fae-4fba-47a6-a7ef-bdf664158db7 command="load-18" scheduled_at=2020-01-01T00:00:00Z
+2026/12/22 14:36:46 Schedule: task_id=b4a6257d-baa0-46cc-b42e-58e1db58739b command="load-19" scheduled_at=2020-01-01T00:00:00Z
+=== NAME  TestLoadScheduleAndComplete
+    benchmark_test.go:71: Scheduled 20 tasks
+2026/12/22 14:36:46 Worker server stopped
+2026/12/22 14:36:47 Worker server stopped
+2026/12/22 14:36:47 Worker server stopped
+2026/12/22 14:36:47 Worker server stopped
+2026/12/22 14:36:47 Worker server stopped
+2026/12/22 14:36:47 Shutting down reaper.
+2026/12/22 14:36:47 Shutting down database scanner.
+2026/12/22 14:36:47 Scheduler server and database pool stopped
+--- PASS: TestTaskLoadBalancingOverWorkers (6.28s)
+2026/12/22 14:36:50 Worker pool size after eviction check: 2
+2026/12/22 14:36:50 Completed task=e48ce368-0f2b-49d2-b00e-cfb6fbbcac01 duration=5.000315958s
+2026/12/22 14:36:50 COMPLETE task=e48ce368-0f2b-49d2-b00e-cfb6fbbcac01 worker=181955646 attempt=073d9cdc-2cb4-4df7-8a9b-55a3937cc31a
+2026/12/22 14:36:50 Worker pool size after eviction check: 2
+2026/12/22 14:36:50 Worker pool size after eviction check: 2
+2026/12/22 14:36:50 Worker pool size after eviction check: 4
+2026/12/22 14:36:50 Worker pool size after eviction check: 2
+2026/12/22 14:36:50 Completed task=a5589e90-b0dc-414d-8480-8b953952b832 duration=5.000162583s
+2026/12/22 14:36:50 Completed task=bb8db2fc-8ba3-4806-9803-48a4e74919af duration=5.000192167s
+2026/12/22 14:36:50 Completed task=b520a864-196e-4811-bcd2-fef70cb25c22 duration=5.000202667s
+2026/12/22 14:36:50 COMPLETE task=a5589e90-b0dc-414d-8480-8b953952b832 worker=2599295297 attempt=44001fc0-a2ef-4bf5-af34-de4f3c94cec2
+2026/12/22 14:36:50 Completed task=b5a4c791-a09f-4c9d-993a-df8b16c02fb5 duration=5.000256625s
+2026/12/22 14:36:50 COMPLETE task=bb8db2fc-8ba3-4806-9803-48a4e74919af worker=1590693356 attempt=f4d3e31a-9c9a-4f1d-a9bd-a31fa9deeec0
+2026/12/22 14:36:50 Completed task=4696e56e-08c2-4c80-9fcc-18b61a86dba8 duration=5.000074916s
+2026/12/22 14:36:50 COMPLETE task=b520a864-196e-4811-bcd2-fef70cb25c22 worker=2573374464 attempt=d217307a-8829-43f8-8be8-1f73a919350a
+2026/12/22 14:36:50 Completed task=8d2ea09b-934c-47e8-9c94-c92bef1848da duration=5.000123791s
+2026/12/22 14:36:50 COMPLETE task=b5a4c791-a09f-4c9d-993a-df8b16c02fb5 worker=2363053106 attempt=d398c041-fcfa-444f-9125-43502d2c3573
+2026/12/22 14:36:50 Completed task=8c7b50cd-4797-4e58-8938-191e2513147e duration=5.000057334s
+2026/12/22 14:36:50 Completed task=139ec3a4-bfa5-4b40-8099-1a3e93ad698f duration=5.000082s
+2026/12/22 14:36:50 COMPLETE task=4696e56e-08c2-4c80-9fcc-18b61a86dba8 worker=1590693356 attempt=c57b8a5c-d371-4a2c-a898-44fe62d0516b
+2026/12/22 14:36:50 COMPLETE task=8d2ea09b-934c-47e8-9c94-c92bef1848da worker=2573374464 attempt=5fe9c33b-b331-4528-bebe-7c8e1c44932f
+2026/12/22 14:36:50 STARTED task=a42f4b93-7337-4155-8930-e42abffe8a9f worker=1590693356 attempt=08ac8637-ba89-4431-aa66-f0c787794558
+2026/12/22 14:36:50 Claimed task=a42f4b93-7337-4155-8930-e42abffe8a9f worker=1590693356 attempt=08ac8637-ba89-4431-aa66-f0c787794558
+2026/12/22 14:36:50 Processing task=a42f4b93-7337-4155-8930-e42abffe8a9f worker=1590693356 attempt=08ac8637-ba89-4431-aa66-f0c787794558
+2026/12/22 14:36:50 Completed task=b7ef6979-e8d7-4dda-b9da-218adbeed44f duration=5.000085042s
+2026/12/22 14:36:50 STARTED task=c52bf6eb-87d9-4506-b453-a3730dbf7fba worker=2573374464 attempt=47ebd5bc-6ea4-428f-a6fa-55757c0107d1
+2026/12/22 14:36:50 Claimed task=c52bf6eb-87d9-4506-b453-a3730dbf7fba worker=2573374464 attempt=47ebd5bc-6ea4-428f-a6fa-55757c0107d1
+2026/12/22 14:36:50 Processing task=c52bf6eb-87d9-4506-b453-a3730dbf7fba worker=2573374464 attempt=47ebd5bc-6ea4-428f-a6fa-55757c0107d1
+2026/12/22 14:36:50 STARTED task=b95e4f69-b489-4a4a-a971-254755cfb226 worker=2363053106 attempt=e6625dff-1f56-4bd3-9214-092a29ff7798
+2026/12/22 14:36:50 Claimed task=b95e4f69-b489-4a4a-a971-254755cfb226 worker=2363053106 attempt=e6625dff-1f56-4bd3-9214-092a29ff7798
+2026/12/22 14:36:50 Processing task=b95e4f69-b489-4a4a-a971-254755cfb226 worker=2363053106 attempt=e6625dff-1f56-4bd3-9214-092a29ff7798
+2026/12/22 14:36:50 STARTED task=476fd040-4ee4-4606-831b-c0942d79f87b worker=1590693356 attempt=6ad8462d-6d87-4626-b6a0-635b8424e204
+2026/12/22 14:36:50 Claimed task=476fd040-4ee4-4606-831b-c0942d79f87b worker=1590693356 attempt=6ad8462d-6d87-4626-b6a0-635b8424e204
+2026/12/22 14:36:50 Processing task=476fd040-4ee4-4606-831b-c0942d79f87b worker=1590693356 attempt=6ad8462d-6d87-4626-b6a0-635b8424e204
+2026/12/22 14:36:50 COMPLETE task=8c7b50cd-4797-4e58-8938-191e2513147e worker=2363053106 attempt=4216b0d1-920a-450b-9d92-2e7e0f471231
+2026/12/22 14:36:50 STARTED task=9db1203a-0757-4238-aa04-76d2a10b06e6 worker=2573374464 attempt=97d93ca0-a897-4ae1-ba51-c903b9398f41
+2026/12/22 14:36:50 Claimed task=9db1203a-0757-4238-aa04-76d2a10b06e6 worker=2573374464 attempt=97d93ca0-a897-4ae1-ba51-c903b9398f41
+2026/12/22 14:36:50 Processing task=9db1203a-0757-4238-aa04-76d2a10b06e6 worker=2573374464 attempt=97d93ca0-a897-4ae1-ba51-c903b9398f41
+2026/12/22 14:36:50 COMPLETE task=b7ef6979-e8d7-4dda-b9da-218adbeed44f worker=2573374464 attempt=448e5e33-21fd-4a8f-85d8-ba620ca85676
+2026/12/22 14:36:50 COMPLETE task=139ec3a4-bfa5-4b40-8099-1a3e93ad698f worker=1590693356 attempt=bee2f46e-2401-48d2-ac93-a39c5d4aeabb
+2026/12/22 14:36:50 STARTED task=e75d15b1-b80c-49b2-8018-68a87b0f96b7 worker=2363053106 attempt=dc92bf51-d242-4626-8583-c1d32a1cbb3c
+2026/12/22 14:36:50 Claimed task=e75d15b1-b80c-49b2-8018-68a87b0f96b7 worker=2363053106 attempt=dc92bf51-d242-4626-8583-c1d32a1cbb3c
+2026/12/22 14:36:50 Processing task=e75d15b1-b80c-49b2-8018-68a87b0f96b7 worker=2363053106 attempt=dc92bf51-d242-4626-8583-c1d32a1cbb3c
+2026/12/22 14:36:50 Completed task=7c27b545-2f03-4b5d-9dd6-7ecf5d39ff28 duration=5.000091834s
+2026/12/22 14:36:50 STARTED task=1b9c9249-dff7-4104-b9e8-ad792d76840e worker=2573374464 attempt=dc47ed0a-e728-4992-9489-42b6b2f89f81
+2026/12/22 14:36:50 STARTED task=be65ab5f-81be-4777-a244-f2cfdb4c5b0f worker=1590693356 attempt=166a8692-e1fd-4a62-94de-0f33ba8b7673
+2026/12/22 14:36:50 Claimed task=1b9c9249-dff7-4104-b9e8-ad792d76840e worker=2573374464 attempt=dc47ed0a-e728-4992-9489-42b6b2f89f81
+2026/12/22 14:36:50 Processing task=1b9c9249-dff7-4104-b9e8-ad792d76840e worker=2573374464 attempt=dc47ed0a-e728-4992-9489-42b6b2f89f81
+2026/12/22 14:36:50 Claimed task=be65ab5f-81be-4777-a244-f2cfdb4c5b0f worker=1590693356 attempt=166a8692-e1fd-4a62-94de-0f33ba8b7673
+2026/12/22 14:36:50 Processing task=be65ab5f-81be-4777-a244-f2cfdb4c5b0f worker=1590693356 attempt=166a8692-e1fd-4a62-94de-0f33ba8b7673
+2026/12/22 14:36:50 COMPLETE task=7c27b545-2f03-4b5d-9dd6-7ecf5d39ff28 worker=1590693356 attempt=db89afb4-010e-4ee9-a610-95d000201af0
+2026/12/22 14:36:50 Completed task=b44b4ca4-a841-4d41-8beb-e5f0c014a7e8 duration=5.000173209s
+2026/12/22 14:36:50 STARTED task=3920d0ab-95af-4fdc-9add-f10359eb7657 worker=1590693356 attempt=c7513c3e-9bb0-421b-ab2c-24054eda2c81
+2026/12/22 14:36:50 Claimed task=3920d0ab-95af-4fdc-9add-f10359eb7657 worker=1590693356 attempt=c7513c3e-9bb0-421b-ab2c-24054eda2c81
+2026/12/22 14:36:50 Processing task=3920d0ab-95af-4fdc-9add-f10359eb7657 worker=1590693356 attempt=c7513c3e-9bb0-421b-ab2c-24054eda2c81
+2026/12/22 14:36:50 COMPLETE task=b44b4ca4-a841-4d41-8beb-e5f0c014a7e8 worker=1590693356 attempt=9f560369-fe88-48ba-b6b6-6609b4695260
+2026/12/22 14:36:50 Completed task=ec1475a1-6ac7-4956-ae7b-a79f235368b7 duration=5.000479042s
+2026/12/22 14:36:50 STARTED task=ec9b2f62-94d9-40df-9d4a-48f8a41642bc worker=1590693356 attempt=215fa4aa-1eb6-4f6b-ab98-4308bf48e8b4
+2026/12/22 14:36:50 Claimed task=ec9b2f62-94d9-40df-9d4a-48f8a41642bc worker=1590693356 attempt=215fa4aa-1eb6-4f6b-ab98-4308bf48e8b4
+2026/12/22 14:36:50 Processing task=ec9b2f62-94d9-40df-9d4a-48f8a41642bc worker=1590693356 attempt=215fa4aa-1eb6-4f6b-ab98-4308bf48e8b4
+2026/12/22 14:36:50 COMPLETE task=ec1475a1-6ac7-4956-ae7b-a79f235368b7 worker=2573374464 attempt=02d7d26e-29c7-473d-9121-777fb739b01d
+2026/12/22 14:36:50 STARTED task=585b7e63-e157-4c92-a498-4b2139adaeb3 worker=2573374464 attempt=032df2e3-6d54-4e72-a93a-f7992eb8b9fb
+2026/12/22 14:36:50 Claimed task=585b7e63-e157-4c92-a498-4b2139adaeb3 worker=2573374464 attempt=032df2e3-6d54-4e72-a93a-f7992eb8b9fb
+2026/12/22 14:36:50 Processing task=585b7e63-e157-4c92-a498-4b2139adaeb3 worker=2573374464 attempt=032df2e3-6d54-4e72-a93a-f7992eb8b9fb
+2026/12/22 14:36:50 Completed task=a17a1070-189d-475e-a05a-708052d5db3f duration=5.001004875s
+2026/12/22 14:36:50 COMPLETE task=a17a1070-189d-475e-a05a-708052d5db3f worker=2363053106 attempt=259235f0-8b09-4dc1-8d26-3fcd0ee983a9
+2026/12/22 14:36:50 STARTED task=82c13dde-667a-4f61-b7c8-f9200b030929 worker=2363053106 attempt=400f2edd-2e1a-4916-9dec-9e024a4a532f
+2026/12/22 14:36:50 Claimed task=82c13dde-667a-4f61-b7c8-f9200b030929 worker=2363053106 attempt=400f2edd-2e1a-4916-9dec-9e024a4a532f
+2026/12/22 14:36:50 Processing task=82c13dde-667a-4f61-b7c8-f9200b030929 worker=2363053106 attempt=400f2edd-2e1a-4916-9dec-9e024a4a532f
+2026/12/22 14:36:50 Completed task=a14b2f42-d523-4174-bff3-e0816e04f66a duration=5.000174375s
+2026/12/22 14:36:50 COMPLETE task=a14b2f42-d523-4174-bff3-e0816e04f66a worker=2363053106 attempt=85624147-c857-4c94-bf93-49357ca3b37e
+2026/12/22 14:36:50 Completed task=e5b697bc-b242-484f-871e-be01b38dc6e4 duration=5.000099833s
+2026/12/22 14:36:50 STARTED task=45a624c6-2f67-4bfb-b769-e80c13e49a5b worker=2363053106 attempt=aec426b9-dc28-4f81-8b4f-873dfb6cbb67
+2026/12/22 14:36:50 COMPLETE task=e5b697bc-b242-484f-871e-be01b38dc6e4 worker=2573374464 attempt=cf3cd65d-9193-4db1-a5a8-2bfae63c929d
+2026/12/22 14:36:50 Claimed task=45a624c6-2f67-4bfb-b769-e80c13e49a5b worker=2363053106 attempt=aec426b9-dc28-4f81-8b4f-873dfb6cbb67
+2026/12/22 14:36:50 Processing task=45a624c6-2f67-4bfb-b769-e80c13e49a5b worker=2363053106 attempt=aec426b9-dc28-4f81-8b4f-873dfb6cbb67
+2026/12/22 14:36:50 STARTED task=04e0ee1f-8df0-4aaf-bf95-5bf081c05642 worker=2573374464 attempt=d815ea3b-44f6-4005-80d9-3f0e66f866f9
+2026/12/22 14:36:50 Claimed task=04e0ee1f-8df0-4aaf-bf95-5bf081c05642 worker=2573374464 attempt=d815ea3b-44f6-4005-80d9-3f0e66f866f9
+2026/12/22 14:36:50 Processing task=04e0ee1f-8df0-4aaf-bf95-5bf081c05642 worker=2573374464 attempt=d815ea3b-44f6-4005-80d9-3f0e66f866f9
+2026/12/22 14:36:50 Completed task=ae1f6bd9-24f7-4200-ad47-aa617a77b87b duration=5.00011075s
+2026/12/22 14:36:50 COMPLETE task=ae1f6bd9-24f7-4200-ad47-aa617a77b87b worker=2363053106 attempt=e46a2a50-c722-4586-9d77-5f044c0efb88
+2026/12/22 14:36:50 STARTED task=e3c58d45-7f74-4510-928a-f2384fbe5485 worker=2363053106 attempt=8b26961f-ae83-4958-bc79-db27a732ad53
+2026/12/22 14:36:50 Claimed task=e3c58d45-7f74-4510-928a-f2384fbe5485 worker=2363053106 attempt=8b26961f-ae83-4958-bc79-db27a732ad53
+2026/12/22 14:36:50 Processing task=e3c58d45-7f74-4510-928a-f2384fbe5485 worker=2363053106 attempt=8b26961f-ae83-4958-bc79-db27a732ad53
+=== NAME  TestFullLifecycleStatePersisted
+    resume_evidence_test.go:333: DB lifecycle verified for task_id=e48ce368-0f2b-49d2-b00e-cfb6fbbcac01
+    resume_evidence_test.go:334:   worker_id=181955646  attempt_id=073d9cdc-2cb4-4df7-8a9b-55a3937cc31a  retry_count=0
+    resume_evidence_test.go:335:   scheduled_at=2020-01-01T00:00:00Z
+    resume_evidence_test.go:337:   picked_at=2026-12-22T19:36:45Z
+    resume_evidence_test.go:340:   started_at=2026-12-22T19:36:45Z
+    resume_evidence_test.go:343:   completed_at=2026-12-22T19:36:50Z
+    resume_evidence_test.go:345:   failed_at=<nil> (success)
+    resume_evidence_test.go:346: All lifecycle columns verified in PostgreSQL.
+2026/12/22 14:36:50 Worker server stopped
+2026/12/22 14:36:50 Worker server stopped
+2026/12/22 14:36:50 Shutting down database scanner.
+2026/12/22 14:36:50 Shutting down reaper.
+2026/12/22 14:36:50 Scheduler server and database pool stopped
+--- PASS: TestFullLifecycleStatePersisted (19.44s)
+2026/12/22 14:36:50 Worker server stopped
+2026/12/22 14:36:50 Worker server stopped
+2026/12/22 14:36:50 Shutting down reaper.
+2026/12/22 14:36:50 Shutting down database scanner.
+2026/12/22 14:36:50 Scheduler server and database pool stopped
+--- PASS: TestE2ESuccess (19.50s)
+2026/12/22 14:36:51 Worker pool size after eviction check: 4
+2026/12/22 14:36:51 Scan cycle start: worker_count=4
+2026/12/22 14:36:51 Scan: claimed 20 task(s) for dispatch
+2026/12/22 14:36:51 Received task c50f4c16-ac45-4478-a3b3-e8097d3e4e9b (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=c50f4c16-ac45-4478-a3b3-e8097d3e4e9b latency=2.055084ms
+2026/12/22 14:36:51 Received task 00095101-8613-4f93-bf34-f3eb49ccbcd3 (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=00095101-8613-4f93-bf34-f3eb49ccbcd3 latency=1.558083ms
+2026/12/22 14:36:51 Received task be46aa37-6c9f-403c-b4e2-63e8ed1bb0cd (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=be46aa37-6c9f-403c-b4e2-63e8ed1bb0cd latency=1.560458ms
+2026/12/22 14:36:51 Received task 6247a97d-23e7-4dcd-8e52-254499cff252 (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=6247a97d-23e7-4dcd-8e52-254499cff252 latency=2.754833ms
+2026/12/22 14:36:51 Received task ba14de3f-5bca-4646-9eee-6ec078614197 (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=ba14de3f-5bca-4646-9eee-6ec078614197 latency=1.186083ms
+2026/12/22 14:36:51 Received task e11926aa-9ac0-45ea-92e0-18af8bcd88b5 (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=e11926aa-9ac0-45ea-92e0-18af8bcd88b5 latency=1.418792ms
+2026/12/22 14:36:51 Received task b4a6257d-baa0-46cc-b42e-58e1db58739b (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=b4a6257d-baa0-46cc-b42e-58e1db58739b latency=949.209µs
+2026/12/22 14:36:51 Received task bdfc3fcb-fcfc-4898-a9ec-2a3457b7c8f3 (queue_depth=0/100)
+2026/12/22 14:36:51 STARTED task=c50f4c16-ac45-4478-a3b3-e8097d3e4e9b worker=2362805162 attempt=458b7dc8-8c49-4347-afa9-bd23fd0a6f33
+2026/12/22 14:36:51 Claimed task=c50f4c16-ac45-4478-a3b3-e8097d3e4e9b worker=2362805162 attempt=458b7dc8-8c49-4347-afa9-bd23fd0a6f33
+2026/12/22 14:36:51 Processing task=c50f4c16-ac45-4478-a3b3-e8097d3e4e9b worker=2362805162 attempt=458b7dc8-8c49-4347-afa9-bd23fd0a6f33
+2026/12/22 14:36:51 Scan: dispatched task=bdfc3fcb-fcfc-4898-a9ec-2a3457b7c8f3 latency=8.347625ms
+2026/12/22 14:36:51 Received task bcc87caa-c054-4d2c-bf54-7652de1d18fa (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=bcc87caa-c054-4d2c-bf54-7652de1d18fa latency=885.542µs
+2026/12/22 14:36:51 Received task 3a059d96-5a8a-4916-ac89-c6bad6defe93 (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=3a059d96-5a8a-4916-ac89-c6bad6defe93 latency=697.584µs
+2026/12/22 14:36:51 Received task ca62fc8c-b512-4701-93bc-921c4c3cb28e (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=ca62fc8c-b512-4701-93bc-921c4c3cb28e latency=959.875µs
+2026/12/22 14:36:51 Received task c04abcb6-2059-403f-aa46-d1f433e2aab5 (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=c04abcb6-2059-403f-aa46-d1f433e2aab5 latency=965.709µs
+2026/12/22 14:36:51 Received task 0ff02fae-4fba-47a6-a7ef-bdf664158db7 (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=0ff02fae-4fba-47a6-a7ef-bdf664158db7 latency=775.542µs
+2026/12/22 14:36:51 STARTED task=bdfc3fcb-fcfc-4898-a9ec-2a3457b7c8f3 worker=1889067065 attempt=b89bdeb4-2be7-4165-942c-0f2d0500d7a4
+2026/12/22 14:36:51 Claimed task=bdfc3fcb-fcfc-4898-a9ec-2a3457b7c8f3 worker=1889067065 attempt=b89bdeb4-2be7-4165-942c-0f2d0500d7a4
+2026/12/22 14:36:51 Processing task=bdfc3fcb-fcfc-4898-a9ec-2a3457b7c8f3 worker=1889067065 attempt=b89bdeb4-2be7-4165-942c-0f2d0500d7a4
+2026/12/22 14:36:51 Received task fbfdcf65-f288-4b5d-9e18-5b4999d92ce8 (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=fbfdcf65-f288-4b5d-9e18-5b4999d92ce8 latency=2.087875ms
+2026/12/22 14:36:51 Received task d7ee2f8d-2eb8-4803-a9b7-be540072ce5e (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=d7ee2f8d-2eb8-4803-a9b7-be540072ce5e latency=643.958µs
+2026/12/22 14:36:51 Received task b9cd8b40-e186-47bc-a1d3-6a5359047697 (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=b9cd8b40-e186-47bc-a1d3-6a5359047697 latency=806.875µs
+2026/12/22 14:36:51 Received task 1c27dc88-380f-4523-8d9a-19029d7b1d28 (queue_depth=0/100)
+2026/12/22 14:36:51 Scan: dispatched task=1c27dc88-380f-4523-8d9a-19029d7b1d28 latency=1.529541ms
+2026/12/22 14:36:51 STARTED task=3a059d96-5a8a-4916-ac89-c6bad6defe93 worker=4096342952 attempt=d15e78b4-ff66-4386-bb85-03af18067efe
+2026/12/22 14:36:51 Claimed task=3a059d96-5a8a-4916-ac89-c6bad6defe93 worker=4096342952 attempt=d15e78b4-ff66-4386-bb85-03af18067efe
+2026/12/22 14:36:51 Processing task=3a059d96-5a8a-4916-ac89-c6bad6defe93 worker=4096342952 attempt=d15e78b4-ff66-4386-bb85-03af18067efe
+2026/12/22 14:36:51 Received task f6c8197b-06ca-4148-9117-4335ac2ca0c9 (queue_depth=0/100)
+2026/12/22 14:36:51 STARTED task=ca62fc8c-b512-4701-93bc-921c4c3cb28e worker=1474337967 attempt=d6d3f408-122a-43c5-9b37-dd5cfa4462a3
+2026/12/22 14:36:51 Scan: dispatched task=f6c8197b-06ca-4148-9117-4335ac2ca0c9 latency=3.191083ms
+2026/12/22 14:36:51 STARTED task=c04abcb6-2059-403f-aa46-d1f433e2aab5 worker=1889067065 attempt=9f75d2ec-6628-4bef-8c53-e4b255b5d466
+2026/12/22 14:36:51 Received task 5d624048-1a88-41eb-833f-878884ed6c09 (queue_depth=0/100)
+2026/12/22 14:36:51 Claimed task=c04abcb6-2059-403f-aa46-d1f433e2aab5 worker=1889067065 attempt=9f75d2ec-6628-4bef-8c53-e4b255b5d466
+2026/12/22 14:36:51 Processing task=c04abcb6-2059-403f-aa46-d1f433e2aab5 worker=1889067065 attempt=9f75d2ec-6628-4bef-8c53-e4b255b5d466
+2026/12/22 14:36:51 Claimed task=ca62fc8c-b512-4701-93bc-921c4c3cb28e worker=1474337967 attempt=d6d3f408-122a-43c5-9b37-dd5cfa4462a3
+2026/12/22 14:36:51 Processing task=ca62fc8c-b512-4701-93bc-921c4c3cb28e worker=1474337967 attempt=d6d3f408-122a-43c5-9b37-dd5cfa4462a3
+2026/12/22 14:36:51 Scan: dispatched task=5d624048-1a88-41eb-833f-878884ed6c09 latency=1.635666ms
+2026/12/22 14:36:51 STARTED task=0ff02fae-4fba-47a6-a7ef-bdf664158db7 worker=2362805162 attempt=13ccd1f1-736d-4a2f-adf3-067f00176b86
+2026/12/22 14:36:51 Received task 70b3d18c-d81a-4959-aa41-5d3159813ef6 (queue_depth=0/100)
+2026/12/22 14:36:51 Claimed task=0ff02fae-4fba-47a6-a7ef-bdf664158db7 worker=2362805162 attempt=13ccd1f1-736d-4a2f-adf3-067f00176b86
+2026/12/22 14:36:51 Processing task=0ff02fae-4fba-47a6-a7ef-bdf664158db7 worker=2362805162 attempt=13ccd1f1-736d-4a2f-adf3-067f00176b86
+2026/12/22 14:36:51 Scan: dispatched task=70b3d18c-d81a-4959-aa41-5d3159813ef6 latency=1.006208ms
+2026/12/22 14:36:51 Scan cycle done: claimed=20 dispatched=20 failed=0 duration=52.187292ms
+2026/12/22 14:36:51 STARTED task=fbfdcf65-f288-4b5d-9e18-5b4999d92ce8 worker=4096342952 attempt=d1d937fa-d6a2-437f-bc35-a9bcc302ffa4
+2026/12/22 14:36:51 Claimed task=fbfdcf65-f288-4b5d-9e18-5b4999d92ce8 worker=4096342952 attempt=d1d937fa-d6a2-437f-bc35-a9bcc302ffa4
+2026/12/22 14:36:51 Processing task=fbfdcf65-f288-4b5d-9e18-5b4999d92ce8 worker=4096342952 attempt=d1d937fa-d6a2-437f-bc35-a9bcc302ffa4
+2026/12/22 14:36:51 STARTED task=d7ee2f8d-2eb8-4803-a9b7-be540072ce5e worker=1474337967 attempt=6e7ea2d3-0a6f-4ae9-b7f9-4c4b429cb0ab
+2026/12/22 14:36:51 STARTED task=b9cd8b40-e186-47bc-a1d3-6a5359047697 worker=1889067065 attempt=2a1ddab2-0aa2-4b26-a302-ed182d0460cb
+2026/12/22 14:36:51 Claimed task=d7ee2f8d-2eb8-4803-a9b7-be540072ce5e worker=1474337967 attempt=6e7ea2d3-0a6f-4ae9-b7f9-4c4b429cb0ab
+2026/12/22 14:36:51 Processing task=d7ee2f8d-2eb8-4803-a9b7-be540072ce5e worker=1474337967 attempt=6e7ea2d3-0a6f-4ae9-b7f9-4c4b429cb0ab
+2026/12/22 14:36:51 Claimed task=b9cd8b40-e186-47bc-a1d3-6a5359047697 worker=1889067065 attempt=2a1ddab2-0aa2-4b26-a302-ed182d0460cb
+2026/12/22 14:36:51 Processing task=b9cd8b40-e186-47bc-a1d3-6a5359047697 worker=1889067065 attempt=2a1ddab2-0aa2-4b26-a302-ed182d0460cb
+2026/12/22 14:36:51 STARTED task=1c27dc88-380f-4523-8d9a-19029d7b1d28 worker=2362805162 attempt=12d9711f-5ce1-4816-9a32-b9dea1e18fae
+2026/12/22 14:36:51 Claimed task=1c27dc88-380f-4523-8d9a-19029d7b1d28 worker=2362805162 attempt=12d9711f-5ce1-4816-9a32-b9dea1e18fae
+2026/12/22 14:36:51 Processing task=1c27dc88-380f-4523-8d9a-19029d7b1d28 worker=2362805162 attempt=12d9711f-5ce1-4816-9a32-b9dea1e18fae
+2026/12/22 14:36:51 STARTED task=f6c8197b-06ca-4148-9117-4335ac2ca0c9 worker=4096342952 attempt=4ee2f19c-0228-441d-bafc-1a9cfd308d52
+2026/12/22 14:36:51 Claimed task=f6c8197b-06ca-4148-9117-4335ac2ca0c9 worker=4096342952 attempt=4ee2f19c-0228-441d-bafc-1a9cfd308d52
+2026/12/22 14:36:51 Processing task=f6c8197b-06ca-4148-9117-4335ac2ca0c9 worker=4096342952 attempt=4ee2f19c-0228-441d-bafc-1a9cfd308d52
+2026/12/22 14:36:51 STARTED task=5d624048-1a88-41eb-833f-878884ed6c09 worker=1474337967 attempt=98ff330a-1ba6-445d-8c4a-67847045f4f3
+2026/12/22 14:36:51 Claimed task=5d624048-1a88-41eb-833f-878884ed6c09 worker=1474337967 attempt=98ff330a-1ba6-445d-8c4a-67847045f4f3
+2026/12/22 14:36:51 Processing task=5d624048-1a88-41eb-833f-878884ed6c09 worker=1474337967 attempt=98ff330a-1ba6-445d-8c4a-67847045f4f3
+2026/12/22 14:36:51 STARTED task=70b3d18c-d81a-4959-aa41-5d3159813ef6 worker=1889067065 attempt=19fe5f30-d4bc-48c5-9e97-7ade222dfeae
+2026/12/22 14:36:51 STARTED task=be46aa37-6c9f-403c-b4e2-63e8ed1bb0cd worker=1474337967 attempt=7d302325-047d-4cb0-adc9-44b48014b345
+2026/12/22 14:36:51 Claimed task=70b3d18c-d81a-4959-aa41-5d3159813ef6 worker=1889067065 attempt=19fe5f30-d4bc-48c5-9e97-7ade222dfeae
+2026/12/22 14:36:51 Processing task=70b3d18c-d81a-4959-aa41-5d3159813ef6 worker=1889067065 attempt=19fe5f30-d4bc-48c5-9e97-7ade222dfeae
+2026/12/22 14:36:51 STARTED task=00095101-8613-4f93-bf34-f3eb49ccbcd3 worker=4096342952 attempt=d63e7c73-bc81-4ee0-9982-cf3e8f534c85
+2026/12/22 14:36:51 Claimed task=be46aa37-6c9f-403c-b4e2-63e8ed1bb0cd worker=1474337967 attempt=7d302325-047d-4cb0-adc9-44b48014b345
+2026/12/22 14:36:51 Processing task=be46aa37-6c9f-403c-b4e2-63e8ed1bb0cd worker=1474337967 attempt=7d302325-047d-4cb0-adc9-44b48014b345
+2026/12/22 14:36:51 Claimed task=00095101-8613-4f93-bf34-f3eb49ccbcd3 worker=4096342952 attempt=d63e7c73-bc81-4ee0-9982-cf3e8f534c85
+2026/12/22 14:36:51 Processing task=00095101-8613-4f93-bf34-f3eb49ccbcd3 worker=4096342952 attempt=d63e7c73-bc81-4ee0-9982-cf3e8f534c85
+2026/12/22 14:36:51 STARTED task=e11926aa-9ac0-45ea-92e0-18af8bcd88b5 worker=4096342952 attempt=1294a619-edd2-4e1c-8dc2-e69520f6878b
+2026/12/22 14:36:51 Claimed task=e11926aa-9ac0-45ea-92e0-18af8bcd88b5 worker=4096342952 attempt=1294a619-edd2-4e1c-8dc2-e69520f6878b
+2026/12/22 14:36:51 Processing task=e11926aa-9ac0-45ea-92e0-18af8bcd88b5 worker=4096342952 attempt=1294a619-edd2-4e1c-8dc2-e69520f6878b
+2026/12/22 14:36:51 STARTED task=6247a97d-23e7-4dcd-8e52-254499cff252 worker=1889067065 attempt=78be4fca-ba8b-43f4-acbc-2f45e05fef2b
+2026/12/22 14:36:51 STARTED task=bcc87caa-c054-4d2c-bf54-7652de1d18fa worker=2362805162 attempt=f3fcf35e-ee47-4d6d-b715-311a2c1ee847
+2026/12/22 14:36:51 Claimed task=6247a97d-23e7-4dcd-8e52-254499cff252 worker=1889067065 attempt=78be4fca-ba8b-43f4-acbc-2f45e05fef2b
+2026/12/22 14:36:51 Processing task=6247a97d-23e7-4dcd-8e52-254499cff252 worker=1889067065 attempt=78be4fca-ba8b-43f4-acbc-2f45e05fef2b
+2026/12/22 14:36:51 STARTED task=ba14de3f-5bca-4646-9eee-6ec078614197 worker=2362805162 attempt=abb91a42-1bfd-40c0-b30a-bf826638e9c8
+2026/12/22 14:36:51 Claimed task=bcc87caa-c054-4d2c-bf54-7652de1d18fa worker=2362805162 attempt=f3fcf35e-ee47-4d6d-b715-311a2c1ee847
+2026/12/22 14:36:51 Processing task=bcc87caa-c054-4d2c-bf54-7652de1d18fa worker=2362805162 attempt=f3fcf35e-ee47-4d6d-b715-311a2c1ee847
+2026/12/22 14:36:51 Claimed task=ba14de3f-5bca-4646-9eee-6ec078614197 worker=2362805162 attempt=abb91a42-1bfd-40c0-b30a-bf826638e9c8
+2026/12/22 14:36:51 Processing task=ba14de3f-5bca-4646-9eee-6ec078614197 worker=2362805162 attempt=abb91a42-1bfd-40c0-b30a-bf826638e9c8
+2026/12/22 14:36:51 STARTED task=b4a6257d-baa0-46cc-b42e-58e1db58739b worker=1474337967 attempt=f7bb9e31-9a28-4330-8486-231c67960210
+2026/12/22 14:36:51 Claimed task=b4a6257d-baa0-46cc-b42e-58e1db58739b worker=1474337967 attempt=f7bb9e31-9a28-4330-8486-231c67960210
+2026/12/22 14:36:51 Processing task=b4a6257d-baa0-46cc-b42e-58e1db58739b worker=1474337967 attempt=f7bb9e31-9a28-4330-8486-231c67960210
+2026/12/22 14:36:51 Scan cycle start: worker_count=2
+2026/12/22 14:36:51 Worker pool size after eviction check: 2
+2026/12/22 14:36:51 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:36:51 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=3.803416ms
+2026/12/22 14:36:55 Removing inactive worker: 2963795528
+2026/12/22 14:36:55 Removing inactive worker: 2437680032
+2026/12/22 14:36:55 Worker pool size after eviction check: 0
+2026/12/22 14:36:55 Scan cycle start: worker_count=0
+2026/12/22 14:36:55 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:36:55 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=7.317708ms
+2026/12/22 14:36:55 Worker pool size after eviction check: 4
+2026/12/22 14:36:55 Scan cycle start: worker_count=4
+2026/12/22 14:36:55 Removing inactive worker: 2199883202
+2026/12/22 14:36:55 Worker pool size after eviction check: 1
+2026/12/22 14:36:55 Scan cycle start: worker_count=1
+2026/12/22 14:36:55 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:36:55 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=6.577625ms
+2026/12/22 14:36:55 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:36:55 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=4.965875ms
+2026/12/22 14:36:55 Completed task=a42f4b93-7337-4155-8930-e42abffe8a9f duration=5.000272041s
+2026/12/22 14:36:55 Completed task=c52bf6eb-87d9-4506-b453-a3730dbf7fba duration=5.000474542s
+2026/12/22 14:36:55 Completed task=b95e4f69-b489-4a4a-a971-254755cfb226 duration=5.000061458s
+2026/12/22 14:36:55 Completed task=476fd040-4ee4-4606-831b-c0942d79f87b duration=5.000585334s
+2026/12/22 14:36:55 Completed task=be65ab5f-81be-4777-a244-f2cfdb4c5b0f duration=5.000060042s
+2026/12/22 14:36:55 Completed task=9db1203a-0757-4238-aa04-76d2a10b06e6 duration=5.002681458s
+2026/12/22 14:36:55 Completed task=e75d15b1-b80c-49b2-8018-68a87b0f96b7 duration=5.0014815s
+2026/12/22 14:36:55 COMPLETE task=a42f4b93-7337-4155-8930-e42abffe8a9f worker=1590693356 attempt=08ac8637-ba89-4431-aa66-f0c787794558
+2026/12/22 14:36:55 Completed task=1b9c9249-dff7-4104-b9e8-ad792d76840e duration=5.001725209s
+2026/12/22 14:36:55 COMPLETE task=b95e4f69-b489-4a4a-a971-254755cfb226 worker=2363053106 attempt=e6625dff-1f56-4bd3-9214-092a29ff7798
+2026/12/22 14:36:55 COMPLETE task=476fd040-4ee4-4606-831b-c0942d79f87b worker=1590693356 attempt=6ad8462d-6d87-4626-b6a0-635b8424e204
+2026/12/22 14:36:55 Completed task=3920d0ab-95af-4fdc-9add-f10359eb7657 duration=5.002764208s
+2026/12/22 14:36:55 Completed task=ec9b2f62-94d9-40df-9d4a-48f8a41642bc duration=5.0014005s
+2026/12/22 14:36:55 Completed task=585b7e63-e157-4c92-a498-4b2139adaeb3 duration=5.000123667s
+2026/12/22 14:36:55 COMPLETE task=c52bf6eb-87d9-4506-b453-a3730dbf7fba worker=2573374464 attempt=47ebd5bc-6ea4-428f-a6fa-55757c0107d1
+2026/12/22 14:36:55 COMPLETE task=e75d15b1-b80c-49b2-8018-68a87b0f96b7 worker=2363053106 attempt=dc92bf51-d242-4626-8583-c1d32a1cbb3c
+2026/12/22 14:36:55 COMPLETE task=1b9c9249-dff7-4104-b9e8-ad792d76840e worker=2573374464 attempt=dc47ed0a-e728-4992-9489-42b6b2f89f81
+2026/12/22 14:36:55 COMPLETE task=9db1203a-0757-4238-aa04-76d2a10b06e6 worker=2573374464 attempt=97d93ca0-a897-4ae1-ba51-c903b9398f41
+2026/12/22 14:36:55 COMPLETE task=be65ab5f-81be-4777-a244-f2cfdb4c5b0f worker=1590693356 attempt=166a8692-e1fd-4a62-94de-0f33ba8b7673
+2026/12/22 14:36:55 COMPLETE task=ec9b2f62-94d9-40df-9d4a-48f8a41642bc worker=1590693356 attempt=215fa4aa-1eb6-4f6b-ab98-4308bf48e8b4
+2026/12/22 14:36:55 COMPLETE task=3920d0ab-95af-4fdc-9add-f10359eb7657 worker=1590693356 attempt=c7513c3e-9bb0-421b-ab2c-24054eda2c81
+2026/12/22 14:36:55 COMPLETE task=585b7e63-e157-4c92-a498-4b2139adaeb3 worker=2573374464 attempt=032df2e3-6d54-4e72-a93a-f7992eb8b9fb
+2026/12/22 14:36:55 Completed task=82c13dde-667a-4f61-b7c8-f9200b030929 duration=5.000242917s
+2026/12/22 14:36:55 COMPLETE task=82c13dde-667a-4f61-b7c8-f9200b030929 worker=2363053106 attempt=400f2edd-2e1a-4916-9dec-9e024a4a532f
+2026/12/22 14:36:55 Completed task=45a624c6-2f67-4bfb-b769-e80c13e49a5b duration=5.000129583s
+2026/12/22 14:36:55 Completed task=04e0ee1f-8df0-4aaf-bf95-5bf081c05642 duration=5.000061709s
+2026/12/22 14:36:55 COMPLETE task=45a624c6-2f67-4bfb-b769-e80c13e49a5b worker=2363053106 attempt=aec426b9-dc28-4f81-8b4f-873dfb6cbb67
+2026/12/22 14:36:55 COMPLETE task=04e0ee1f-8df0-4aaf-bf95-5bf081c05642 worker=2573374464 attempt=d815ea3b-44f6-4005-80d9-3f0e66f866f9
+2026/12/22 14:36:55 Completed task=e3c58d45-7f74-4510-928a-f2384fbe5485 duration=5.000090334s
+2026/12/22 14:36:55 COMPLETE task=e3c58d45-7f74-4510-928a-f2384fbe5485 worker=2363053106 attempt=8b26961f-ae83-4958-bc79-db27a732ad53
+2026/12/22 14:36:55 Shutting down database scanner.
+2026/12/22 14:36:55 Shutting down reaper.
+2026/12/22 14:36:55 Scheduler server and database pool stopped
+2026/12/22 14:36:55 Received task 2744988d-d6e1-4c96-8160-15eab05f2f48 (queue_depth=0/100)
+2026/12/22 14:36:55 Received task 4b506497-377d-4bbd-9cff-6fd263ef34e8 (queue_depth=0/100)
+2026/12/22 14:36:55 Received task dbd1cd93-876b-42ae-a19f-eefb7f953008 (queue_depth=0/100)
+2026/12/22 14:36:55 STARTED rejected for task 2744988d-d6e1-4c96-8160-15eab05f2f48 (already claimed by a live attempt)
+2026/12/22 14:36:55 Task 2744988d-d6e1-4c96-8160-15eab05f2f48 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:55 Received task c33299a6-d1c9-472e-9767-73c18f497e79 (queue_depth=0/100)
+2026/12/22 14:36:55 STARTED rejected for task c33299a6-d1c9-472e-9767-73c18f497e79 (already claimed by a live attempt)
+2026/12/22 14:36:55 Task c33299a6-d1c9-472e-9767-73c18f497e79 claim rejected (already owned by live attempt), discarding
+--- PASS: TestWorkersNotAvailable (24.49s)
+2026/12/22 14:36:55 STARTED rejected for task 4b506497-377d-4bbd-9cff-6fd263ef34e8 (already claimed by a live attempt)
+2026/12/22 14:36:55 Task 4b506497-377d-4bbd-9cff-6fd263ef34e8 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:55 STARTED rejected for task dbd1cd93-876b-42ae-a19f-eefb7f953008 (already claimed by a live attempt)
+2026/12/22 14:36:55 Task dbd1cd93-876b-42ae-a19f-eefb7f953008 claim rejected (already owned by live attempt), discarding
+2026/12/22 14:36:56 Worker pool size after eviction check: 4
+2026/12/22 14:36:56 Completed task=c50f4c16-ac45-4478-a3b3-e8097d3e4e9b duration=5.001128416s
+2026/12/22 14:36:56 Completed task=bdfc3fcb-fcfc-4898-a9ec-2a3457b7c8f3 duration=5.000142458s
+2026/12/22 14:36:56 COMPLETE task=c50f4c16-ac45-4478-a3b3-e8097d3e4e9b worker=2362805162 attempt=458b7dc8-8c49-4347-afa9-bd23fd0a6f33
+2026/12/22 14:36:56 Completed task=3a059d96-5a8a-4916-ac89-c6bad6defe93 duration=5.000138583s
+2026/12/22 14:36:56 COMPLETE task=bdfc3fcb-fcfc-4898-a9ec-2a3457b7c8f3 worker=1889067065 attempt=b89bdeb4-2be7-4165-942c-0f2d0500d7a4
+2026/12/22 14:36:56 COMPLETE task=3a059d96-5a8a-4916-ac89-c6bad6defe93 worker=4096342952 attempt=d15e78b4-ff66-4386-bb85-03af18067efe
+2026/12/22 14:36:56 Completed task=c04abcb6-2059-403f-aa46-d1f433e2aab5 duration=5.000063667s
+2026/12/22 14:36:56 Completed task=ca62fc8c-b512-4701-93bc-921c4c3cb28e duration=5.000076042s
+2026/12/22 14:36:56 Completed task=0ff02fae-4fba-47a6-a7ef-bdf664158db7 duration=5.000123875s
+2026/12/22 14:36:56 COMPLETE task=c04abcb6-2059-403f-aa46-d1f433e2aab5 worker=1889067065 attempt=9f75d2ec-6628-4bef-8c53-e4b255b5d466
+2026/12/22 14:36:56 Completed task=fbfdcf65-f288-4b5d-9e18-5b4999d92ce8 duration=5.000078209s
+2026/12/22 14:36:56 COMPLETE task=ca62fc8c-b512-4701-93bc-921c4c3cb28e worker=1474337967 attempt=d6d3f408-122a-43c5-9b37-dd5cfa4462a3
+2026/12/22 14:36:56 COMPLETE task=0ff02fae-4fba-47a6-a7ef-bdf664158db7 worker=2362805162 attempt=13ccd1f1-736d-4a2f-adf3-067f00176b86
+2026/12/22 14:36:56 COMPLETE task=fbfdcf65-f288-4b5d-9e18-5b4999d92ce8 worker=4096342952 attempt=d1d937fa-d6a2-437f-bc35-a9bcc302ffa4
+2026/12/22 14:36:56 Completed task=d7ee2f8d-2eb8-4803-a9b7-be540072ce5e duration=5.000231542s
+2026/12/22 14:36:56 Completed task=b9cd8b40-e186-47bc-a1d3-6a5359047697 duration=5.000067541s
+2026/12/22 14:36:56 COMPLETE task=d7ee2f8d-2eb8-4803-a9b7-be540072ce5e worker=1474337967 attempt=6e7ea2d3-0a6f-4ae9-b7f9-4c4b429cb0ab
+2026/12/22 14:36:56 COMPLETE task=b9cd8b40-e186-47bc-a1d3-6a5359047697 worker=1889067065 attempt=2a1ddab2-0aa2-4b26-a302-ed182d0460cb
+2026/12/22 14:36:56 Completed task=1c27dc88-380f-4523-8d9a-19029d7b1d28 duration=5.000157625s
+2026/12/22 14:36:56 COMPLETE task=1c27dc88-380f-4523-8d9a-19029d7b1d28 worker=2362805162 attempt=12d9711f-5ce1-4816-9a32-b9dea1e18fae
+2026/12/22 14:36:56 Completed task=f6c8197b-06ca-4148-9117-4335ac2ca0c9 duration=5.000167459s
+2026/12/22 14:36:56 COMPLETE task=f6c8197b-06ca-4148-9117-4335ac2ca0c9 worker=4096342952 attempt=4ee2f19c-0228-441d-bafc-1a9cfd308d52
+2026/12/22 14:36:56 Completed task=5d624048-1a88-41eb-833f-878884ed6c09 duration=5.000049583s
+2026/12/22 14:36:56 Completed task=70b3d18c-d81a-4959-aa41-5d3159813ef6 duration=5.000092083s
+2026/12/22 14:36:56 Completed task=be46aa37-6c9f-403c-b4e2-63e8ed1bb0cd duration=5.00004225s
+2026/12/22 14:36:56 Completed task=00095101-8613-4f93-bf34-f3eb49ccbcd3 duration=5.000191209s
+2026/12/22 14:36:56 Completed task=e11926aa-9ac0-45ea-92e0-18af8bcd88b5 duration=5.000110875s
+2026/12/22 14:36:56 COMPLETE task=5d624048-1a88-41eb-833f-878884ed6c09 worker=1474337967 attempt=98ff330a-1ba6-445d-8c4a-67847045f4f3
+2026/12/22 14:36:56 COMPLETE task=70b3d18c-d81a-4959-aa41-5d3159813ef6 worker=1889067065 attempt=19fe5f30-d4bc-48c5-9e97-7ade222dfeae
+2026/12/22 14:36:56 COMPLETE task=e11926aa-9ac0-45ea-92e0-18af8bcd88b5 worker=4096342952 attempt=1294a619-edd2-4e1c-8dc2-e69520f6878b
+2026/12/22 14:36:56 Completed task=6247a97d-23e7-4dcd-8e52-254499cff252 duration=5.000170209s
+2026/12/22 14:36:56 Completed task=bcc87caa-c054-4d2c-bf54-7652de1d18fa duration=5.000092709s
+2026/12/22 14:36:56 Completed task=ba14de3f-5bca-4646-9eee-6ec078614197 duration=5.000060458s
+2026/12/22 14:36:56 COMPLETE task=be46aa37-6c9f-403c-b4e2-63e8ed1bb0cd worker=1474337967 attempt=7d302325-047d-4cb0-adc9-44b48014b345
+2026/12/22 14:36:56 Completed task=b4a6257d-baa0-46cc-b42e-58e1db58739b duration=5.000147083s
+2026/12/22 14:36:56 COMPLETE task=00095101-8613-4f93-bf34-f3eb49ccbcd3 worker=4096342952 attempt=d63e7c73-bc81-4ee0-9982-cf3e8f534c85
+2026/12/22 14:36:56 COMPLETE task=bcc87caa-c054-4d2c-bf54-7652de1d18fa worker=2362805162 attempt=f3fcf35e-ee47-4d6d-b715-311a2c1ee847
+2026/12/22 14:36:56 COMPLETE task=ba14de3f-5bca-4646-9eee-6ec078614197 worker=2362805162 attempt=abb91a42-1bfd-40c0-b30a-bf826638e9c8
+2026/12/22 14:36:56 COMPLETE task=6247a97d-23e7-4dcd-8e52-254499cff252 worker=1889067065 attempt=78be4fca-ba8b-43f4-acbc-2f45e05fef2b
+2026/12/22 14:36:56 COMPLETE task=b4a6257d-baa0-46cc-b42e-58e1db58739b worker=1474337967 attempt=f7bb9e31-9a28-4330-8486-231c67960210
+2026/12/22 14:36:56 Worker pool size after eviction check: 2
+2026/12/22 14:36:56 Worker server stopped
+2026/12/22 14:36:56 Shutting down database scanner.
+2026/12/22 14:36:56 Shutting down reaper.
+2026/12/22 14:36:56 Scheduler server and database pool stopped
+--- PASS: TestCoordinatorFailoverForInactiveWorkers (25.05s)
+=== NAME  TestLoadScheduleAndComplete
+    benchmark_test.go:109: Completed 20/20 tasks
+    benchmark_test.go:116: Latency  p50=9.572749209s  p95=9.576871292s  min=9.566974959s  max=9.576871292s  avg=9.572555787s
+2026/12/22 14:36:56 Worker server stopped
+2026/12/22 14:36:56 Worker server stopped
+2026/12/22 14:36:56 Worker server stopped
+2026/12/22 14:36:56 Worker server stopped
+2026/12/22 14:36:56 Shutting down reaper.
+2026/12/22 14:36:56 Shutting down database scanner.
+2026/12/22 14:36:56 Scheduler server and database pool stopped
+--- PASS: TestLoadScheduleAndComplete (15.84s)
+2026/12/22 14:37:00 Removing inactive worker: 2704402376
+2026/12/22 14:37:00 Worker pool size after eviction check: 3
+=== NAME  TestThroughputDuringWorkerChurn
+    resume_evidence_test.go:129: worker_count_after_churn=3
+2026/12/22 14:37:01 Removing inactive worker: 965982610
+2026/12/22 14:37:01 Worker pool size after eviction check: 1
+2026/12/22 14:37:01 Scan cycle start: worker_count=1
+2026/12/22 14:37:01 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:37:01 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=1.622666ms
+=== NAME  TestWorkerFailoverTiming
+    resume_evidence_test.go:57: worker_failover_elapsed_ms=14501
+    resume_evidence_test.go:58: heartbeat_interval=5s
+    resume_evidence_test.go:59: max_heartbeat_misses=1
+    resume_evidence_test.go:60: theoretical_window=5s–15s
+    resume_evidence_test.go:61: failover_bound=25s
+2026/12/22 14:37:01 Worker server stopped
+2026/12/22 14:37:01 Shutting down database scanner.
+2026/12/22 14:37:01 Shutting down reaper.
+2026/12/22 14:37:01 Scheduler server and database pool stopped
+--- PASS: TestWorkerFailoverTiming (20.19s)
+2026/12/22 14:37:05 Worker pool size after eviction check: 3
+2026/12/22 14:37:05 Scan cycle start: worker_count=3
+2026/12/22 14:37:05 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:37:05 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=4.669959ms
+2026/12/22 14:37:10 Worker pool size after eviction check: 3
+2026/12/22 14:37:15 Scan cycle start: worker_count=3
+2026/12/22 14:37:15 Worker pool size after eviction check: 3
+2026/12/22 14:37:15 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:37:15 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=3.751959ms
+2026/12/22 14:37:20 Worker pool size after eviction check: 3
+2026/12/22 14:37:25 Worker pool size after eviction check: 3
+2026/12/22 14:37:25 Scan cycle start: worker_count=3
+2026/12/22 14:37:25 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:37:25 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=3.141792ms
+2026/12/22 14:37:30 Worker pool size after eviction check: 3
+2026/12/22 14:37:35 Worker pool size after eviction check: 3
+2026/12/22 14:37:35 Scan cycle start: worker_count=3
+2026/12/22 14:37:35 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:37:35 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=267.36275ms
+2026/12/22 14:37:40 Worker pool size after eviction check: 3
+2026/12/22 14:37:45 Worker pool size after eviction check: 3
+2026/12/22 14:37:45 Scan cycle start: worker_count=3
+2026/12/22 14:37:45 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:37:45 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=1.818333ms
+2026/12/22 14:37:50 Worker pool size after eviction check: 3
+2026/12/22 14:37:55 Worker pool size after eviction check: 3
+2026/12/22 14:37:55 Scan cycle start: worker_count=3
+2026/12/22 14:37:55 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:37:55 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=4.10725ms
+2026/12/22 14:38:00 Worker pool size after eviction check: 3
+2026/12/22 14:38:05 Worker pool size after eviction check: 3
+2026/12/22 14:38:05 Scan cycle start: worker_count=3
+2026/12/22 14:38:05 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:38:05 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=4.774958ms
+2026/12/22 14:38:10 Worker pool size after eviction check: 3
+2026/12/22 14:38:15 Worker pool size after eviction check: 3
+2026/12/22 14:38:15 Scan cycle start: worker_count=3
+2026/12/22 14:38:15 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:38:15 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=1.969708ms
+2026/12/22 14:38:20 Worker pool size after eviction check: 3
+2026/12/22 14:38:25 Worker pool size after eviction check: 3
+2026/12/22 14:38:25 Scan cycle start: worker_count=3
+2026/12/22 14:38:25 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:38:25 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=4.05575ms
+2026/12/22 14:38:30 Worker pool size after eviction check: 3
+2026/12/22 14:38:35 Worker pool size after eviction check: 3
+2026/12/22 14:38:35 Scan cycle start: worker_count=3
+2026/12/22 14:38:35 Reaper: reset 5 stuck task(s) for re-dispatch
+2026/12/22 14:38:35 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:38:35 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=8.79525ms
+2026/12/22 14:38:40 Worker pool size after eviction check: 3
+2026/12/22 14:38:45 Worker pool size after eviction check: 3
+2026/12/22 14:38:45 Scan cycle start: worker_count=3
+2026/12/22 14:38:45 Scan: claimed 5 task(s) for dispatch
+2026/12/22 14:38:45 Received task 7502d275-1db9-4535-8409-79b3cbe32159 (queue_depth=0/100)
+2026/12/22 14:38:45 Scan: dispatched task=7502d275-1db9-4535-8409-79b3cbe32159 latency=2.689625ms
+2026/12/22 14:38:45 Received task a1af4021-d03e-460e-b36b-bfcc5eded54e (queue_depth=0/100)
+2026/12/22 14:38:45 Scan: dispatched task=a1af4021-d03e-460e-b36b-bfcc5eded54e latency=2.112292ms
+2026/12/22 14:38:45 Received task 94b4b1e7-2d68-4bf9-8428-0e1954d9d7b3 (queue_depth=0/100)
+2026/12/22 14:38:45 Scan: dispatched task=94b4b1e7-2d68-4bf9-8428-0e1954d9d7b3 latency=975.834µs
+2026/12/22 14:38:45 STARTED task=7502d275-1db9-4535-8409-79b3cbe32159 worker=2363053106 attempt=ab72fb7e-e614-42d3-81e1-8c30caa2c971
+2026/12/22 14:38:45 Received task 9c4710ab-2167-4473-a7c2-5d7747d74955 (queue_depth=0/100)
+2026/12/22 14:38:45 Claimed task=7502d275-1db9-4535-8409-79b3cbe32159 worker=2363053106 attempt=ab72fb7e-e614-42d3-81e1-8c30caa2c971
+2026/12/22 14:38:45 Processing task=7502d275-1db9-4535-8409-79b3cbe32159 worker=2363053106 attempt=ab72fb7e-e614-42d3-81e1-8c30caa2c971
+2026/12/22 14:38:45 Scan: dispatched task=9c4710ab-2167-4473-a7c2-5d7747d74955 latency=620.167µs
+2026/12/22 14:38:45 Received task b1f5a4f4-9ee1-45c4-af05-d93eb7424339 (queue_depth=0/100)
+2026/12/22 14:38:45 Scan: dispatched task=b1f5a4f4-9ee1-45c4-af05-d93eb7424339 latency=402.875µs
+2026/12/22 14:38:45 Scan cycle done: claimed=5 dispatched=5 failed=0 duration=13.169083ms
+2026/12/22 14:38:45 STARTED task=94b4b1e7-2d68-4bf9-8428-0e1954d9d7b3 worker=2573374464 attempt=64dddfb2-bc47-44b1-a024-2c9a0424c390
+2026/12/22 14:38:45 Claimed task=94b4b1e7-2d68-4bf9-8428-0e1954d9d7b3 worker=2573374464 attempt=64dddfb2-bc47-44b1-a024-2c9a0424c390
+2026/12/22 14:38:45 Processing task=94b4b1e7-2d68-4bf9-8428-0e1954d9d7b3 worker=2573374464 attempt=64dddfb2-bc47-44b1-a024-2c9a0424c390
+2026/12/22 14:38:45 STARTED task=a1af4021-d03e-460e-b36b-bfcc5eded54e worker=1590693356 attempt=bdff8911-3191-4f7b-bba8-9cef6dae8152
+2026/12/22 14:38:45 Claimed task=a1af4021-d03e-460e-b36b-bfcc5eded54e worker=1590693356 attempt=bdff8911-3191-4f7b-bba8-9cef6dae8152
+2026/12/22 14:38:45 Processing task=a1af4021-d03e-460e-b36b-bfcc5eded54e worker=1590693356 attempt=bdff8911-3191-4f7b-bba8-9cef6dae8152
+2026/12/22 14:38:45 STARTED task=9c4710ab-2167-4473-a7c2-5d7747d74955 worker=2363053106 attempt=944a521a-92b4-4cc8-aee8-014fe78d7460
+2026/12/22 14:38:45 Claimed task=9c4710ab-2167-4473-a7c2-5d7747d74955 worker=2363053106 attempt=944a521a-92b4-4cc8-aee8-014fe78d7460
+2026/12/22 14:38:45 Processing task=9c4710ab-2167-4473-a7c2-5d7747d74955 worker=2363053106 attempt=944a521a-92b4-4cc8-aee8-014fe78d7460
+2026/12/22 14:38:45 STARTED task=b1f5a4f4-9ee1-45c4-af05-d93eb7424339 worker=1590693356 attempt=4b66bdcd-b21e-48ac-85b7-3f7de3eea0d0
+2026/12/22 14:38:45 Claimed task=b1f5a4f4-9ee1-45c4-af05-d93eb7424339 worker=1590693356 attempt=4b66bdcd-b21e-48ac-85b7-3f7de3eea0d0
+2026/12/22 14:38:45 Processing task=b1f5a4f4-9ee1-45c4-af05-d93eb7424339 worker=1590693356 attempt=4b66bdcd-b21e-48ac-85b7-3f7de3eea0d0
+2026/12/22 14:38:50 Worker pool size after eviction check: 3
+2026/12/22 14:38:50 Completed task=7502d275-1db9-4535-8409-79b3cbe32159 duration=5.001437041s
+2026/12/22 14:38:50 Completed task=94b4b1e7-2d68-4bf9-8428-0e1954d9d7b3 duration=5.000125916s
+2026/12/22 14:38:50 Completed task=a1af4021-d03e-460e-b36b-bfcc5eded54e duration=5.000071875s
+2026/12/22 14:38:50 Completed task=9c4710ab-2167-4473-a7c2-5d7747d74955 duration=5.000077708s
+2026/12/22 14:38:50 COMPLETE task=7502d275-1db9-4535-8409-79b3cbe32159 worker=2363053106 attempt=ab72fb7e-e614-42d3-81e1-8c30caa2c971
+2026/12/22 14:38:50 COMPLETE task=94b4b1e7-2d68-4bf9-8428-0e1954d9d7b3 worker=2573374464 attempt=64dddfb2-bc47-44b1-a024-2c9a0424c390
+2026/12/22 14:38:50 COMPLETE task=a1af4021-d03e-460e-b36b-bfcc5eded54e worker=1590693356 attempt=bdff8911-3191-4f7b-bba8-9cef6dae8152
+2026/12/22 14:38:50 COMPLETE task=9c4710ab-2167-4473-a7c2-5d7747d74955 worker=2363053106 attempt=944a521a-92b4-4cc8-aee8-014fe78d7460
+2026/12/22 14:38:50 Completed task=b1f5a4f4-9ee1-45c4-af05-d93eb7424339 duration=5.000099125s
+2026/12/22 14:38:50 COMPLETE task=b1f5a4f4-9ee1-45c4-af05-d93eb7424339 worker=1590693356 attempt=4b66bdcd-b21e-48ac-85b7-3f7de3eea0d0
+2026/12/22 14:38:55 Worker pool size after eviction check: 3
+2026/12/22 14:38:55 Scan cycle start: worker_count=3
+2026/12/22 14:38:55 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:38:55 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=10.094417ms
+2026/12/22 14:39:00 Worker pool size after eviction check: 3
+2026/12/22 14:39:05 Worker pool size after eviction check: 3
+2026/12/22 14:39:05 Scan cycle start: worker_count=3
+2026/12/22 14:39:05 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:39:05 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=1.659875ms
+2026/12/22 14:39:10 Worker pool size after eviction check: 3
+2026/12/22 14:39:15 Worker pool size after eviction check: 3
+2026/12/22 14:39:15 Scan cycle start: worker_count=3
+2026/12/22 14:39:15 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:39:15 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=1.616375ms
+2026/12/22 14:39:20 Worker pool size after eviction check: 3
+2026/12/22 14:39:25 Worker pool size after eviction check: 3
+2026/12/22 14:39:25 Scan cycle start: worker_count=3
+2026/12/22 14:39:25 Scan: claimed 0 task(s) for dispatch
+2026/12/22 14:39:25 Scan cycle done: claimed=0 dispatched=0 failed=0 duration=10.434208ms
+2026/12/22 14:39:30 Worker pool size after eviction check: 3
+2026/12/22 14:39:35 Worker pool size after eviction check: 3
+2026/12/22 14:39:35 Scan cycle start: worker_count=3
+2026/12/22 14:39:35 Reaper: reset 5 stuck task(s) for re-dispatch
+2026/12/22 14:39:35 Scan: claimed 5 task(s) for dispatch
+2026/12/22 14:39:35 Received task 09797055-895f-435a-83f6-40277c527824 (queue_depth=0/100)
+2026/12/22 14:39:35 Scan: dispatched task=09797055-895f-435a-83f6-40277c527824 latency=753.917µs
+2026/12/22 14:39:35 Received task f2b3889c-8312-4a6e-8b35-f668c54ad284 (queue_depth=0/100)
+2026/12/22 14:39:35 Scan: dispatched task=f2b3889c-8312-4a6e-8b35-f668c54ad284 latency=834.5µs
+2026/12/22 14:39:35 STARTED task=09797055-895f-435a-83f6-40277c527824 worker=2573374464 attempt=097fa1aa-7db2-499c-a845-8bab0f186758
+2026/12/22 14:39:35 Received task ee685ade-0fdc-4727-86cc-5ef61d0949f4 (queue_depth=0/100)
+2026/12/22 14:39:35 Claimed task=09797055-895f-435a-83f6-40277c527824 worker=2573374464 attempt=097fa1aa-7db2-499c-a845-8bab0f186758
+2026/12/22 14:39:35 Processing task=09797055-895f-435a-83f6-40277c527824 worker=2573374464 attempt=097fa1aa-7db2-499c-a845-8bab0f186758
+2026/12/22 14:39:35 Scan: dispatched task=ee685ade-0fdc-4727-86cc-5ef61d0949f4 latency=1.170667ms
+2026/12/22 14:39:35 Received task daa387e1-8244-4c8a-a9c6-d5639cdf7306 (queue_depth=0/100)
+2026/12/22 14:39:35 STARTED task=f2b3889c-8312-4a6e-8b35-f668c54ad284 worker=2363053106 attempt=0d4a8706-140f-40a9-a34c-4ca2f7ce2b72
+2026/12/22 14:39:35 Scan: dispatched task=daa387e1-8244-4c8a-a9c6-d5639cdf7306 latency=348.083µs
+2026/12/22 14:39:35 Claimed task=f2b3889c-8312-4a6e-8b35-f668c54ad284 worker=2363053106 attempt=0d4a8706-140f-40a9-a34c-4ca2f7ce2b72
+2026/12/22 14:39:35 Processing task=f2b3889c-8312-4a6e-8b35-f668c54ad284 worker=2363053106 attempt=0d4a8706-140f-40a9-a34c-4ca2f7ce2b72
+2026/12/22 14:39:35 Received task 8f70c71c-6435-40fb-8948-c5dbd9808f5b (queue_depth=0/100)
+2026/12/22 14:39:35 STARTED task=ee685ade-0fdc-4727-86cc-5ef61d0949f4 worker=1590693356 attempt=13708792-600c-4c21-9450-09641ef3e90a
+2026/12/22 14:39:35 Claimed task=ee685ade-0fdc-4727-86cc-5ef61d0949f4 worker=1590693356 attempt=13708792-600c-4c21-9450-09641ef3e90a
+2026/12/22 14:39:35 Processing task=ee685ade-0fdc-4727-86cc-5ef61d0949f4 worker=1590693356 attempt=13708792-600c-4c21-9450-09641ef3e90a
+2026/12/22 14:39:35 Scan: dispatched task=8f70c71c-6435-40fb-8948-c5dbd9808f5b latency=957.959µs
+2026/12/22 14:39:35 Scan cycle done: claimed=5 dispatched=5 failed=0 duration=7.55825ms
+2026/12/22 14:39:35 STARTED task=daa387e1-8244-4c8a-a9c6-d5639cdf7306 worker=2573374464 attempt=5776e6d4-aa68-4bc4-8be3-7969f3e871c1
+2026/12/22 14:39:35 Claimed task=daa387e1-8244-4c8a-a9c6-d5639cdf7306 worker=2573374464 attempt=5776e6d4-aa68-4bc4-8be3-7969f3e871c1
+2026/12/22 14:39:35 Processing task=daa387e1-8244-4c8a-a9c6-d5639cdf7306 worker=2573374464 attempt=5776e6d4-aa68-4bc4-8be3-7969f3e871c1
+2026/12/22 14:39:35 STARTED task=8f70c71c-6435-40fb-8948-c5dbd9808f5b worker=2363053106 attempt=c875f31f-e443-405e-8253-4bc8ef87fa3b
+2026/12/22 14:39:35 Claimed task=8f70c71c-6435-40fb-8948-c5dbd9808f5b worker=2363053106 attempt=c875f31f-e443-405e-8253-4bc8ef87fa3b
+2026/12/22 14:39:35 Processing task=8f70c71c-6435-40fb-8948-c5dbd9808f5b worker=2363053106 attempt=c875f31f-e443-405e-8253-4bc8ef87fa3b
+2026/12/22 14:39:40 Worker pool size after eviction check: 3
+2026/12/22 14:39:40 Completed task=09797055-895f-435a-83f6-40277c527824 duration=5.000779666s
+2026/12/22 14:39:40 Completed task=f2b3889c-8312-4a6e-8b35-f668c54ad284 duration=5.000321666s
+2026/12/22 14:39:40 Completed task=ee685ade-0fdc-4727-86cc-5ef61d0949f4 duration=5.002636041s
+2026/12/22 14:39:40 Completed task=daa387e1-8244-4c8a-a9c6-d5639cdf7306 duration=5.002369875s
+2026/12/22 14:39:40 Completed task=8f70c71c-6435-40fb-8948-c5dbd9808f5b duration=5.002289s
+2026/12/22 14:39:40 COMPLETE task=8f70c71c-6435-40fb-8948-c5dbd9808f5b worker=2363053106 attempt=c875f31f-e443-405e-8253-4bc8ef87fa3b
+2026/12/22 14:39:40 COMPLETE task=daa387e1-8244-4c8a-a9c6-d5639cdf7306 worker=2573374464 attempt=5776e6d4-aa68-4bc4-8be3-7969f3e871c1
+2026/12/22 14:39:40 COMPLETE task=f2b3889c-8312-4a6e-8b35-f668c54ad284 worker=2363053106 attempt=0d4a8706-140f-40a9-a34c-4ca2f7ce2b72
+2026/12/22 14:39:40 COMPLETE task=ee685ade-0fdc-4727-86cc-5ef61d0949f4 worker=1590693356 attempt=13708792-600c-4c21-9450-09641ef3e90a
+2026/12/22 14:39:40 COMPLETE task=09797055-895f-435a-83f6-40277c527824 worker=2573374464 attempt=097fa1aa-7db2-499c-a845-8bab0f186758
+=== NAME  TestThroughputDuringWorkerChurn
+    resume_evidence_test.go:193: tasks_submitted=40
+    resume_evidence_test.go:194: tasks_completed=40 tasks_failed=0 tasks_recovered=10
+    resume_evidence_test.go:195: worker_count_initial=4 worker_count_after_churn=3
+    resume_evidence_test.go:196: total_duration=2m59.855s throughput_tasks_per_sec=0.22
+    resume_evidence_test.go:199: p50_completion_latency_ms=19510 p95_completion_latency_ms=179830 min_ms=19452 max_ms=179838
+2026/12/22 14:39:40 Worker server stopped
+2026/12/22 14:39:40 Worker server stopped
+2026/12/22 14:39:40 Worker server stopped
+2026/12/22 14:39:40 Shutting down database scanner.
+2026/12/22 14:39:40 Shutting down reaper.
+2026/12/22 14:39:40 Scheduler server and database pool stopped
+--- PASS: TestThroughputDuringWorkerChurn (189.40s)
+PASS
+ok  	github.com/Vkartik-3/Fault-Tolerant-Distributed-Job-Scheduler/tests	190.654s
+exit: 0
